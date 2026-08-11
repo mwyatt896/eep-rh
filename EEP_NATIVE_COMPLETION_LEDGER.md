@@ -6880,3 +6880,43 @@ Verification: the focused production-and-audit build completed in **4,167
 jobs**, and the complete `EEPRH` umbrella completed in **4,647 jobs**.  Every
 printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.
+
+### Wave K6.16 -- coherent affine-source embedding feasibility
+
+The Gate-A10 alternate-H obstruction has been addressed at the carrier
+level without modifying any compiled K3--K6 type.  The redesigned source
+occurrence is the actual finite cross-role source profile passed through the
+existing injective K6.1 coherent Hat synthesis.  Its support is therefore
+fixed by the published refinement weights and boundary-role transport, not
+by a basis choice or a target-dependent coordinate table.
+
+A separate flat `CoherentSourceAugmentedCurrent` stores the old augmented
+edge current and this derived coherent occurrence.  Its physical predicate
+ties the new field to the exact source profile already stored by the old
+current.  Forgetting the field returns the literal canonical K4 current and
+K5 kernel state, and every physically coupled forgotten current satisfies
+the compiled cellular equations.
+
+At every positive analytic radius, the finite source profile is nonzero and
+the coherent synthesis has a nonzero authenticated alternate-H coordinate.
+The old singleton source has zero there, so Lean proves that the redesigned
+and old finite source occurrences are genuinely different.  This removes
+the precise support obstruction proved by A10.
+
+This wave does **not** prove the redesigned full-radius source limit.  The
+remaining gate is a coefficient-space comparison between the finite
+cross-role source profiles and the completed Duhamel memory, followed only
+then by continuous synthesis.  No asymptotic Stokes closure or RH conclusion
+is claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroCoherentSourceEmbedding.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroCoherentSourceEmbeddingAudit.lean`;
+- `audit/50_XI_ZERO_COHERENT_SOURCE_EMBEDDING_FEASIBILITY.md`.
+
+Verification: the focused production-and-audit build succeeds in **4,168
+jobs**, and the complete `EEPRH` umbrella succeeds in **4,649 jobs**.  Every
+printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.  Both stored carrier fields elaborate in
+`Type 0`; therefore no artificial `ULift` layer was introduced.
