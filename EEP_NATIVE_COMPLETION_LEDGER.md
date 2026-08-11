@@ -6733,3 +6733,58 @@ Verification: the focused production-and-audit build completed in **4,164
 jobs**.  Every printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
 in **4,641 jobs**.
+
+### Wave K6.13 -- Gate A8 exact-coboundary telescope feasibility
+
+The exact-coboundary branch required by the Gate-A7 stop condition is now
+type-audited and formalized in a separate A8 module.  The discrete collared
+boundary already acts over the complex carrier.  To compare it with the
+horizontal positive occurrence cocycle, A8 explicitly composes the A6
+augmented boundary with the A5 occurrence promotion, boundary-role transport,
+and positive CAP promotion.
+
+This typed A6/A5 read remains source-only.  The exact finite normal form is
+
+```text
+horizontal affine radius cocycle
+  = coherent Duhamel coefficient increment
+  + oriented stationary-H source coboundary.
+```
+
+The compiled coherent/singleton intersection theorem then proves
+
+```text
+A8ExactCoboundaryAt phase sigma tau radius depth
+  iff
+canonicalK63CoefficientDefect sigma tau (radius + 1)
+  = canonicalK63CoefficientDefect sigma tau radius.
+```
+
+Thus the proposed exact A6 coboundary exists precisely when the consecutive
+coefficient-level Duhamel defects coincide.  No current theorem establishes
+that analytic-radius equality, and it is not imported as a premise.
+
+The horizontal sum is also telescoped structurally, without metric estimates
+or coordinate expansion:
+
+```text
+sum (radius cocycle), radius < N
+  = affine occurrence defect at N - affine occurrence defect at 0.
+```
+
+The telescope ends in an endpoint difference rather than zero.  Gate A8 is
+therefore **not closed**: an independent coefficient-increment annihilation
+or endpoint-vanishing theorem is still required.  No asymptotic Stokes
+closure, source-aware boundary completion, or RH conclusion is claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroExactCoboundaryTelescopeA8.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroExactCoboundaryTelescopeA8Audit.lean`;
+- `audit/47_XI_ZERO_EXACT_COBOUNDARY_TELESCOPE_A8_STOP_CONDITION.md`.
+
+Verification: the focused production build completed in **4,164 jobs**, the
+focused production-and-audit build completed in **4,165 jobs**, and the
+complete `EEPRH` umbrella succeeds in **4,643 jobs**.  Every printed
+load-bearing declaration depends only on `propext`, `Classical.choice`, and
+`Quot.sound`.

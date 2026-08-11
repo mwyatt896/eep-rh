@@ -202,8 +202,47 @@ Finite-dimensional boundedness and Cauchy--Schwarz alone are not sufficient.
 
 ### Gate A8 -- radius telescope and closure
 
-Only after A7, telescope the same-current residual, inhabit the existing
-asymptotic Stokes closure predicate, and rerun the terminal RH suffix.
+**Compiled feasibility reduction / stop condition.**  The discrete collared
+boundary is already complex linear, so no integer-to-complex base change is
+missing.  The type-correct comparison with the horizontal positive
+occurrence cocycle is the composite
+
+```text
+augmented face --partial2_aug--> augmented edge
+  --M_aff--> occurrence --boundary role--> occurrence --positive CAP--> positive occurrence.
+```
+
+The compiled A6/A5 composite is nevertheless source-only.  At every radius
+and depth, Lean proves the exact normal form
+
+```text
+horizontal cocycle
+  = coherent Duhamel coefficient increment
+  + oriented stationary-H source coboundary.
+```
+
+The coherent K6.1 range and the authenticated stationary-H singleton range
+intersect only at zero.  It follows that an exact A6 coboundary witness exists
+if and only if
+
+```text
+canonicalK63CoefficientDefect(sigma, tau, r + 1)
+  = canonicalK63CoefficientDefect(sigma, tau, r).
+```
+
+No theorem presently supplies this analytic-radius equality, and it is not
+inferred from the geometric commuting square.  Separately, structural
+induction proves the finite telescope
+
+```text
+sum (horizontal cocycle r), r < N
+  = affineOccurrenceDefect N - affineOccurrenceDefect 0.
+```
+
+Thus exact telescoping yields an endpoint difference, not zero.  Gate A8 is
+stopped until an independent coefficient-increment annihilation theorem, or
+an endpoint-vanishing theorem for this exact difference, is proved.  The
+asymptotic Stokes closure predicate and terminal RH suffix remain open.
 
 ## 4. Mandatory stop conditions
 
