@@ -6955,3 +6955,36 @@ Verification: the focused production-and-audit build succeeds in **4,169
 jobs**, and the complete `EEPRH` umbrella succeeds in **4,651 jobs**.  Every
 printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.
+
+### Wave K6.18 -- coefficient-gap multiplicity feasibility
+
+The proposed use of `collaredOrbitMultiplicity` as an inverse-density filter
+has been checked at the exact operator level.  Orbit synthesis copies one
+complete coefficient profile to every collared face and multiplies it by the
+natural-number path multiplicity.  The authenticated K6.2 orbit analysis
+reads a positive descendant coordinate and divides by the identical factor.
+Lean therefore recovers the original K6.17 source--Duhamel coefficient gap
+exactly at every depth, with equality of the recovered norms.
+
+The growing-depth choice `depth = radius` is also compiled.  The analyzed
+diagonal orbit-gap sequence tends to zero if and only if the original
+coefficient-gap sequence does.  Combined with K6.17, this proves that the
+orbit route is exactly equivalent to the already isolated affine-source
+limit and supplies no additional decay.
+
+This wave does **not** prove or disprove the source--Duhamel coefficient-gap
+limit.  It proves that K4/K5 path multiplicities are a lossless geometric
+encode/decode mechanism, not a coefficient-space damping theorem.  A genuine
+theta-source/Duhamel-memory identity or estimate remains necessary.  No
+asymptotic Stokes closure or RH conclusion is claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroCoefficientGapSqueeze.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroCoefficientGapSqueezeAudit.lean`;
+- `audit/52_XI_ZERO_COEFFICIENT_GAP_MULTIPLICITY_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build succeeds in **4,170
+jobs**, and the complete `EEPRH` umbrella succeeds in **4,653 jobs**.  Every
+printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.
