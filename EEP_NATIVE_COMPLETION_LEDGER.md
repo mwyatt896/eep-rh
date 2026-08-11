@@ -6836,3 +6836,47 @@ the focused production-and-audit build completed in **4,166 jobs**.  Every
 printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
 in **4,645 jobs**.
+
+### Wave K6.15 -- Gate A10 full-radius source-limit no-go audit
+
+The exact full-radius affine-source limit required by A9 has now been
+evaluated in the compiled positive occurrence Hilbert carrier.  First, the
+radius-zero cutoff and its affine occurrence defect are proved to be zero.
+Thus the A9-required target is exactly the completed coherent Duhamel
+interior occurrence.
+
+That coherent target is nonzero.  More sharply, it has a nonzero read at the
+authenticated alternate stationary-H child: the Hat refinement weight is
+strictly positive, the boundary-role character has norm one, and the
+completed Duhamel memory cannot vanish at a native-Xi zero.
+
+Every finite K6.4 affine source cutoff is instead a singleton at the primary
+stationary-H source patch, so its alternate-H coordinate is exactly zero at
+every radius.  Evaluation at that child is a fixed continuous linear `PiLp`
+projection.  Limit uniqueness therefore proves that the source sequence
+cannot converge strongly to the completed coherent target.
+
+Lean compiles the resulting stop conditions:
+
+```text
+not_tendsto_source_to_completedInterior
+not_tendsto_source_to_a9RequiredAffineSourceLimit
+not_tendsto_a9EndpointDifference_zero.
+```
+
+Gate A10 is therefore **not closed**.  In the existing carrier, the A9/A10
+endpoint-vanishing route is contradicted by the authenticated alternate-H
+coordinate.  A future repair must alter the source carrier or construct a
+new authenticated affine embedding before any scalar asymptotic closure can
+be attempted.  No asymptotic Stokes closure or RH conclusion is claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroFullRadiusSourceLimitA10.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroFullRadiusSourceLimitA10Audit.lean`;
+- `audit/49_XI_ZERO_FULL_RADIUS_SOURCE_LIMIT_A10_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build completed in **4,167
+jobs**, and the complete `EEPRH` umbrella completed in **4,647 jobs**.  Every
+printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.
