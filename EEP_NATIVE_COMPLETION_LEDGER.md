@@ -6920,3 +6920,38 @@ jobs**, and the complete `EEPRH` umbrella succeeds in **4,649 jobs**.  Every
 printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.  Both stored carrier fields elaborate in
 `Type 0`; therefore no artificial `ULift` layer was introduced.
+
+### Wave K6.17 -- coefficient-space convergence and source-matching stop condition
+
+The coherent source and Duhamel coefficient sequences have been normalized
+in a dedicated module.  The coherent affine source is exactly the
+parameter-independent theta-kernel cutoff after the fixed cross-role
+injection.  The genuine Duhamel approximation is the parameter-dependent
+natural-interior profile.  They share the same `L²(ℝ)` coefficient carrier
+but are not the same sequence.
+
+The existing strong theorem proves that the genuine Duhamel profiles converge
+to the completed Duhamel memory.  Lean now also proves that convergence of the
+coherent affine-source profiles to that memory is equivalent to vanishing of
+their exact difference from the Duhamel profiles.  This isolates the sole
+remaining coefficient-space source-matching law without adding it as a
+premise or definition.
+
+All established limits are transported through the bounded K6.1 coherent
+synthesis using its compiled continuity.  No filter rewrite, path-count
+estimate, coordinate expansion, or abstract completion is introduced.
+
+This wave does **not** prove that the source--Duhamel coefficient gap tends to
+zero.  Hence it does not close the A9 endpoint, asymptotic Stokes closure, or
+RH.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroCoefficientSpaceConvergence.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroCoefficientSpaceConvergenceAudit.lean`;
+- `audit/51_XI_ZERO_COEFFICIENT_SPACE_CONVERGENCE_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build succeeds in **4,169
+jobs**, and the complete `EEPRH` umbrella succeeds in **4,651 jobs**.  Every
+printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.
