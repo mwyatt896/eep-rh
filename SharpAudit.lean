@@ -1,0 +1,5 @@
+import EEPRH.HatHull.CAPFWindowFirstPassageTerminalHexTable
+
+#print axioms EEPRH.HatHull.CAPFWindowFirstPassageTerminalPacking.firstReturnBarycentricPacking_of_firstPassageCertificate
+#print axioms EEPRH.HatHull.CAPFWindowFirstPassageTerminalHexTable.firstReturnBarycentricPacking_of_firstPassageHexGapTable
+#print axioms EEPRH.HatHull.CAPFWindowFirstPassageTerminalHexTable.not_first_zero_f0_f0
