@@ -1,0 +1,56 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPDuhamelOrbitK62
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerCollaredAPDuhamelOrbitK62Audit
+
+open NativeCanonicalEulerCollaredAPDuhamelOrbitK62
+
+#check collaredAPTopologicalInflationCLM
+#check collaredAPTopologicalInflationCLM_apply
+#check collaredOrbitSynthesis
+#check collaredOrbitSynthesis_eq_topologicalIterate
+#check CollaredOrbitSpace
+#check CollaredOrbitSpace_zero
+#check primaryK62RecurrentFrame_legal
+#check primaryK60CChildFace_refines_self
+#check collaredOrbitAnchorFace_refines
+#check collaredOrbitMultiplicity_anchor_pos
+#check collaredOrbitSynthesis_apply_eq_multiplicity_smul
+#check collaredOrbitSynthesis_injective
+#check collaredOrbitAnalysis
+#check collaredOrbitAnalysis_synthesis
+#check norm_collaredOrbitAnalysis_le_one
+#check collaredOrbitTransition
+#check collaredOrbitTransition_synthesis
+#check collaredOrbitDuhamelIntertwiner
+#check norm_collaredOrbitDuhamelIntertwiner_le_one
+#check collaredOrbitDuhamelIntertwiningSquare
+#check collaredOrbitTransportPorts_succ
+#check fixedAffineThetaSource_dynamicOrbitSquare
+#check fixedAffineThetaSource_dynamicOrbit_norm
+#check CollaredOrbitFiltration
+#check CollaredOrbitFiltration_mono
+#check k62DynamicOrbitCertificate
+
+#print axioms primaryK62RecurrentFrame_legal
+#print axioms primaryK60CChildFace_refines_self
+#print axioms collaredOrbitMultiplicity_anchor_pos
+#print axioms collaredOrbitSynthesis_apply_eq_multiplicity_smul
+#print axioms collaredOrbitSynthesis_injective
+#print axioms collaredOrbitAnalysis_synthesis
+#print axioms norm_collaredOrbitAnalysis_le_one
+#print axioms collaredOrbitTransition_synthesis
+#print axioms norm_collaredOrbitDuhamelIntertwiner_le_one
+#print axioms collaredOrbitDuhamelIntertwiningSquare
+#print axioms collaredOrbitTransportPorts_succ
+#print axioms fixedAffineThetaSource_dynamicOrbitSquare
+#print axioms fixedAffineThetaSource_dynamicOrbit_norm
+#print axioms CollaredOrbitFiltration_mono
+#print axioms k62DynamicOrbitCertificate
+
+end NativeCanonicalEulerCollaredAPDuhamelOrbitK62Audit
+end AnalyticEEP
+end HatHull
+end EEPRH

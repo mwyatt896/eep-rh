@@ -5974,24 +5974,36 @@ The umbrella verification completed in **4,600 jobs** under the accepted
 core foundations.  This closes Gate K4.  It does not by itself prove the
 finite boundary form positive.
 
-Panel 5 is initialized in
+Panel 5 is implemented in
 `NativeCanonicalEulerCollaredAPFaceDrivenK5.lean`.  The implementation
-separates three quantities which earlier routes repeatedly conflated:
+separates four quantities which earlier routes repeatedly conflated:
 
 1. the localized Hilbert Gram energy `Re <u,u>`, proved nonnegative on all
    180-face profiles and on every canonical finite depth;
 2. the bare child/source DtN pairing `Re <S p, p-S p>`, proved **not** PSD
    by the exact phase-5 root delta, where it equals the negative nonzero
    substitution-column energy; and
-3. the source-aware Stokes candidate obtained by adding the retained source
+3. the one-ended source-aware diagnostic obtained by adding the retained source
    norm.  Lean source proves its Green rewrite and that the same phase-5
-   root test now evaluates to `1`, so the localized sink is repaired.
+   root test now evaluates to `1`, so the localized sink is repaired; and
+4. the genuine two-ended Green--Stokes energy, defined as root trace minus
+   return trace for the same current.  Lean proves unconditionally, over
+   both the exact integral 180-face carrier and its Hilbert-valued lift,
+
+   ```text
+   energy = 2 * source-defect Gram energy >= 0.
+   ```
+
+The K4 hierarchy row proves on every physical kernel state that the stored
+source profile is exactly the parent/child defect.  Consequently the
+same-current finite Stokes energy is PSD at every canonical hierarchy depth.
 
 The independently constructed fused Duhamel physical energy is also
 nonnegative.  It is deliberately not declared equal to the new 180-face
-Stokes form: the remaining Panel-5 obligation is the universal PSD theorem
-for that form together with a typed same-current isometric/intertwining
-identification transporting it to the Duhamel/Fold/theta/native-Xi traces.
+Stokes form.  The finite PSD obligation is now closed; the remaining
+post-K5 obligation is a typed same-current linear/Gram-preserving
+intertwiner transporting the canonical collared defect to the
+Duhamel/Fold/theta/native-Xi occurrence defect.
 The existing `correctedBoundaryScaleFluxMismatch` is a signed canonical
 flux and cannot be inserted as a positive counterterm by name.
 
@@ -6001,8 +6013,723 @@ Panel-5 implementation and focused audit:
 - `EEPRH/Tests/NativeCanonicalEulerCollaredAPFaceDrivenK5Audit.lean`;
 - `audit/26_WAVE83_FACE_DRIVEN_K4_AND_PANEL5_STOKES_AUDIT.md`.
 
-Source implementation is complete.  Fresh Lean verification is temporarily
-pending because macOS evicted thousands of `.lake` object files from the
-cloud-backed `Documents` tree; this is an environment/materialization issue,
-not counted as proof evidence.  No Gate K6 completion or RH suffix has been
-entered.
+The exact K5 target builds successfully in **4,140 jobs**.  The focused
+audit compiles and `#print axioms` reports only `propext`,
+`Classical.choice`, and `Quot.sound` for the finite PSD, same-current, and
+energy-agreement reduction theorems.  No Gate K6 completion or RH suffix has
+been entered.  The full `EEPRH` umbrella target, including K5 and its audit,
+builds successfully in **4,601 jobs**.
+
+### Gate K6.0A -- fixed-source compatibility audit
+
+Wave K6.0A is implemented in
+`NativeCanonicalEulerCollaredAPDuhamelSourceCompatibilityK60A.lean`.
+Lean proves unconditionally that the canonical radius-`n` fused theta
+source, its complete collared hierarchy, the K4 parent/child source defect,
+and the K5 physical-kernel source defect are independent of `(sigma,tau)`.
+
+The same module separately unfolds the finite positive Duhamel defect at the
+centered theta--Mellin multiplier and proves that the multiplier norm is the
+parameter-indexed hierarchy multiplier.  It then proves the exact diagnostic
+
+```text
+one fixed map satisfying the old canonicalDefect field for every parameter
+  => every same-depth Duhamel defect is equal across all parameters.
+```
+
+This is a necessary consequence of the old draft interface, not a constructor
+and not a proof that the Duhamel defects are unequal.  Accordingly, the old
+`canonicalDefect` field is isolated from the K6 construction premises.  The
+next carrier must keep the fixed affine theta source and parameter-dependent
+Mellin transport as distinct typed coordinates of one fused current.
+
+Implementation and focused audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelSourceCompatibilityK60A.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelSourceCompatibilityK60AAudit.lean`;
+- `audit/27_WAVE_K60A_SOURCE_COMPATIBILITY_AUDIT.md`.
+
+The exact production target builds successfully in **4,141 jobs**, and the
+focused audit target in **4,142 jobs**.  The audit checks nine declarations,
+and every `#print axioms` result is exactly `propext`, `Classical.choice`,
+and `Quot.sound`.  The full `EEPRH` umbrella, including the production and
+focused-audit imports, builds successfully in **4,603 jobs**.  Wave K6.0B
+is recorded immediately below.
+
+### Gate K6.0B -- shallow fused collared--Duhamel current
+
+Wave K6.0B is implemented in
+`NativeCanonicalEulerCollaredAPDuhamelShallowCarrierK60B.lean`.  It defines
+the flat `CollaredDuhamelCurrent` record with complete collared AP
+parent/child/defect/theta-source/cross-role face profiles and separate
+continuous scale and boundary-return ports.  No face coordinate is a nested
+subtype or sigma type.  All coupling laws live in the separate proposition
+`IsPhysicalCollaredDuhamelCurrent`.
+
+Lean proves the exact record-level forgetful identity `forget_K4`, and proves
+that every physically coupled shallow state maps to zero under the complete
+face-driven K4 operator.  This recovers the source-stationarity, hierarchy,
+refinement, role, and dependent cellular rows—not merely a scalar readout.
+The full carrier dimensions are re-established as 180 faces and 2,430 edges
+using kernel-reduced finite-cardinal arithmetic.  The canonical projection
+also preserves the existing Mellin, native-Xi, source-aware DtN, and finite
+fixed-source Weyl reads exactly.
+
+Implementation and focused audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelShallowCarrierK60B.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelShallowCarrierK60BAudit.lean`;
+- `audit/28_WAVE_K60B_SHALLOW_FUSED_CARRIER_AUDIT.md`.
+
+The production target builds successfully in **4,142 jobs** and the focused
+audit in **4,143 jobs**.  Every audited theorem reports exactly `propext`,
+`Classical.choice`, and `Quot.sound`; in particular, the 180/2,430 cardinal
+theorems introduce no `native_decide` axiom.  There are no `sorry`,
+project axioms, Xi-zero premises, admission premises, or critical-line
+definitions in the K6.0B module.  The full `EEPRH` umbrella, including both
+new imports, builds successfully in **4,605 jobs**.  K6.0C is recorded
+immediately below.
+
+### Gate K6.0C -- authenticated generator feasibility
+
+Wave K6.0C is implemented in
+`NativeCanonicalEulerCollaredAPDuhamelGeneratorFeasibilityK60C.lean`.
+It selects the existing physical phase-5 collared face and proves that its
+state-3/frame-5 child is an exact collared refinement occurrence with
+substitution coefficient one and a nonzero raw AP refinement after collar
+memory is forgotten.
+
+The same module proves that the two-ended physical role phase is the left AP
+transition phase times the conjugate right phase, so the chirality sign is
+structural rather than absorbed by a scalar.  The continuous source address
+is the existing legal stationary-`H`, slot-zero occurrence.  The resulting
+one-face synthesis is the canonical singleton insertion; Lean proves its
+exact occurrence read and finite counting-energy formula.  Finally, the
+canonical shallow fused current visibly retains the affine theta-source port
+at the chosen face and that local source norm is strictly positive at every
+positive natural cutoff.
+
+Implementation and focused audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelGeneratorFeasibilityK60C.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelGeneratorFeasibilityK60CAudit.lean`;
+- `audit/29_WAVE_K60C_GENERATOR_FEASIBILITY_AUDIT.md`.
+
+The production target builds successfully in **4,143 jobs** and the focused
+audit in **4,144 jobs**.  All fourteen checked declarations compile; every
+`#print axioms` result is a subset of—and all nontrivial analytic declarations
+use exactly—`propext`, `Classical.choice`, and `Quot.sound`.  There are no
+`sorry`, project axioms, `native_decide` proofs, Xi-zero premises, admission
+premises, critical-line definitions, or arbitrary scalar normalizations in
+the K6.0C module.  The result is intentionally one-generator feasibility;
+K6.1 global synthesis has not been entered.  The complete `EEPRH` umbrella,
+including the production and focused-audit imports, builds successfully in
+**4,607 jobs**.
+
+### Gate K6.1 -- coherent physical synthesis and bounded range inverse
+
+Wave K6.1 was entered under its mandatory injectivity and no-arbitrary-basis
+stop conditions.  The module
+`NativeCanonicalEulerCollaredAPDuhamelPhysicalSynthesisK61Obstruction.lean`
+constructs the exact bounded complex-linear map determined by the K6.0C
+data: it reads the authenticated stationary-`H`, slot-zero positive
+occurrence, applies the existing positive CAP projection, and inserts the
+native coefficient profile at the authenticated phase-5 collared face.
+Lean proves an explicit operator-norm bound for this composite.
+
+Lean then constructs the distinct legal stationary-`H`, slot-one occurrence
+and a concrete nonzero positive profile supported there.  The profile is the
+existing nonzero radius-one fused theta source under the canonical positive
+embedding, not a basis chosen by `Classical.choice`.  The alternate
+occurrence vector is nonzero but maps to zero.  Hence
+`not_injective_k61Phase5OnlySynthesis` proves that the locally determined
+map is not injective on `PositiveThetaProfileOccurrenceHilbert 0`.
+
+That stop condition remains a permanent firewall against using the
+unrestricted occurrence product.  The follow-up source audit established
+that the canonical physical current occupies the coherent range generated
+from one complete analytic coefficient profile: `thetaProfileHatJ 1`
+creates all legal Hat occurrences coherently, while the collared side begins
+at the authenticated phase-5 face and uses the already compiled 180-face
+substitution.  Thus no arbitrary total assignment of independent
+occurrence coordinates to collared faces is either justified or needed.
+
+The corrected production module
+`NativeCanonicalEulerCollaredAPDuhamelCoherentPhysicalSynthesisK61.lean`
+now provides:
+
+- an injective bounded coherent occurrence synthesis formed by composing
+  the existing Hat isometry, fixed role transport, and positive embedding,
+  together with a direct proof that the former stationary-`H`, slot-one
+  kernel vector is outside this coherent range;
+- an injective bounded collared synthesis into the complete 180-face
+  carrier with exact finite energy constant `1`;
+- `PhysicalCollaredDuhamelSpace` as its range and a bounded root-read
+  inverse on that range;
+- the typed collared-to-Duhamel intertwiner with an exact left-inverse law;
+- one flat three-port block retaining scale, boundary-return, and affine
+  theta-source coordinates separately; and
+- exact preservation theorems identifying all three ports of the canonical
+  K6.0B current with those synthesized channels.
+
+No monolithic match, coordinate basis, parameter-dependent normalization,
+or manual chiral scalar occurs.  The 15-state contact memory, sixfold frame,
+side, and chirality remain encoded in the existing collared generator and
+its structural substitution/role maps.  K6.1 is therefore closed on the
+authenticated coherent physical range.  The K6.2 static obstruction and
+its depth-indexed repair are recorded in the following entries.
+
+Implementation and focused audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelPhysicalSynthesisK61Obstruction.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelPhysicalSynthesisK61ObstructionAudit.lean`;
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelCoherentPhysicalSynthesisK61.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelCoherentPhysicalSynthesisK61Audit.lean`;
+- `audit/30_WAVE_K61_PHYSICAL_SYNTHESIS_STOP_CONDITION.md`;
+- `audit/31_WAVE_K61_COHERENT_PHYSICAL_SYNTHESIS_CLOSURE.md`.
+
+The corrected production and focused-audit targets build successfully in
+**4,145** and **4,146** jobs.  Every audited declaration reports exactly
+`propext`, `Classical.choice`, and `Quot.sound`.  The new sources contain no
+`sorry`, project axiom, `native_decide`, Xi-zero/admission/critical-line
+premise, or RH theorem.  The complete `EEPRH` umbrella, including both K6.1
+modules and both adversarial audits, builds successfully in **4,611 jobs**.
+
+### Gate K6.2 -- structural commutation stop condition
+
+Wave K6.2 was opened by selecting the project's actual bounded logarithmic
+theta/Duhamel transport.  The new production module proves the honest
+structural square: fibrewise continuous translation commutes with the
+literal 180-face collared AP substitution on each generator, globally, and
+at every hierarchy depth.  It also proves synthesis naturality for fibre
+translation and the resulting all-depth rectangle for both a general
+profile and the retained affine theta-source profile.  No orientation,
+chirality, side, or substitution coefficient is modified.
+
+The requested diagonal equation
+`J_seed ∘ T_Duhamel = S_col ∘ J_seed` is nevertheless false for the K6.1
+seed synthesis.  At the exact authenticated phase-5 child,
+`S_col (J_seed profile)` equals `profile` because the collared substitution
+coefficient is `1`, while `J_seed (T_Duhamel profile)` is zero because the
+K6.1 range is supported only at the parent face.  Lean proves this mismatch
+for every nonzero profile.
+
+Lean also proves that one literal substitution of a nonzero seed is outside
+`PhysicalCollaredDuhamelSpace` and that no endomorphism of that K6.1 range
+can underlie the literal substitution.  Therefore the inverse-form K6.2
+square is currently ill-typed.  K6.1 remains valid on its root range, but a
+depth-indexed stationary orbit range plus a primitive tile/log-scale
+incidence law is required before diagonal commutation can be retried.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelCommutationK62.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelCommutationK62Audit.lean`;
+- `audit/32_WAVE_K62_STRUCTURAL_COMMUTATION_STOP_CONDITION.md`.
+
+The production plus focused audit build succeeds in **4,147 jobs**.  Every
+audited load-bearing theorem reports exactly `propext`, `Classical.choice`,
+and `Quot.sound`; the new production source has no `sorry`, project axiom,
+`native_decide`, Xi-zero/admission/critical-line premise, or RH theorem.
+The complete `EEPRH` umbrella succeeds in **4,613 jobs**. Gate K6.2 is not
+closed, and K6.3 has not been opened.
+
+### Gate K6.2 -- depth-indexed orbit repair and dynamic commutation
+
+The static-range obstruction above remains a compiled adversarial firewall.
+The approved repair is implemented in
+`NativeCanonicalEulerCollaredAPDuhamelOrbitK62.lean` without changing the
+literal collared substitution and without adding a compensating shift to
+the discrete synthesis.
+
+For every depth `n`, the module defines
+`collaredOrbitSynthesis n = S_col^n o J_seed` and its exact range
+`CollaredOrbitSpace n` inside the same fixed 180-face parent carrier.  It
+authenticates an all-depth recurrent phase-5 descendant coordinate from the
+existing 15-state contact and sixfold-frame data, proves its natural path
+multiplicity strictly positive, and derives both injectivity of orbit
+synthesis and an explicit bounded analysis map.  The analysis and the
+resulting Duhamel intertwiner have uniform operator norm at most `1`; no
+unsupported contractivity theorem for the raw branching substitution is
+assumed.
+
+`collaredOrbitTransition n` is the literal substitution restricted from
+the exact `n`-orbit to the exact `(n+1)`-orbit.  The dynamic intertwiner uses
+the pre-existing native Hat log step
+`physicalHierarchyLogStep = log etaReal` and proves:
+
+```text
+I_(n+1) (S_col state) = T_Duhamel(log etaReal) (I_n state).
+```
+
+Scale, boundary-return, and affine theta-source profiles remain bundled.
+The fixed source satisfies the same dynamic square and exact norm
+preservation at every depth.  Pointwise stationarity under nonzero
+translation is not asserted.  Exact-depth orbit spaces are likewise not
+misidentified as nested; a separate cumulative `CollaredOrbitFiltration`
+is defined and proved monotone in the same fixed parent carrier.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelOrbitK62.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelOrbitK62Audit.lean`;
+- `audit/33_WAVE_K62_DYNAMIC_ORBIT_CLOSURE.md`.
+
+The production and focused audit targets build successfully in **4,147**
+and **4,148** jobs.  All fifteen load-bearing declarations report exactly
+`propext`, `Classical.choice`, and `Quot.sound`.  The new production source
+contains no `sorry`, project axiom, `admit`, `native_decide`, Xi-zero,
+admission, critical-line, or RH premise.  Gate K6.2's dynamic orbit
+architecture is closed.  At that checkpoint K6.3 had not yet been opened;
+its subsequent execution is recorded immediately below.  The complete
+`EEPRH` umbrella at the K6.2 checkpoint succeeded in **4,615 jobs**.
+
+### Gate K6.3 -- same-current fused-port energy and fixed-source stop condition
+
+Wave K6.3 is opened and its strongest honest finite theorem is compiled in
+`NativeCanonicalEulerCollaredAPDuhamelEnergyK63.lean`.
+
+The module constructs the complete parameter-dependent scale-minus-return
+coefficient defect, places it in every exact K6.2 collared orbit, and recovers
+it through the bounded orbit analysis map.  Its coherent positive occurrence
+image is exactly
+`canonicalFusedThetaDuhamelFinitePositiveScaleDefect`.  Consequently the
+pulled-back two-ended energy is nonnegative and exactly equals
+`canonicalFusedThetaDuhamelFinitePhysicalEnergy` for every spectral
+parameter, cutoff radius, and collared depth.
+
+The same module proves root and return trace identification and re-exports
+the Mellin, Xi, DtN, and finite fixed-source Weyl reads from one
+`canonicalCollaredDuhamelCurrent` record.  These facts are bundled by
+`k63SameCurrentPortEnergyCertificate`.
+
+The stronger requested equality with the older K5
+`canonicalFaceDrivenPhysicalKernelStokesEnergy` is stopped rather than
+assumed.  Lean proves that the old K5 fixed-source quantity is independent of
+`(sigma,tau)` at fixed radius and depth.  Lean also proves that a universal
+agreement with the fused Duhamel energy would force the latter to be
+parameter-independent.  The two quantities use different state data and
+different metrics: fixed affine source plus ordinary collared coefficient
+Gram versus the parameter-dependent scale/return defect plus the positive
+chiral CAP occurrence metric.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelEnergyK63.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelEnergyK63Audit.lean`;
+- `audit/34_WAVE_K63_SAME_CURRENT_ENERGY_STOP_CONDITION.md`.
+
+The production and focused audit targets build successfully in **4,148** and
+**4,149** jobs.  All sixteen audited load-bearing declarations report exactly
+`propext`, `Classical.choice`, and `Quot.sound`.  The new sources contain no
+`sorry`, project axiom, `admit`, `native_decide`, Xi-zero, admission,
+critical-line, or RH premise.  The complete `EEPRH` umbrella succeeds in
+**4,617 jobs**.
+
+Gate K6.3 is therefore **closed for the fused-port same-current theorem and
+open at one explicit mixed-metric physical-incidence repair**.  That repair
+must derive the positive chiral CAP form on the complete scale/return/source
+carrier before any comparison with or replacement of the old K5 ordinary
+Gram row.  This was the K6.3 checkpoint; the repair is closed immediately
+below by Wave K6.4.
+
+### Wave K6.4 -- mixed-metric incidence and continuous completion
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPDuhamelContinuousCompletionK64.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPDuhamelContinuousCompletionK64Audit.lean`;
+- `audit/35_WAVE_K64_CONTINUOUS_COMPLETION.md`.
+
+The finite mixed-metric repair is compiled without identifying the fixed
+source with the spectral defect.  Its exact polarization retains three
+terms: the K6.3 Duhamel energy, the affine-source norm, and the authenticated
+source/normal cross term.  The latter is proved equal to the concrete
+cross-role CAP Green integral, while the entire mixed form remains a
+nonnegative norm square under a fixed parameter-independent operator.
+
+The K6.2 recovered current at radius/depth `(n,n)` converges strongly at a
+native-Xi zero to the existing completed positive Duhamel interior
+occurrence.  Its two-ended energies converge to the nonnegative completed
+bulk, and the exposed endpoint collar converges to zero.  No redundant
+completion was introduced.
+
+Affine-source persistence is proved on every fixed positive logarithmic
+window: the full windowed current converges as a product and its source
+coordinate remains a nonzero canonical theta cutoff profile.  This keeps
+the source and completion clocks separate and avoids claiming that a
+nonconstant translated source itself converges strongly.
+
+The production and focused-audit targets build in **4,149** and **4,150**
+jobs.  All thirteen printed declarations use exactly `propext`,
+`Classical.choice`, and `Quot.sound`.  Gate K6.4 is closed; K6.5 remains
+unopened, and no scalar Fold/return-to-completed-bulk equality is inferred
+from the completion theorem.  The complete `EEPRH` umbrella succeeds in
+**4,619 jobs**.
+
+### Wave K6.5 -- terminal boundary audit and exact suffix
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPCriticalLineK65.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPCriticalLineK65Audit.lean`;
+- `audit/36_WAVE_K65_TERMINAL_BOUNDARY_OBSTRUCTION.md`.
+
+The complete critical-line and Mathlib-RH suffix is compiled from the exact
+source-aware terminal target
+`HasK65SourceAwareMixedMetricBoundaryCompletion`.  It yields the physical
+boundary sign, corrected coloured-Green sign, native critical-line law, and
+`RiemannHypothesis` through `eep_riemannHypothesis_of_k65`.
+
+No constructor of that target has been proved.  In particular, the proposed
+shortcut equating the scalar Fold/return boundary with K6.4's bare completed
+Duhamel energy is formally rejected.  Lean proves it equivalent to the old
+two-term Duhamel Stokes closure, and the compiled mixed-trace firewall proves
+that closure impossible in the presence of any native Xi zero.  The missing
+statement must therefore retain the affine-source norm and authenticated
+source/normal Green correlation through the boundary limit.
+
+The production and focused audit targets build in **4,150** and **4,151**
+jobs.  All seven printed declarations use exactly `propext`,
+`Classical.choice`, and `Quot.sound`.  There is no premise-free theorem
+`eep_riemannHypothesis : RiemannHypothesis`; Wave K6.5 is stopped at the
+single explicit source-aware boundary-completion theorem rather than closed
+by an RH-equivalent admission.
+
+The complete `EEPRH` umbrella succeeds in **4,621 jobs**.
+
+### Wave K6.5R -- radius-coherent finite boundary residual
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerCollaredAPK65BoundaryResidual.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerCollaredAPK65BoundaryResidualAudit.lean`;
+- `audit/37_WAVE_K65_RADIUS_COHERENT_BOUNDARY_RESIDUAL.md`.
+
+The exact K6.5 residual is now defined and decomposed pointwise at every
+native-Xi zero as the finite profile-to-scalar boundary gap minus the
+correctly oriented fused-Hodge seam residual.  The earlier raw terminal
+residual is also related explicitly; it requires subtraction of the
+once-injected source energy which it counted twice.  The independent scalar
+QECC source-balance theorem rewrites the same residual as mixed energy plus
+positive hierarchy bulk minus retained root-source trace.
+
+The decomposition does not construct the missing limit.  It proves that the
+current K6.5 scalar completion requires both (i) oriented seam-tail decay and
+(ii) completed profile-flux/scalar-pairing agreement.  The latter is exactly
+the common hierarchy factor times the difference between two independently
+constructed carrier norm squares.  No authenticated isometric crosswalk
+between those norms exists in the current source.
+
+The production and focused-audit targets build in **4,156** and **4,157**
+jobs.  All nine printed load-bearing declarations use exactly `propext`,
+`Classical.choice`, and `Quot.sound`.  No constructor of
+`HasK65SourceAwareMixedMetricBoundaryCompletion` is asserted.
+
+The complete `EEPRH` umbrella succeeds in **4,623 jobs**.
+
+### Xi-zero oriented-seam endpoint reduction
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroOrientedSeamEndpointReduction.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroOrientedSeamEndpointReductionAudit.lean`;
+- `audit/38_XI_ZERO_ORIENTED_SEAM_ENDPOINT_REDUCTION.md`.
+
+The proposed endpoint-decay shortcut has been expanded on the actual
+source-aware positive occurrence carrier.  If the transported defect is
+`A_n = I_n + E_n` and `S_n` is the retained affine source, Lean proves
+
+```text
+orientedResidual_n
+  = (profileFlux_n - 2 ||I_n - S_n||^2)
+      - 2 ||E_n||^2
+      - 4 Re <I_n - S_n, E_n>.
+```
+
+The displayed signs are kernel-checked and agree with the
+orientation-corrected residual.  The endpoint polarization obeys the exact
+Cauchy--Schwarz envelope
+
+```text
+|endpointError_n|
+  <= 2 ||E_n||^2 + 4 ||I_n - S_n|| ||E_n||.
+```
+
+Thus the already proved `E_n -> 0` controls the endpoint term only after a
+uniform bound for the main interior/source defect is supplied.  Even then,
+the non-endpoint same-current Stokes gap
+`profileFlux_n - 2 ||I_n - S_n||^2` remains.  No sixfold-character theorem
+currently identifies this gap with zero or with a separately vanishing
+tail.  Consequently the oriented asymptotic closure remains uninhabited;
+the next target is the primitive finite incidence identity for this main
+gap, not endpoint decay alone.
+
+The production and focused-audit targets build in **4,155** and **4,156**
+jobs.  The complete `EEPRH` umbrella succeeds in **4,625 jobs**.  All four
+printed load-bearing theorems use exactly `propext`, `Classical.choice`, and
+`Quot.sound`.
+
+### Xi-zero main-Stokes local-incidence feasibility gate
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroMainStokesLocalIncidenceGate.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroMainStokesLocalIncidenceGateAudit.lean`;
+- `audit/39_XI_ZERO_MAIN_STOKES_LOCAL_INCIDENCE_GATE.md`.
+
+The requested root/first-step coordinate test has isolated a carrier-level
+stop condition before any telescoping claim.  The analytic cutoff radius and
+the collared AP refinement depth are separate indices; varying the latter
+from zero to one leaves `canonicalXiZeroMainStokesGap` definitionally
+unchanged.  At analytic radius zero the affine theta source is the zero
+`L²` profile and lies in the coherent K6.1 range.  At radius one, and at
+every positive radius, the actual K6.4 singleton source occurrence is
+nonzero and provably lies outside that range.  A fixed CAP-coordinate
+recovery map proves source nonvanishing without a Xi-zero premise.
+
+Therefore the remaining finite Stokes ledger requires a new authenticated
+source-aware **affine** orbit/cocycle.  It cannot be obtained by forcing the
+singleton source into the existing coherent linear range, which would
+contradict the compiled non-membership theorem.  No oriented asymptotic
+closure or RH theorem is asserted.
+
+The production and focused-audit targets build in **4,156** and **4,157**
+jobs.  All nine printed declarations use exactly `propext`,
+`Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
+in **4,627** jobs.
+### Wave K6.6 -- source-aware affine orbit and two-clock refinement audit
+
+The positive-radius source-range obstruction is repaired by the compiled
+flat `SourceAwareAffineOrbitCurrent`.  It retains the complete K4/K5 shallow
+current, the coherent K6.2 Duhamel orbit, and the independent K6.4
+stationary-H affine source in one record without forcing the source into the
+coherent linear range.  Root source read, exact K4 forgetfulness, K4 kernel
+membership, K5-state recovery, and the same-current Duhamel/source pair read
+are proved.
+
+The refinement audit makes the two clocks explicit.  Collared-depth
+refinement has an identically zero affine cocycle.  The analytic-radius
+cocycle is separately normalized as the Duhamel increment minus the
+stationary-H source increment and is independent of collared depth.  No
+existing theorem identifies that horizontal cocycle with an oriented
+collared boundary coboundary.  Thus the exact remaining construction is a
+primitive cross-clock incidence law followed by its radius telescope; it was
+not assumed as a certificate field.  See
+`audit/40_XI_ZERO_AFFINE_SOURCE_ORBIT.md`.
+### Wave K6.7 -- primitive cross-clock incidence feasibility gate
+
+The analytic-radius 180-face increment and its literal 2,430-edge collared
+boundary coboundary are now compiled.  A correctly typed cross-clock boundary
+read and the desired finite incidence equation are defined.
+
+The first radius step triggers the strict stop condition.  Its affine
+occurrence cocycle is outside the coherent K6.1 range: both Duhamel endpoints
+and the radius-zero source are coherent, while the authenticated radius-one
+stationary-H source is not.  Hence no boundary read factoring through the
+existing coefficient-level K6.1 synthesis can satisfy the cross-clock
+incidence equation at radius zero.  The proof is exact and uses the compiled
+alternate-H-child separation theorem.
+
+The next required construction is a genuinely affine stationary-H
+edge-to-occurrence read, derived from primitive collared incidence and legal
+H-child phase data, followed by its radius naturality and telescope.  It was
+not postulated as a structure field.  See
+`audit/41_XI_ZERO_CROSS_CLOCK_INCIDENCE_FEASIBILITY.md`.
+
+Verification: the focused production-and-audit build completed in 4,159
+jobs, and the full `EEPRH` umbrella completed in 4,631 jobs.  The four
+principal feasibility theorems use only `propext`, `Classical.choice`, and
+`Quot.sound`.
+
+### Wave K6.8 -- augmented affine edge carrier, Gates A1--A3 foundation
+
+The cross-clock obstruction is now addressed by a separate, non-breaking
+augmented carrier rather than a global refactor.  It pairs the complete
+legacy 2,430-edge collared profile with an independent stationary-H source
+profile and keeps physical coupling in a separate proposition.  Exact
+forgetful theorems recover the compiled K4 current, its kernel equation, and
+the canonical K5 state without modifying any prior carrier.
+
+The primary generator-local `J_H` channel is also compiled.  It inserts the
+complete source profile at the authenticated stationary-H occurrence,
+applies structural boundary-role transport, and promotes into the positive
+CAP occurrence space.  Its canonical output equals the literal K6.4 affine
+source occurrence at the same analytic radius.
+
+The audit deliberately does not claim an inherited Hilbert structure for the
+legacy edge-profile product: only its honest normed complex-module instances
+exist.  A later metric must be constructed explicitly through a finite
+`PiLp 2` realization or an incidence energy form.  Alternate-H-child path
+independence, refinement naturality, cross-clock incidence, contraction or
+coboundary decay, the telescope, and unconditional RH all remain open.  See
+`audit/42_XI_ZERO_AUGMENTED_AFFINE_EDGE_CARRIER.md`.
+
+Verification: the focused production-and-audit build completed in 4,160
+jobs, and the full `EEPRH` umbrella completed in 4,633 jobs.  The six printed
+load-bearing theorems use only `propext`, `Classical.choice`, and
+`Quot.sound`.
+
+### Wave K6.9 -- augmented affine path transport, Gate A4
+
+The three exact stationary-H reverse paths are now evaluated on the local
+generator without unfolding the full 180-face carrier.  Their legal right-H
+slots are `[2, 0, 1]`, their sixfold frames are `[5, 3, 1]`, and the raw legal
+occurrences are provably distinct.  The existing diagonal arithmetic-role
+transport is also proved unable to relocate this support.
+
+The compiled A4 transport is a structural occurrence permutation on the
+complete flat multi-port profile followed by the existing boundary-role and
+positive CAP maps.  It sends every selected path seed to the literal A3
+stationary-H read.  Independently, exact common-rigid normalization gives the
+same oriented left-F seam read for all three paths.  Hence their bundled
+generator-local global boundary reads agree.
+
+The result deliberately preserves local-global memory.  Recurrent paths five
+and three have right contact step 5, while path one has right contact step 8;
+Lean proves these full ledgers differ and proves that global-frame rotation
+alone cannot identify them.  Thus Gate A4 is closed only at the local
+transported-read level.  Packaging this coordinate transport into the
+authenticated rectangular hull/fractile refinement map, together with
+continuity and norm control, remains Gate A5.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroAugmentedAffinePathTransportA4.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroAugmentedAffinePathTransportA4Audit.lean`;
+- `audit/43_XI_ZERO_AUGMENTED_AFFINE_PATH_TRANSPORT_A4.md`.
+
+Verification: the focused production-and-audit build completed in **4,161
+jobs**.  All printed load-bearing declarations use only `propext`,
+`Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
+in **4,635 jobs**.
+
+### Wave K6.10 -- augmented affine continuous promotion, Gate A5 stop condition
+
+The generator-local A4 occurrence permutation is now bundled as a genuine
+complex-linear isometric equivalence of the complete occurrence `PiLp 2`
+carrier.  Its continuous-linear form agrees definitionally with the raw A4
+coordinate transport, preserves every state norm, and has operator norm at
+most one.
+
+The augmented promotion `M_aff` is the composition of the old carrier's
+second projection, a path-specific isometric stationary-H singleton
+insertion, and the A4 reindexing.  Lean proves, for every augmented edge state
+and every alternate path,
+
+```text
+M_aff phase state = thetaSourceOccurrenceSeed state.source
+||M_aff phase state|| = ||state.source||
+||M_aff phase|| <= 1.
+```
+
+Thus the promotion is path independent, parameter independent, and strictly
+supported at the single authenticated source occurrence.  On every current
+satisfying the existing augmented physical-incidence predicate, the promoted
+profile is the literal cross-role theta source from that same shallow
+current.
+
+The full A5 hull/fractile restriction reaches the mandated stop condition.
+The repository has an exact productive-branch closure, but still has no
+concrete `CAPPhysicalHullCoupling` and no authenticated value of
+`CAPDirectedEdgePairPhysicalCrosswalk` for the actual seed-occurrence and
+fractile-refinement predicates.  A typed `A5PhysicalHullFractileControl`
+interface records precisely those missing data without inhabiting it.  Hence
+no rectangular refinement naturality, cross-clock telescope, or RH result is
+claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroAugmentedAffineContinuousPromotionA5.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroAugmentedAffineContinuousPromotionA5Audit.lean`;
+- `audit/44_XI_ZERO_AUGMENTED_AFFINE_CONTINUOUS_PROMOTION_A5.md`.
+
+Verification: the focused production-and-audit build completed in **4,162
+jobs**.  Every printed load-bearing declaration uses only `propext`,
+`Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
+in **4,637 jobs**.
+
+### Wave K6.11 -- augmented discrete source-aware commuting square, Gate A6
+
+The Gate-A6 implementation uses an independent finite interface rather than
+attempting to inhabit the incompatible legacy continuous-hull type.
+`CAPDiscreteHullCoupling` packages the exact A4 coordinate permutation,
+selected stationary-H source transport, seam-read path independence, and a
+generator-local typed-address crosswalk.  The latter is deliberately not a
+value of `CAPDirectedEdgePairPhysicalCrosswalk`, because the available finite
+tables do not authenticate contracted-fractile realization.
+
+The augmented boundary retains the literal 2,430-by-180 collared cellular
+boundary on its geometric coordinate and the stationary-H source fibre on a
+separate coordinate.  The augmented face substitution applies the complete
+180-face `S2_col` and fixes the affine source.  The operator identity
+
+```text
+M_aff o partial2_aug = partial_occ o M_aff_edge
+```
+
+is compiled as an equality of top-level complex linear-map compositions and
+holds after every finite face-substitution iterate.
+
+The exact scope theorem also proves that `M_aff` ignores the legacy geometric
+edge coordinate.  Consequently this is a discrete **source-aware** square,
+not a physical hull/fractile chain map or an independently derived
+2,430-edge substitution.  The radius `0 -> 1` cross-clock cocycle identity,
+asymptotic Stokes closure, and terminal RH result remain open.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroAugmentedCommutingSquareA6.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroAugmentedCommutingSquareA6Audit.lean`;
+- `audit/45_XI_ZERO_AUGMENTED_DISCRETE_COMMUTING_SQUARE_A6.md`.
+
+Verification: the focused production-and-audit build completed in **4,163
+jobs**.  The three local address theorems use no axioms; every other printed
+load-bearing declaration uses only `propext`, `Classical.choice`, and
+`Quot.sound`.  No native-evaluator axiom occurs in this A6 certificate.  The
+complete `EEPRH` umbrella succeeds in **4,639 jobs**.
+
+### Wave K6.12 -- Gate A7 finite metric and strict-contraction stop condition
+
+The Gate-A7 finite energy is now defined by pulling the A6 augmented boundary
+through the already certified A5 promotion into the existing occurrence
+`PiLp 2` Hilbert norm.  No custom inner product, coordinate-weighted norm, or
+global `Finset.sum` expansion is introduced.  Lean proves
+
+```text
+E_A7(phase, face, source) = 2 * ||source||^2 >= 0
+||M_aff phase|| <= 1.
+```
+
+The required local radius `0 -> 1` feasibility test also compiles.  The
+actual horizontal affine radius cocycle is exactly independent of collared
+depth, while its first-radius value is nonzero.  Its energy is therefore
+strictly positive and satisfies
+
+```text
+E_radius(sigma, tau, 0, depth + 1)
+  = E_radius(sigma, tau, 0, depth).
+```
+
+Lean consequently proves
+`no_strict_allDepth_horizontalRadiusContraction`: no constant `q < 1` can
+give a uniform all-depth contraction of that energy.  This is the mandated
+mathematical stop condition, not a compilation or type-class failure.  The
+A5 estimate is nonexpansive only; a Cauchy--Schwarz bound cannot turn the
+exact nonzero factor `1` into decay.
+
+Gate A7 is therefore **not closed**.  The remaining admissible branch is a
+new exact oriented-coboundary/telescoping identity (or an independently
+derived decaying quotient residual).  No asymptotic Stokes closure or RH
+conclusion is claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroAllDepthContractionA7.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroAllDepthContractionA7Audit.lean`;
+- `audit/46_XI_ZERO_ALL_DEPTH_CONTRACTION_A7_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build completed in **4,164
+jobs**.  Every printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
+in **4,641 jobs**.

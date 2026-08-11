@@ -22,11 +22,12 @@ child/source pairing.
 
 Thus Panel 5 is initialized with its correct finite metric and exact
 boundary matrix, but the claimed PSD implication is refuted at depth zero.
-The final section audits the proposed source-aware repair.  Adding the
-literal source norm gives the three-term finite Stokes form, repairs the
-phase-5 root spike exactly, and exposes the still-required universal PSD
-theorem.  It is not identified with the already constructed canonical
-Duhamel energy without a typed same-current intertwiner.
+The final section distinguishes that one-ended candidate from the genuine
+two-ended Green--Stokes balance.  Subtracting the return trace from the root
+trace gives exactly twice the retained source norm, hence a universal finite
+PSD theorem on the complete collared face carrier.  Identifying this finite
+energy with the independently constructed canonical Duhamel energy still
+requires a typed same-current intertwiner.
 No continuous completion, Xi-zero premise, critical-line law, or RH theorem
 is used.
 -/
@@ -42,8 +43,17 @@ open NativeCanonicalEulerCollaredAPKCrossClosure
 open NativeCanonicalEulerCollaredAPFaceDrivenK4
 open NativeCanonicalEulerPhysicalCollarFiberExtension
 open NativeCanonicalEulerPhysicalCollarInclusionGate
+open NativeCanonicalEulerFusedHodgeCarrier
+open NativeCanonicalEulerFusedHodgeDuhamelFiniteCarrier
+open NativeCanonicalEulerFusedHodgeDuhamelPhysicalMixedTrace
+open NativeCanonicalEulerFusedHodgePositiveCrossRoleOccurrenceGreen
+open NativeCanonicalEulerFusedHodgeProfileXiCompletion
+open CAPAPDirectedWords
 
 noncomputable section
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 10000
 
 /-! ## The genuine localized Hilbert Gram form -/
 
@@ -115,6 +125,132 @@ def faceDrivenDtNBoundaryPairing
     (current : FaceDrivenCollaredAPK4Current sigma tau) : ℝ :=
   collaredAPFaceRealPairing current.childProfile current.sourceProfile
 
+/-- The face-driven hierarchy defect before using the kernel equation. -/
+def faceDrivenSourceDefect
+    {sigma tau : ℝ}
+    (current : FaceDrivenCollaredAPK4Current sigma tau) :
+    CollaredAPSourceProfileState :=
+  current.parentProfile - current.childProfile
+
+/-- Root trace paired with the hierarchy defect. -/
+def faceDrivenRootSourceTrace
+    {sigma tau : ℝ}
+    (current : FaceDrivenCollaredAPK4Current sigma tau) : ℝ :=
+  2 * collaredAPFaceRealPairing current.parentProfile
+    (faceDrivenSourceDefect current)
+
+/-- Return trace paired with the same hierarchy defect. -/
+def faceDrivenReturnSourceTrace
+    {sigma tau : ℝ}
+    (current : FaceDrivenCollaredAPK4Current sigma tau) : ℝ :=
+  2 * collaredAPFaceRealPairing current.childProfile
+    (faceDrivenSourceDefect current)
+
+/-- Correct two-ended Hilbert Green--Stokes energy. -/
+def faceDrivenTwoEndedStokesEnergy
+    {sigma tau : ℝ}
+    (current : FaceDrivenCollaredAPK4Current sigma tau) : ℝ :=
+  faceDrivenRootSourceTrace current -
+    faceDrivenReturnSourceTrace current
+
+/-- The two boundary traces differ by twice the Hilbert Gram energy of the
+same hierarchy defect. -/
+theorem faceDrivenTwoEndedStokesEnergy_eq_two_gram
+    {sigma tau : ℝ}
+    (current : FaceDrivenCollaredAPK4Current sigma tau) :
+    faceDrivenTwoEndedStokesEnergy current =
+      2 * collaredAPFaceGramEnergy (faceDrivenSourceDefect current) := by
+  classical
+  unfold faceDrivenTwoEndedStokesEnergy faceDrivenRootSourceTrace
+    faceDrivenReturnSourceTrace faceDrivenSourceDefect
+    collaredAPFaceGramEnergy collaredAPFaceRealPairing
+  rw [← mul_sub, ← Finset.sum_sub_distrib]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro face _
+  simp only [Pi.sub_apply, inner_sub_left, Complex.sub_re]
+
+/-- Universal Hilbert-space PSD theorem on the full face-driven carrier. -/
+theorem faceDrivenTwoEndedStokesEnergy_nonnegative
+    {sigma tau : ℝ}
+    (current : FaceDrivenCollaredAPK4Current sigma tau) :
+    0 ≤ faceDrivenTwoEndedStokesEnergy current := by
+  rw [faceDrivenTwoEndedStokesEnergy_eq_two_gram]
+  exact mul_nonneg (by norm_num)
+    (collaredAPFaceGramEnergy_nonnegative (faceDrivenSourceDefect current))
+
+/-- On the physical kernel, the retained source profile is definitionally
+the same hierarchy defect used by the two-ended Green law. -/
+theorem faceDrivenPhysicalKernel_sourceProfile_eq_defect
+    {sigma tau : ℝ}
+    (state : FaceDrivenPhysicalKernelState sigma tau) :
+    state.current.sourceProfile = faceDrivenSourceDefect state.current := by
+  have hrows := congrArg FaceDrivenCollaredAPK4Rows.hierarchyRow state.kernel
+  funext face
+  have hface := congrFun hrows face
+  change
+    -state.current.parentProfile face + state.current.childProfile face +
+        state.current.sourceProfile face = 0 at hface
+  change
+    state.current.sourceProfile face =
+      state.current.parentProfile face - state.current.childProfile face
+  apply eq_sub_iff_add_eq.mpr
+  apply sub_eq_zero.mp
+  abel_nf at hface ⊢
+  exact hface
+
+/-- Same-current Green--Stokes energy, written with the actual source field
+stored in a kernel current. -/
+def faceDrivenPhysicalKernelStokesEnergy
+    {sigma tau : ℝ}
+    (state : FaceDrivenPhysicalKernelState sigma tau) : ℝ :=
+  2 * collaredAPFaceRealPairing state.current.parentProfile
+        state.current.sourceProfile -
+    2 * collaredAPFaceRealPairing state.current.childProfile
+        state.current.sourceProfile
+
+theorem faceDrivenPhysicalKernelStokesEnergy_eq_twoEnded
+    {sigma tau : ℝ}
+    (state : FaceDrivenPhysicalKernelState sigma tau) :
+    faceDrivenPhysicalKernelStokesEnergy state =
+      faceDrivenTwoEndedStokesEnergy state.current := by
+  unfold faceDrivenPhysicalKernelStokesEnergy
+    faceDrivenTwoEndedStokesEnergy faceDrivenRootSourceTrace
+    faceDrivenReturnSourceTrace
+  rw [faceDrivenPhysicalKernel_sourceProfile_eq_defect state]
+
+theorem faceDrivenPhysicalKernelStokesEnergy_eq_two_sourceGram
+    {sigma tau : ℝ}
+    (state : FaceDrivenPhysicalKernelState sigma tau) :
+    faceDrivenPhysicalKernelStokesEnergy state =
+      2 * collaredAPFaceGramEnergy state.current.sourceProfile := by
+  rw [faceDrivenPhysicalKernelStokesEnergy_eq_twoEnded,
+    faceDrivenTwoEndedStokesEnergy_eq_two_gram,
+    faceDrivenPhysicalKernel_sourceProfile_eq_defect]
+
+theorem faceDrivenPhysicalKernelStokesEnergy_nonnegative
+    {sigma tau : ℝ}
+    (state : FaceDrivenPhysicalKernelState sigma tau) :
+    0 ≤ faceDrivenPhysicalKernelStokesEnergy state := by
+  rw [faceDrivenPhysicalKernelStokesEnergy_eq_two_sourceGram]
+  exact mul_nonneg (by norm_num)
+    (collaredAPFaceGramEnergy_nonnegative state.current.sourceProfile)
+
+/-- Canonical all-depth two-ended finite Stokes energy. -/
+def canonicalFaceDrivenPhysicalKernelStokesEnergy
+    {sigma tau : ℝ}
+    (cutoff : FusedHodgeThetaCutoff sigma tau)
+    (depth : ℕ) : ℝ :=
+  faceDrivenPhysicalKernelStokesEnergy
+    (canonicalFaceDrivenPhysicalKernelState cutoff depth)
+
+theorem canonicalFaceDrivenPhysicalKernelStokesEnergy_nonnegative
+    {sigma tau : ℝ}
+    (cutoff : FusedHodgeThetaCutoff sigma tau)
+    (depth : ℕ) :
+    0 ≤ canonicalFaceDrivenPhysicalKernelStokesEnergy cutoff depth :=
+  faceDrivenPhysicalKernelStokesEnergy_nonnegative _
+
 /-- Exact scalar pairing on the integral 180-face skeleton. -/
 def exactCollaredAPFacePairing
     (left right : ExactCollaredAPFaceState) : ℤ :=
@@ -178,15 +314,10 @@ theorem exactPhase5RootColumnEnergy_pos :
       0 < (collaredSubstitution2Integral child phase5RootFace) ^ 2 := by
     rw [hchild]
     norm_num
-  have hle :
-      (collaredSubstitution2Integral child phase5RootFace) ^ 2 ≤
-        exactPhase5RootColumnEnergy := by
-    unfold exactPhase5RootColumnEnergy
-    exact Finset.single_le_sum
-      (fun other _ => sq_nonneg
-        (collaredSubstitution2Integral other phase5RootFace))
-      (Finset.mem_univ child)
-  exact lt_of_lt_of_le hone hle
+  unfold exactPhase5RootColumnEnergy
+  exact Finset.sum_pos' (fun other _ =>
+    sq_nonneg (collaredSubstitution2Integral other phase5RootFace))
+    ⟨child, Finset.mem_univ child, hone⟩
 
 @[simp]
 theorem exactCollaredAPFaceInflation_phase5Delta
@@ -204,25 +335,32 @@ theorem exactFaceDrivenDtNBoundaryPairing_phase5Delta :
   classical
   unfold exactFaceDrivenDtNBoundaryPairing exactCollaredAPFacePairing
     exactPhase5RootColumnEnergy
-  simp_rw [exactCollaredAPFaceInflation_phase5Delta]
+  have hinflation :
+      exactCollaredAPFaceInflation exactCanonicalCollaredAPFaceDelta =
+        fun child => collaredSubstitution2Integral child phase5RootFace := by
+    funext child
+    exact exactCollaredAPFaceInflation_phase5Delta child
+  rw [hinflation]
   simp only [Pi.sub_apply, mul_sub]
   rw [Finset.sum_sub_distrib]
   have hfirst :
       (∑ face : CollaredAP2FaceGenerator,
         collaredSubstitution2Integral face phase5RootFace *
           exactCanonicalCollaredAPFaceDelta face) = 0 := by
-    rw [Finset.sum_eq_single phase5RootFace]
-    · simp
-    · intro other _ hne
-      simp [exactCanonicalCollaredAPFaceDelta, hne]
-    · simp
+    apply Finset.sum_eq_zero
+    intro face _
+    by_cases hface : face = phase5RootFace
+    · subst face
+      simp
+    · simp [exactCanonicalCollaredAPFaceDelta, phase5RootFace, hface]
   rw [hfirst]
-  ring
+  simp only [zero_sub]
+  congr 1
 
 theorem exactFaceDrivenDtNBoundaryPairing_phase5Delta_neg :
     exactFaceDrivenDtNBoundaryPairing exactCanonicalCollaredAPFaceDelta < 0 := by
   rw [exactFaceDrivenDtNBoundaryPairing_phase5Delta]
-  exact neg_neg.mpr exactPhase5RootColumnEnergy_pos
+  linarith [exactPhase5RootColumnEnergy_pos]
 
 /-- Decisive Panel-5 result: removing the silent anti-diagonal does not by
 itself make the source-aware DtN boundary matrix PSD. -/
@@ -243,8 +381,73 @@ def exactFaceDrivenSourceEnergy
   let source := parent - exactCollaredAPFaceInflation parent
   exactCollaredAPFacePairing source source
 
-/-- The literal three-term Stokes candidate: bare child/source response plus
-the retained source norm. -/
+/-! ### The genuine two-ended finite Green--Stokes form -/
+
+/-- Root/source trace of the exact face-driven current.  The factor `2`
+matches the normalization of the already proved Duhamel mixed-trace law. -/
+def exactFaceDrivenRootSourceTrace
+    (parent : ExactCollaredAPFaceState) : ℤ :=
+  let source := parent - exactCollaredAPFaceInflation parent
+  2 * exactCollaredAPFacePairing parent source
+
+/-- Return/source trace of the same exact face-driven current. -/
+def exactFaceDrivenReturnSourceTrace
+    (parent : ExactCollaredAPFaceState) : ℤ :=
+  let child := exactCollaredAPFaceInflation parent
+  let source := parent - child
+  2 * exactCollaredAPFacePairing child source
+
+/-- The finite physical energy is the difference between the two boundary
+traces of one current, not either boundary trace in isolation. -/
+def exactFaceDrivenTwoEndedStokesEnergy
+    (parent : ExactCollaredAPFaceState) : ℤ :=
+  exactFaceDrivenRootSourceTrace parent -
+    exactFaceDrivenReturnSourceTrace parent
+
+/-- Exact finite Green--Stokes identity on the complete 180-face carrier. -/
+theorem exactFaceDrivenTwoEndedStokesEnergy_eq_two_sourceEnergy
+    (parent : ExactCollaredAPFaceState) :
+    exactFaceDrivenTwoEndedStokesEnergy parent =
+      2 * exactFaceDrivenSourceEnergy parent := by
+  classical
+  unfold exactFaceDrivenTwoEndedStokesEnergy
+    exactFaceDrivenRootSourceTrace exactFaceDrivenReturnSourceTrace
+    exactFaceDrivenSourceEnergy exactCollaredAPFacePairing
+  rw [← mul_sub, ← Finset.sum_sub_distrib]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro face _
+  dsimp
+  ring
+
+theorem exactFaceDrivenSourceEnergy_nonnegative
+    (parent : ExactCollaredAPFaceState) :
+    0 ≤ exactFaceDrivenSourceEnergy parent := by
+  classical
+  unfold exactFaceDrivenSourceEnergy exactCollaredAPFacePairing
+  exact Finset.sum_nonneg fun face _ =>
+    mul_self_nonneg
+      (parent face - exactCollaredAPFaceInflation parent face)
+
+/-- Panel-5 finite PSD theorem for the correct two-ended physical form. -/
+theorem exactFaceDrivenTwoEndedStokesEnergy_nonnegative
+    (parent : ExactCollaredAPFaceState) :
+    0 ≤ exactFaceDrivenTwoEndedStokesEnergy parent := by
+  rw [exactFaceDrivenTwoEndedStokesEnergy_eq_two_sourceEnergy]
+  exact mul_nonneg (by norm_num) (exactFaceDrivenSourceEnergy_nonnegative parent)
+
+/-- Universal finite PSD statement for the two-ended face-driven form. -/
+def FaceDrivenExactTwoEndedStokesIsPositiveSemidefinite : Prop :=
+  ∀ parent : ExactCollaredAPFaceState,
+    0 ≤ exactFaceDrivenTwoEndedStokesEnergy parent
+
+theorem faceDrivenExactTwoEndedStokesIsPositiveSemidefinite :
+    FaceDrivenExactTwoEndedStokesIsPositiveSemidefinite :=
+  exactFaceDrivenTwoEndedStokesEnergy_nonnegative
+
+/-- The older one-ended candidate: bare child/source response plus the
+retained source norm.  It is kept as an audit object; the physical PSD form
+above uses the difference of root and return traces. -/
 def exactFaceDrivenSourceAwareStokesPairing
     (parent : ExactCollaredAPFaceState) : ℤ :=
   exactFaceDrivenDtNBoundaryPairing parent +
@@ -325,21 +528,51 @@ that transport. -/
 theorem canonicalFusedDuhamelPhysicalEnergy_nonnegative
     (sigma tau : ℝ) (depth : ℕ) :
     0 ≤
-      NativeCanonicalEulerFusedHodgeDuhamelPhysicalMixedTrace.
-        canonicalFusedThetaDuhamelFinitePhysicalEnergy sigma tau depth :=
-  NativeCanonicalEulerFusedHodgeDuhamelPhysicalMixedTrace.
-    canonicalFusedThetaDuhamelFinitePhysicalEnergy_nonnegative sigma tau depth
+      canonicalFusedThetaDuhamelFinitePhysicalEnergy sigma tau depth :=
+  canonicalFusedThetaDuhamelFinitePhysicalEnergy_nonnegative sigma tau depth
 
-/-- Honest Panel-5 source-aware target.  An inhabitant must supply both the
-universal finite PSD theorem and a same-current identification with the
-already positive Duhamel energy.  No inhabitant is declared in this file. -/
+/-- Typed target for the remaining collared-to-Duhamel synthesis map.  The
+map must be fixed and linear, preserve the complete 180-face Gram energy,
+and carry the canonical collared hierarchy defect to the already proved
+positive Duhamel occurrence defect.  `hierarchyDepth` records the permitted
+cofinal synchronization of the two independently constructed refinements.
+No inhabitant is declared in this file. -/
+structure FaceDrivenDuhamelTraceIntertwiner where
+  toLinearMap :
+    CollaredAPSourceProfileState →ₗ[ℝ]
+      PositiveThetaProfileOccurrenceHilbert 0
+  hierarchyDepth : ℕ → ℕ
+  gramPreserving :
+    ∀ profile : CollaredAPSourceProfileState,
+      ‖toLinearMap profile‖ ^ 2 = collaredAPFaceGramEnergy profile
+  canonicalDefect :
+    ∀ sigma tau : ℝ, ∀ n : ℕ,
+      toLinearMap
+          (canonicalFaceDrivenPhysicalKernelState
+            (canonicalFusedHodgeThetaCutoffNat sigma tau n)
+            (hierarchyDepth n)).current.sourceProfile =
+        canonicalFusedThetaDuhamelFinitePositiveScaleDefect sigma tau n
+
+/-- Any genuine typed intertwiner identifies the two independently proved
+finite physical energies exactly. -/
+theorem faceDrivenDuhamelTraceIntertwiner_energyAgreement
+    (bridge : FaceDrivenDuhamelTraceIntertwiner)
+    (sigma tau : ℝ) (n : ℕ) :
+    canonicalFaceDrivenPhysicalKernelStokesEnergy
+        (canonicalFusedHodgeThetaCutoffNat sigma tau n)
+        (bridge.hierarchyDepth n) =
+      canonicalFusedThetaDuhamelFinitePhysicalEnergy sigma tau n := by
+  rw [canonicalFaceDrivenPhysicalKernelStokesEnergy,
+    faceDrivenPhysicalKernelStokesEnergy_eq_two_sourceGram,
+    ← bridge.gramPreserving,
+    bridge.canonicalDefect,
+    canonicalFusedThetaDuhamelFinitePhysicalEnergy_eq_two_norm_sq]
+
+/-- Honest post-K5 completion target.  Finite positivity is now a theorem;
+the remaining datum is the typed collared-to-Duhamel intertwiner. -/
 structure FaceDrivenSourceAwareStokesCompletionTarget : Prop where
-  finitePSD : FaceDrivenExactSourceAwareStokesIsPositiveSemidefinite
-  canonicalDuhamelEnergyPositive :
-    ∀ sigma tau : ℝ, ∀ depth : ℕ,
-      0 ≤
-        NativeCanonicalEulerFusedHodgeDuhamelPhysicalMixedTrace.
-          canonicalFusedThetaDuhamelFinitePhysicalEnergy sigma tau depth
+  finitePSD : FaceDrivenExactTwoEndedStokesIsPositiveSemidefinite
+  hasDuhamelIntertwiner : Nonempty FaceDrivenDuhamelTraceIntertwiner
 
 /-- Finite-only Panel-5 verdict. -/
 structure FaceDrivenK5FiniteVerdict : Prop where
@@ -352,20 +585,39 @@ structure FaceDrivenK5FiniteVerdict : Prop where
       0 ≤ faceDrivenPhysicalKernelGramEnergy
         (canonicalFaceDrivenPhysicalKernelState cutoff depth)
   dtnMatrixNotPSD : ¬ FaceDrivenExactDtNIsPositiveSemidefinite
+  exactTwoEndedPSD : FaceDrivenExactTwoEndedStokesIsPositiveSemidefinite
+  hilbertTwoEndedPSD :
+    ∀ {sigma tau : ℝ}
+      (current : FaceDrivenCollaredAPK4Current sigma tau),
+      0 ≤ faceDrivenTwoEndedStokesEnergy current
+  kernelSameCurrentEnergyIdentity :
+    ∀ {sigma tau : ℝ}
+      (state : FaceDrivenPhysicalKernelState sigma tau),
+      faceDrivenPhysicalKernelStokesEnergy state =
+        2 * collaredAPFaceGramEnergy state.current.sourceProfile
+  canonicalAllDepthStokesPSD :
+    ∀ {sigma tau : ℝ}
+      (cutoff : FusedHodgeThetaCutoff sigma tau) (depth : ℕ),
+      0 ≤ canonicalFaceDrivenPhysicalKernelStokesEnergy cutoff depth
   sourceAwareRootRepaired :
     exactFaceDrivenSourceAwareStokesPairing
         exactCanonicalCollaredAPFaceDelta = 1
   duhamelEnergyPositive :
     ∀ sigma tau : ℝ, ∀ depth : ℕ,
       0 ≤
-        NativeCanonicalEulerFusedHodgeDuhamelPhysicalMixedTrace.
-          canonicalFusedThetaDuhamelFinitePhysicalEnergy sigma tau depth
+        canonicalFusedThetaDuhamelFinitePhysicalEnergy sigma tau depth
 
 theorem faceDrivenK5FiniteVerdict : FaceDrivenK5FiniteVerdict where
   localizedGramPSD := collaredAPFaceGramEnergy_nonnegative
   canonicalAllDepthGramPSD :=
     canonicalFaceDrivenPhysicalKernelGramEnergy_nonnegative
   dtnMatrixNotPSD := not_faceDrivenExactDtNIsPositiveSemidefinite
+  exactTwoEndedPSD := faceDrivenExactTwoEndedStokesIsPositiveSemidefinite
+  hilbertTwoEndedPSD := faceDrivenTwoEndedStokesEnergy_nonnegative
+  kernelSameCurrentEnergyIdentity :=
+    faceDrivenPhysicalKernelStokesEnergy_eq_two_sourceGram
+  canonicalAllDepthStokesPSD :=
+    canonicalFaceDrivenPhysicalKernelStokesEnergy_nonnegative
   sourceAwareRootRepaired :=
     exactFaceDrivenSourceAwareStokesPairing_phase5Delta
   duhamelEnergyPositive := canonicalFusedDuhamelPhysicalEnergy_nonnegative

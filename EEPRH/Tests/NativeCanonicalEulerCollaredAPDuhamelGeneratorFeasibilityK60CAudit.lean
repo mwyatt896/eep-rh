@@ -1,0 +1,47 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPDuhamelGeneratorFeasibilityK60C
+
+/-!
+# Focused axiom audit for Gate K6.0C
+
+This file checks only the one-generator feasibility interfaces.  It does not
+open K6.1 or assert a global synthesis.
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeCanonicalEulerCollaredAPDuhamelGeneratorFeasibilityK60C
+
+#check primaryK60CParentFace_physical
+#check primaryK60CChildState_physical
+#check primaryK60CRefinementFrame_legal
+#check primaryK60CChildFace_refines
+#check collaredSubstitution2Integral_primaryK60CChild_parent
+#check primaryK60CChildFace_raw_refinement
+#check physicalCollarRoleTransitionPhase_eq_sideTransitions
+#check primaryK60C_orientation_chirality_agree
+#check primaryK60CContinuousOccurrenceAddress_legal
+#check primaryK60CGeneratorSynthesis_parent_eq_occurrence
+#check primaryK60CGeneratorSynthesis_energy
+#check canonicalCollaredDuhamelCurrent_primaryThetaSource
+#check canonicalCollaredDuhamelCurrent_primaryThetaSource_norm_pos
+#check k60CGeneratorFeasibilityCertificate
+
+#print axioms primaryK60CParentFace_physical
+#print axioms primaryK60CChildState_physical
+#print axioms primaryK60CRefinementFrame_legal
+#print axioms primaryK60CChildFace_refines
+#print axioms primaryK60CChildFace_raw_refinement
+#print axioms physicalCollarRoleTransitionPhase_eq_sideTransitions
+#print axioms primaryK60C_orientation_chirality_agree
+#print axioms primaryK60CContinuousOccurrenceAddress_legal
+#print axioms primaryK60CGeneratorSynthesis_parent_eq_occurrence
+#print axioms primaryK60CGeneratorSynthesis_energy
+#print axioms canonicalCollaredDuhamelCurrent_primaryThetaSource
+#print axioms canonicalCollaredDuhamelCurrent_primaryThetaSource_norm_pos
+#print axioms k60CGeneratorFeasibilityCertificate
+
+end AnalyticEEP
+end HatHull
+end EEPRH

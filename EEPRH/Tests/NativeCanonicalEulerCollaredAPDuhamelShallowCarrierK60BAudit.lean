@@ -1,0 +1,33 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPDuhamelShallowCarrierK60B
+
+open EEPRH HatHull AnalyticEEP
+open NativeCanonicalEulerCollaredAPDuhamelShallowCarrierK60B
+
+#check CollaredDuhamelCurrent
+#check IsPhysicalCollaredDuhamelCurrent
+#check canonicalCollaredDuhamelCurrent
+#check canonicalCollaredDuhamelCurrent_isPhysical
+#check collaredDuhamelForgetK4_canonical
+#check forget_K4
+#check faceDrivenCollaredAPK4_forget_eq_zero
+#check faceDrivenCollaredAPK4_forget_canonical_eq_zero
+#check collaredDuhamel_face_card
+#check collaredDuhamel_edge_card
+#check collaredDuhamelMellinRead_canonical
+#check collaredDuhamelXiRead_canonical
+#check collaredDuhamelDtNRead_canonical
+#check collaredDuhamelFiniteWeylRead_canonical
+#check k60BShallowCarrierCertificate
+
+#print axioms canonicalCollaredDuhamelCurrent_isPhysical
+#print axioms collaredDuhamelForgetK4_canonical
+#print axioms forget_K4
+#print axioms faceDrivenCollaredAPK4_forget_eq_zero
+#print axioms faceDrivenCollaredAPK4_forget_canonical_eq_zero
+#print axioms collaredDuhamel_face_card
+#print axioms collaredDuhamel_edge_card
+#print axioms collaredDuhamelMellinRead_canonical
+#print axioms collaredDuhamelXiRead_canonical
+#print axioms collaredDuhamelDtNRead_canonical
+#print axioms collaredDuhamelFiniteWeylRead_canonical
+#print axioms k60BShallowCarrierCertificate

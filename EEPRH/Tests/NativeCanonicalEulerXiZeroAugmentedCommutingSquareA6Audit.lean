@@ -1,0 +1,45 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerXiZeroAugmentedCommutingSquareA6
+
+namespace EEPRH.HatHull.AnalyticEEP
+namespace NativeCanonicalEulerXiZeroAugmentedCommutingSquareA6
+
+#check A6PolygonalSeedOccurs
+#check A6PolygonalPairRefines
+#check a6PolygonalSeedOccurs
+#check a6PolygonalFirstRefines
+#check a6PolygonalLoopRefines
+#check A6DiscreteDirectedEdgePairCrosswalk
+#check a6PolygonalDirectedEdgePairCrosswalk
+#check CAPDiscreteHullCoupling
+#check capDiscreteHullCoupling
+#check A6AugmentedFaceState
+#check a6AugmentedCollaredBoundaryLinear
+#check a6AugmentedCollaredBoundaryLinear_geometric
+#check a6AugmentedCollaredBoundaryLinear_source
+#check a6AffineEdgeCrosswalkLinear
+#check a6OccurrenceBoundaryLinear
+#check a6AugmentedCommutingSquare_apply
+#check a6AugmentedCommutingSquare
+#check a6AugmentedFaceRefinementLinear
+#check a6AugmentedFaceRefinementIterate
+#check a6AugmentedFaceRefinementIterate_source
+#check a6AffineEdgeCrosswalk_refinement_naturality
+#check a6AugmentedCommutingSquare_allDepths
+#check stationaryHAffineContinuousPromotion_geometric_blind
+#check hasA5PhysicalHullFractileControl_implies_legacyCoupling
+
+#print axioms a6PolygonalSeedOccurs
+#print axioms a6PolygonalFirstRefines
+#print axioms a6PolygonalLoopRefines
+#print axioms capDiscreteHullCoupling
+#print axioms a6AugmentedCollaredBoundaryLinear_geometric
+#print axioms a6AugmentedCommutingSquare_apply
+#print axioms a6AugmentedCommutingSquare
+#print axioms a6AugmentedFaceRefinementIterate_source
+#print axioms a6AffineEdgeCrosswalk_refinement_naturality
+#print axioms a6AugmentedCommutingSquare_allDepths
+#print axioms stationaryHAffineContinuousPromotion_geometric_blind
+#print axioms hasA5PhysicalHullFractileControl_implies_legacyCoupling
+
+end NativeCanonicalEulerXiZeroAugmentedCommutingSquareA6
+end EEPRH.HatHull.AnalyticEEP

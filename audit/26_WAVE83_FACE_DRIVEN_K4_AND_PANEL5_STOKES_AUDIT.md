@@ -44,7 +44,7 @@ q_bare(delta) = - exactPhase5RootColumnEnergy < 0.
 
 Therefore ghost exclusion does not imply PSD of the bare DtN form.
 
-## Source-aware correction
+## One-ended source-aware diagnostic
 
 The source norm is a genuine quadratic form on the same 180-face domain:
 
@@ -52,7 +52,7 @@ The source norm is a genuine quadratic form on the same 180-face domain:
 sourceEnergy(p) = <p - S p, p - S p>.
 ```
 
-The corrected finite Stokes candidate is
+The older one-ended candidate is
 
 ```text
 q_Stokes(p) = q_bare(p) + sourceEnergy(p)
@@ -66,8 +66,47 @@ q_Stokes(delta) = 1
 sourceEnergy(delta) = exactPhase5RootColumnEnergy + 1.
 ```
 
-Thus the proposed correction really repairs the localized negative spike.
-This is not yet a universal PSD proof.
+Thus adding the source norm repairs the localized negative spike.  It is not
+the physical energy, however: it reads only one end of the same current and
+is not used as the final PSD theorem.
+
+## Two-ended finite Green--Stokes theorem
+
+The corrected physical form retains both boundary traces of one collared
+current:
+
+```text
+rootTrace(p)   = 2 <p,     p - S p>
+returnTrace(p) = 2 <S p,   p - S p>
+energy(p)      = rootTrace(p) - returnTrace(p).
+```
+
+Lean proves on the exact integral 180-face carrier
+
+```text
+energy(p) = 2 * <p - S p, p - S p> >= 0
+```
+
+for every profile `p`.  It separately proves the Hilbert-valued identity
+
+```text
+faceDrivenTwoEndedStokesEnergy(current)
+  = 2 * collaredAPFaceGramEnergy(parentProfile - childProfile)
+  >= 0.
+```
+
+On the K4 physical kernel, the hierarchy row proves that the current's
+stored `sourceProfile` is exactly `parentProfile - childProfile`.  Hence the
+same-current form satisfies
+
+```text
+faceDrivenPhysicalKernelStokesEnergy(state)
+  = 2 * collaredAPFaceGramEnergy(state.current.sourceProfile)
+  >= 0
+```
+
+at every finite depth.  This closes the finite PSD gate without adding a
+parameter-dependent scalar or assuming a Xi zero.
 
 ## Counterterm guardrail
 
@@ -92,10 +131,14 @@ energy and the exact three-term Green identity
 return trace + physical energy = root/source trace.
 ```
 
-Panel 5 still requires a typed same-current isometric/intertwining theorem
-transporting the finite collared Stokes form to that Duhamel energy for the
-canonical fused current.  Merely placing the two theorems in one import does
-not establish that equality.
+The module now states the exact typed bridge that would identify these two
+independently constructed positive energies.  A
+`FaceDrivenDuhamelTraceIntertwiner` must provide one fixed linear map from
+the full collared face profile to the positive Duhamel occurrence carrier,
+preserve the complete finite Gram energy, map the canonical defect to the
+canonical Duhamel defect, and choose a cofinal hierarchy-depth
+synchronization.  Lean proves that any such bridge yields exact equality of
+the finite physical energies.  No constructor is currently declared.
 
 ## Current verdict
 
@@ -103,10 +146,17 @@ not establish that equality.
 - Local Hilbert Gram PSD: proved.
 - Bare DtN PSD: refuted.
 - Source-aware root stabilization: proved at the exact phase-5 root.
-- Universal source-aware Stokes PSD: open.
-- Typed Duhamel/Fold/theta/Xi transport: open.
+- Universal exact two-ended Stokes PSD: proved.
+- Universal Hilbert-valued two-ended Stokes PSD: proved.
+- Same-current K4 source/defect identification: proved.
+- Canonical all-depth finite Stokes PSD: proved.
+- Typed collared-to-Duhamel trace intertwiner: open.
 - Gate K6 / infinite completion: not entered.
 
-Fresh verification of the Panel-5 additions is pending restoration of
-cloud-evicted `.lake` objects.  No build count or axiom census is claimed
-until that compile completes.
+Verification completed after restoring the local `.lake` objects:
+
+- exact target build: **4,140 jobs**;
+- focused K5 audit: successful;
+- full `EEPRH` umbrella build: **4,601 jobs**;
+- all audited theorems use only `propext`, `Classical.choice`, and
+  `Quot.sound`.

@@ -1,0 +1,52 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPDuhamelCoherentPhysicalSynthesisK61
+
+/-!
+# Focused axiom audit for Gate K6.1 coherent physical synthesis
+
+This audit checks the bounded synthesis, its exact counting energy, its
+bounded inverse on the authenticated coherent range, and the three distinct
+canonical ports.  It deliberately retains the separately compiled
+noninjectivity theorem for the larger unrestricted occurrence product.
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeCanonicalEulerCollaredAPDuhamelCoherentPhysicalSynthesisK61
+
+#check k61CoherentPositiveOccurrenceSynthesis_injective
+#check k61ConcreteAlternateOccurrenceVector_not_mem_coherentRange
+#check collaredDuhamelSynthesis_injective
+#check collaredDuhamelSynthesis_energy
+#check norm_collaredDuhamelSynthesis_le_one
+#check collaredDuhamelAnalysis_synthesis
+#check collaredToDuhamelIntertwiner_synthesis
+#check fusedBoundaryOccurrence_eq_k61Coherent
+#check k61CoherentPositiveOccurrenceSynthesis_scalePort
+#check k61CoherentPositiveOccurrenceSynthesis_boundaryReturnPort
+#check collaredDuhamelSynthesis_thetaSourcePort
+#check canonicalCollaredDuhamelCurrent_scalePort_preserved
+#check canonicalCollaredDuhamelCurrent_boundaryReturnPort_preserved
+#check canonicalCollaredDuhamelCurrent_thetaSourcePort_preserved
+#check k61CoherentPhysicalSynthesisCertificate
+
+#print axioms k61CoherentPositiveOccurrenceSynthesis_injective
+#print axioms k61ConcreteAlternateOccurrenceVector_not_mem_coherentRange
+#print axioms collaredDuhamelSynthesis_injective
+#print axioms collaredDuhamelSynthesis_energy
+#print axioms norm_collaredDuhamelSynthesis_le_one
+#print axioms collaredDuhamelAnalysis_synthesis
+#print axioms collaredToDuhamelIntertwiner_synthesis
+#print axioms fusedBoundaryOccurrence_eq_k61Coherent
+#print axioms k61CoherentPositiveOccurrenceSynthesis_scalePort
+#print axioms k61CoherentPositiveOccurrenceSynthesis_boundaryReturnPort
+#print axioms collaredDuhamelSynthesis_thetaSourcePort
+#print axioms canonicalCollaredDuhamelCurrent_scalePort_preserved
+#print axioms canonicalCollaredDuhamelCurrent_boundaryReturnPort_preserved
+#print axioms canonicalCollaredDuhamelCurrent_thetaSourcePort_preserved
+#print axioms k61CoherentPhysicalSynthesisCertificate
+
+end AnalyticEEP
+end HatHull
+end EEPRH
