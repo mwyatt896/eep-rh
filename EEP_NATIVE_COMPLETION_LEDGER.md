@@ -6788,3 +6788,51 @@ focused production-and-audit build completed in **4,165 jobs**, and the
 complete `EEPRH` umbrella succeeds in **4,643 jobs**.  Every printed
 load-bearing declaration depends only on `propext`, `Classical.choice`, and
 `Quot.sound`.
+
+### Wave K6.14 -- Gate A9 endpoint-vanishing reduction
+
+The endpoint theorem requested after A8 has been audited against the literal
+K6.4 declarations.  Both clocks are `ℕ`-indexed `atTop` sequences, so the
+proposed real-radius filter pullback is unnecessary.  The exact bundled
+normal form is
+
+```text
+A9 endpoint difference N
+  = K6.4 recovered Duhamel current N
+    - full-radius affine theta-source occurrence N
+    - radius-zero affine defect.
+```
+
+Using the compiled K6.4 strong-current theorem, Lean proves the necessary
+and sufficient condition
+
+```text
+A9 endpoint difference N -> 0
+  iff
+full-radius affine theta-source occurrence N
+  -> completed Duhamel interior - radius-zero affine defect.
+```
+
+The same equivalence is compiled for the finite A8 radius-cocycle sum.  The
+separate K6.4 endpoint-collar convergence is retained in the certificate but
+does not prove the affine-source limit: these are different sequences.
+K6.4 supplies fixed-window projective source persistence, not the displayed
+full-radius convergence.
+
+Gate A9 is therefore **not closed**.  The remaining work is an independently
+proved full-radius source-limit theorem, followed by a same-current bridge
+from the vector-valued A8 endpoint to the scalar oriented Stokes residual.
+No asymptotic Stokes closure, source-aware boundary completion, or RH
+conclusion is claimed.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroEndpointVanishingAuditA9.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroEndpointVanishingAuditA9Audit.lean`;
+- `audit/48_XI_ZERO_ENDPOINT_VANISHING_A9_STOP_CONDITION.md`.
+
+Verification: the focused production build completed in **4,165 jobs** and
+the focused production-and-audit build completed in **4,166 jobs**.  Every
+printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.  The complete `EEPRH` umbrella succeeds
+in **4,645 jobs**.

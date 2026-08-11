@@ -244,6 +244,38 @@ stopped until an independent coefficient-increment annihilation theorem, or
 an endpoint-vanishing theorem for this exact difference, is proved.  The
 asymptotic Stokes closure predicate and terminal RH suffix remain open.
 
+### Gate A9 -- endpoint-vanishing audit
+
+**Compiled exact reduction / stop condition.**  K6.4 and A8 are both
+`ℕ`-indexed `atTop` sequences, so no sequential pullback into a real-valued
+radius filter is necessary.  Expanding the complete bundled A8 endpoint in
+the existing positive occurrence Hilbert carrier gives
+
+```text
+endpointDifference N
+  = recoveredDuhamelCurrent N
+    - positiveThetaSourceOccurrence N
+    - radiusZeroAffineDefect.
+```
+
+At a native-Xi zero, K6.4 supplies convergence of the first term to the
+completed Duhamel interior.  Lean therefore proves the exact equivalence
+
+```text
+endpointDifference N -> 0
+  iff
+positiveThetaSourceOccurrence N
+  -> completedDuhamelInterior - radiusZeroAffineDefect.
+```
+
+The K6.4 endpoint-collar theorem does not discharge the right-hand side: the
+endpoint collar is a disappearing Duhamel component, whereas the affine
+theta source is a separate growing-cutoff sequence which K6.4 retains only
+projectively on fixed windows.  No full-radius source convergence theorem is
+present.  A future source-limit proof must also be followed by a same-current
+bridge from this vector endpoint statement to the scalar oriented Stokes
+residual.  Gate A9 stops at those two explicit obligations.
+
 ## 4. Mandatory stop conditions
 
 Stop without introducing a certificate field if any of the following occurs:
@@ -257,6 +289,8 @@ Stop without introducing a certificate field if any of the following occurs:
 6. an arbitrary basis or project-specific admission is required; or
 7. a Gate-A7 metric cannot be constructed from the finite incidence data
    without an arbitrary basis or parameter-dependent normalization.
+8. endpoint-collar decay is used as a substitute for the distinct
+   full-radius affine-source limit required by Gate A9.
 
 ## 5. Verification protocol
 
