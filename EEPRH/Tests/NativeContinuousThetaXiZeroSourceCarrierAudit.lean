@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaXiZeroSourceCarrier
+
+/-! Axiom audit for the source-retaining canonical Xi-zero carrier. -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaXiZeroSourceCarrierAudit
+
+open NativeContinuousThetaXiZeroSourceCarrier
+
+#check erase_bilateralThetaSourceCoefficientState_of_centeredXi
+#check canonicalCoefficientHilbert_ae_eq_erasedSourceProfile
+#check CanonicalClosedThetaSourceWitness
+#check canonicalClosedThetaSourceWitness
+
+#print axioms erase_bilateralThetaSourceCoefficientState_of_centeredXi
+#print axioms canonicalCoefficientHilbert_ae_eq_erasedSourceProfile
+#print axioms canonicalClosedThetaSourceWitness
+
+end NativeContinuousThetaXiZeroSourceCarrierAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

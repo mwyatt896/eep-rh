@@ -1,0 +1,22 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaHomogeneousSourceCarrierAudit
+
+namespace EEPRH
+namespace Tests
+
+open HatHull.AnalyticEEP.NativeContinuousThetaHomogeneousSourceCarrierAudit
+
+#check retainedNormalizedThetaEigenEdge_iff_sourceCompanion
+#check normalizedSourceCompanionResidual_at_zero
+#check retainedNormalizedThetaEigenEdge_at_zero_iff
+#check centeredXi_seam_and_homogeneous_edge_iff_companion
+#check normalizedThetaSourceFirstJet
+#check transport_and_visible_pencil_do_not_force_source_companion
+#check exists_transport_visible_without_homogeneous_source_edge
+
+#print axioms retainedNormalizedThetaEigenEdge_iff_sourceCompanion
+#print axioms centeredXi_seam_and_homogeneous_edge_iff_companion
+#print axioms transport_and_visible_pencil_do_not_force_source_companion
+#print axioms exists_transport_visible_without_homogeneous_source_edge
+
+end Tests
+end EEPRH

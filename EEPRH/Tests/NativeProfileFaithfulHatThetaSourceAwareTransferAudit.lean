@@ -1,0 +1,48 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareCanonicalTransfer
+
+/-!
+# Dependency audit for the source-aware marked Hat transfer
+
+This audit exposes the fixed multichannel unitary, the isometric marked
+synthesis, the exact two-endpoint packet residual, and the reality theorem.
+It intentionally contains no Xi-zero admission or RH hypothesis.
+-/
+
+namespace EEPRH
+namespace Tests
+namespace NativeProfileFaithfulHatThetaSourceAwareTransferAudit
+
+open HatHull AnalyticEEP
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareScaleUnitary
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareCayleyRelation
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareMarkedSynthesis
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareMarkedCayleyPackets
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareAdmissionAudit
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareCanonicalTransfer
+
+#check thetaSourceAwareScaleUnitary
+#check sourceAwareMarkedSynthesis
+#check norm_sourceAwareMarkedSynthesis
+#check thetaSourceAwareScaleUnitary_markedScaleInsertion
+#check thetaSourceAwareScaleUnitary_finiteMarkedSynthesis
+#check thetaSourceAwareScaleUnitary_packet_residual
+#check sourceAwareCayleyEigenEquation_packet_residual
+#check im_eq_zero_of_cayleyEigenEquation
+#check not_cayleyEigenEquation_sourceMemorySeed
+#check norm_sourceAwareCayleyPhase
+#check canonical_sourceAwareCayley_packet_residual
+#check canonicalThetaSourceMarkedPacket_residual
+#check norm_canonicalThetaSourceCoefficient
+
+#print axioms norm_sourceAwareMarkedSynthesis
+#print axioms thetaSourceAwareScaleUnitary_markedScaleInsertion
+#print axioms thetaSourceAwareScaleUnitary_packet_residual
+#print axioms im_eq_zero_of_cayleyEigenEquation
+#print axioms not_cayleyEigenEquation_sourceMemorySeed
+#print axioms canonical_sourceAwareCayley_packet_residual
+#print axioms canonicalThetaSourceMarkedPacket_residual
+#print axioms norm_canonicalThetaSourceCoefficient
+
+end NativeProfileFaithfulHatThetaSourceAwareTransferAudit
+end Tests
+end EEPRH

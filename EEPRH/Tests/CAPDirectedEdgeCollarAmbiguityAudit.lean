@@ -1,0 +1,35 @@
+import EEPRH.HatHull.CAPDirectedEdgeCollarAmbiguity
+
+/-!
+# Trust audit for the finite CAP collar-edge ambiguity certificate
+
+This focused audit prints the dependencies of every load-bearing geometric
+fact.  The semantic certificate interface is checked as a type only: no value
+of it is postulated or constructed here.
+-/
+
+open EEPRH.HatHull.CAPDirectedEdgeCollarAmbiguity
+
+#check HMiddleBacktrackCollarCertificate
+
+#print axioms hMiddlePositiveCandidate_step_one
+#print axioms hMiddleBacktrack_globalVector_orientation_zero
+#print axioms hMiddleBacktrack_absent_from_official_patch
+#print axioms officialCAPElementarySideLedger_length
+#print axioms hMiddlePositiveCandidate_support_ledger
+#print axioms hMiddlePositiveCandidate_opposite_support_ledger
+#print axioms hMiddlePositiveCandidate_supportScore
+#print axioms hMiddleBacktrackFittingPlacements_length
+#print axioms hMiddleBacktrackFittingPlacements_nodup
+#print axioms hMiddleBacktrack_supportScore_distribution
+#print axioms hMiddlePositiveCandidate_unique_score_five
+#print axioms hMiddlePositiveCandidate_unique_of_fitting_of_score_five
+#print axioms hMiddleReversePhase_realizes_reverseSide
+#print axioms hMiddleReverseHPhases_pairwise_ne
+#print axioms hMiddleReverseH_vertexCycles_rotate
+#print axioms hMiddleReverseH_geometricBoundarySegmentSets_eq
+#print axioms hMiddleReverseH_typedBoundarySegmentSets_pairwise_ne
+#print axioms hMiddlePositiveCandidate_controlPoint
+#print axioms hMiddleReverseH_controlPoints
+#print axioms hMiddleReverseH_controlPoints_pairwise_ne
+#print axioms hMiddlePositiveCandidate_ne_canonicalHChild

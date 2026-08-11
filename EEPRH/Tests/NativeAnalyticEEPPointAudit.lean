@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall
+
+/-!
+# Trust audit for the single-source analytic EEP refactor
+
+This file deliberately audits both the constructive source-coherence layer
+and the downstream no-circularity boundary.  It does not add an axiom or an
+inhabitant of the RH-equivalent selection predicate.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEP.NativeAnalyticEEPPoint.currentDensity_integrable
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEP.NativeAnalyticEEPPoint.coordinate_point
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEP.NativeAnalyticEEPPoint.finiteHierarchy_refine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEP.NativeAnalyticEEPPoint.finiteHierarchy_realizes
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEP.NativeAnalyticEEPPoint.mellinTransfer_commutes_scale
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEP.NativeAnalyticEEPPoint.current_noncollapse_at_outer_zero
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.currentDerivedMellinSelection_iff_criticalLine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.eepForwardAdmission_iff_criticalLine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.currentDerivedScalarDetailLedger_iff_selection
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.outer_zero_but_compression_boundary_nonzero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.outer_zero_is_legally_recovered_but_noncollapsed
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.riemannHypothesis_of_currentDerivedMellinSelection
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeAnalyticEEPBoundaryFirewall.riemannHypothesis_of_eepForwardAdmission

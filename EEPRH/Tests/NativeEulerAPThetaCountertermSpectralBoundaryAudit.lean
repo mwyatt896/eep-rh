@@ -1,0 +1,20 @@
+import EEPRH.AnalyticEEP.NativeEulerAPThetaCountertermSpectralBoundary
+
+/-! # Axiom audit: theta-counterterm spectral boundary -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPThetaCountertermSpectralBoundary
+
+#print axioms nativeThetaCAPCounterterm_eq_zero_iff
+#print axioms nativeThetaCAPCounterterm_ne_zero_iff
+#print axioms strictRightThetaCountertermZeroFree_iff_eepXi
+#print axioms centeredAlphaOfEulerParameter_im
+#print axioms strictRightZeroFree_of_countertermRealSpectralLaw
+#print axioms strictRightEEPXiZeroFree_of_countertermRealSpectralLaw
+
+end NativeEulerAPThetaCountertermSpectralBoundary
+end AnalyticEEP
+end HatHull
+end EEPRH

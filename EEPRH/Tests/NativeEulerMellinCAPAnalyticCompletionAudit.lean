@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion
+
+/-!
+Dependency audit for the Hat-inflation cutoff, exact two-port reconstruction,
+orthogonal finite energy ledger, Hilbert-norm completion, vanishing boundary
+port, bounded Mellin readout, reflection, and bundled global theorem.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.one_lt_hatInflationCutoff
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.tendsto_hatInflationCutoff
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.finiteHatMellinCollar_add_tail
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.finiteHatMellinCollar_orthogonal_tail
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.norm_weightedPairedMellinL2State_sq_eq_collar_add_tail
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.finiteHatMellinCollarState_tendsto
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.finiteHatMellinTailState_tendsto_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.weightedMellinReadout_finiteHatMellinCollarState_tendsto
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.finiteHatNativeXiReadout_tendsto
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerMellinCAPAnalyticCompletion.nativeEulerMellinCAPAnalyticCompletion

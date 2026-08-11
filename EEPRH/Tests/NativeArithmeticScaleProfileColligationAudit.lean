@@ -1,0 +1,36 @@
+import EEPRH.AnalyticEEP.NativeArithmeticScaleProfileColligation
+
+/-!
+# Audit: the authenticated arithmetic--scale profile colligation
+
+This audit keeps the decisive API visible.  The mixed role/orientation lift is
+parameter independent, isometric, commutes with logarithmic scale motion, and
+splits every complete profile defect into a visible parent term plus a genuine
+positive Hat-detail reservoir.
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeArithmeticScaleProfileColligationAudit
+
+open NativeArithmeticScaleProfileColligation
+
+#check complexArithmeticScaleResidualCharacter
+#check norm_complexArithmeticScaleResidualCharacter
+#check thetaProfileArithmeticScaleOccurrenceLift
+#check norm_thetaProfileArithmeticScaleOccurrenceLiftLinear
+#check thetaProfileArithmeticScale_energyLedger
+#check thetaProfileArithmeticScaleOccurrenceLift_logShift
+#check thetaProfileArithmeticScaleOccurrenceDefect_eq
+#check thetaProfileArithmeticScaleDefect_energyLedger
+#check thetaProfileArithmeticScaleOccurrenceLift_sourceRole
+
+#print axioms thetaProfileArithmeticScale_energyLedger
+#print axioms thetaProfileArithmeticScaleOccurrenceLift_logShift
+#print axioms thetaProfileArithmeticScaleDefect_energyLedger
+
+end NativeArithmeticScaleProfileColligationAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

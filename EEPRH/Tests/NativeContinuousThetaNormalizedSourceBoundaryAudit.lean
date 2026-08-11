@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaNormalizedSourceBoundaryAudit
+
+namespace EEPRH
+namespace Tests
+
+open HatHull.AnalyticEEP.NativeContinuousThetaNormalizedSourceBoundaryAudit
+
+#check normalizedThetaSource_zero
+#check normalizedThetaUpperSource_zero
+#check identity_seam_does_not_cancel_source_crossFlux
+#check identical_unit_trace_fails_source_erased_pureBoundary
+#check retained_source_row_repairs_unit_trace
+#check centeredXi_closes_but_does_not_erase_normalized_source
+
+end Tests
+end EEPRH

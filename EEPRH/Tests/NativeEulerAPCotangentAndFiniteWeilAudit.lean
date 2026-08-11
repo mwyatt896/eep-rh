@@ -1,0 +1,34 @@
+import EEPRH.AnalyticEEP.NativeEulerAPFiniteCotangentWeilRealization
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPCotangentAndFiniteWeilAudit
+
+open NativeEulerAPCotangentSymplecticLift
+open NativeEulerAPFiniteCotangentWeilRealization
+
+#check canonicalCotangentForm_self
+#check canonicalCotangentForm_swap
+#check cotangentLift
+#check cotangentLift_preserves_canonicalForm
+#check cotangentLift_trans
+#check reversibleEulerFoldCotangentLift_symplectic
+#check finitePermutationWaveEquiv_preserves_pairing
+#check finitePermutationWaveEquiv_preserves_energy
+#check finiteEulerRoleWeilOperator_preserves_pairing
+#check finiteEulerRoleWeilOperator_preserves_energy
+
+#print axioms canonicalCotangentForm_self
+#print axioms cotangentLift_preserves_canonicalForm
+#print axioms cotangentLift_trans
+#print axioms reversibleEulerFoldCotangentLift_symplectic
+#print axioms finitePermutationWaveEquiv_preserves_pairing
+#print axioms finitePermutationWaveEquiv_preserves_energy
+#print axioms finiteEulerRoleWeilOperator_preserves_pairing
+#print axioms finiteEulerRoleWeilOperator_preserves_energy
+
+end NativeEulerAPCotangentAndFiniteWeilAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

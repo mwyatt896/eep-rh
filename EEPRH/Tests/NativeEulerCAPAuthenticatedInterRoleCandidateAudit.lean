@@ -1,0 +1,31 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAuthenticatedInterRoleCandidate
+
+/-!
+# Axiom audit for the authenticated inter-role CAP candidate
+
+The declarations audited here must depend only on ordinary Lean/Mathlib
+foundations.  In particular, the finite construction contains no critical-line,
+weighted-admission, RH, or deficit-square-root hypothesis.
+-/
+
+open EEPRH HatHull AnalyticEEP
+open NativeEulerCAPAuthenticatedInterRoleCandidate
+
+#print axioms authenticatedFiveRoleSourceDetail_coarsening
+#print axioms authenticatedOccurrenceP_fiveRoleSourceSeed
+#print axioms norm_fiveRoleSourceSeed_sq
+#print axioms norm_fiveRoleSourceCoarse_sq
+#print axioms norm_fiveRoleSourceDetail_sq
+#print axioms authenticatedFiveRoleSourceVariance_eq_sum
+#print axioms authenticatedFiveRoleSourceVarianceTerm_nonnegative
+#print axioms authenticatedFiveRoleSourceVarianceTerm_P_pos
+#print axioms authenticatedFiveRoleSourceVariance_pos_of_P
+#print axioms authenticatedFiveRoleSourceVariance_nonnegative
+#print axioms authenticatedInterRoleOccurrenceCandidate_coarsening
+#print axioms authenticatedInterRoleOccurrenceCandidate_energy
+#print axioms finiteEulerAuthenticatedOccurrenceCandidate_coarsening
+#print axioms finiteEulerAuthenticatedOccurrenceCandidate_energy
+#print axioms finiteEulerAuthenticated_augmentedGreen_of_match
+#print axioms sourceVariance_zero_of_match_of_centered_boundary_zero
+#print axioms not_match_of_centered_boundary_zero_of_variance_pos
+#print axioms leftHalfPlane_of_authenticatedMatch_of_boundary_zero

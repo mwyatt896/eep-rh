@@ -1,0 +1,17 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerQECCPhysicalRoleScaleIncidence
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open NativeCanonicalEulerQECCPhysicalRoleScaleIncidence
+
+#check physicalHMiddleEndpointPoint_ne
+#check physicalRoleScaleBoundaryOperator_initial
+#check physicalRoleScaleBoundaryOperator_terminal
+#check physicalRoleScaleBoundaryOperator_endpoint_sum
+#check physicalRoleScaleIncidenceEnergy_eq
+#check physicalRoleScaleIncidenceEnergy_nonnegative
+#check physicalRoleScaleBoundaryOperator_eq_zero_iff
+#check qecCPhysicalRoleScaleIncidenceCertificate
+
+#print axioms qecCPhysicalRoleScaleIncidenceCertificate

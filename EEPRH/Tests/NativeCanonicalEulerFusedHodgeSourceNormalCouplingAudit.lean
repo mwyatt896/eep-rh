@@ -1,0 +1,21 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeSourceNormalCouplingAudit
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerFusedHodgeSourceNormalCouplingAuditTest
+
+open NativeCanonicalEulerFusedHodgeSourceNormalCouplingAudit
+
+#check fusedThetaVisible_orthogonal_sourceDetail
+#check directSumSourceNormalGreen_eq_scaleFlux
+#check completedDirectSumSourceNormalGreen_nonnegative_iff_sigma_le_half
+
+#print axioms fusedThetaVisible_orthogonal_sourceDetail
+#print axioms directSumSourceNormalGreen_eq_scaleFlux
+#print axioms completedDirectSumSourceNormalGreen_nonnegative_iff_sigma_le_half
+
+end NativeCanonicalEulerFusedHodgeSourceNormalCouplingAuditTest
+end AnalyticEEP
+end HatHull
+end EEPRH

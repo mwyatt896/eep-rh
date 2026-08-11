@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerPolarizedCAPXiBoundary
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerPolarizedCAPXiBoundaryAudit
+
+open NativeCanonicalEulerPolarizedCAPXiBoundary
+
+#check finiteCanonicalEulerPolarizedXiResidual_of_nativeXiZero
+#check EveryNativeXiZeroHasTwoSidedCompletedPolarizedCAPClosure
+#check nativeXiCriticalLine_of_twoSidedCompletedPolarizedCAPClosure
+#check riemannHypothesis_of_twoSidedCompletedPolarizedCAPClosure
+
+end NativeCanonicalEulerPolarizedCAPXiBoundaryAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

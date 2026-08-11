@@ -1,0 +1,15 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerThetaDuhamelFiniteCutoff
+
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerThetaDuhamelFiniteCutoff
+
+#check continuous_thetaDuhamelEnergyFiber
+#check memLp_two_finiteThetaDuhamelInteriorFunction
+#check finiteThetaDuhamelInteriorProfile
+#check finiteThetaDuhamelEndpointProfile
+#check finiteThetaDuhamelScaleDefectProfile_eq_interior_add_endpoint
+#check finiteThetaDuhamelInteriorProfile_eq_natural
+#check finiteThetaDuhamelEndpointProfile_eq_zeroSpecialized
+
+#print axioms finiteThetaDuhamelScaleDefectProfile_eq_interior_add_endpoint
+#print axioms finiteThetaDuhamelEndpointProfile_eq_zeroSpecialized

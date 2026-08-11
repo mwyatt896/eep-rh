@@ -1,0 +1,23 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaNormalizedSourceRelation
+
+namespace EEPRH
+namespace Tests
+
+open HatHull.AnalyticEEP
+open NativeContinuousThetaNormalizedSourceRelation
+
+#check normalizedThetaCoordinateFirstJet_eq_transport
+#check normalizedReservoirGeneratorJet_eq_neg_alpha
+#check normalizedThetaGaugeJet_eq_rawDivisionFree
+#check normalizedThetaSourceStateJet_reservoir_edge
+#check hasDerivAt_normalizedThetaCoordinate_transport
+#check divisionFreeThetaGauge_eq_normalizedThetaGauge
+#check normalizedThetaCoordinate_reservoir_edge
+#check normalizedSource_oneCellGreenIdentity
+#check normalized_visible_and_reservoir_rows_close
+#check normalizedSourceCompanionResidual
+#check normalizedThetaUpperCoordinate_reservoir_edge
+#check normalizedThetaBoundaryTrace_eq_of_centeredXi
+
+end Tests
+end EEPRH

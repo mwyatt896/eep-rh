@@ -1,0 +1,22 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaGraphBoundary
+
+/-!
+# Audit: graph boundary of profile-faithful Hat refinement
+-/
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaGraphBoundary
+
+#check canonicalThetaProfileReadoutSequence
+#check canonicalThetaProfileReadoutSequence_eq
+#check canonicalThetaProfileReadoutSequence_tendsto
+#check canonicalThetaDomainState
+#check canonicalThetaHatDepthResidualSequence
+#check canonicalThetaHatDepthResidual_tendsto_zero_iff
+#check canonicalThetaHatDepthResidual_eq_zero_iff_graph
+
+#print axioms canonicalThetaProfileReadoutSequence_tendsto
+#print axioms canonicalThetaHatDepthResidual_tendsto_zero_iff
+#print axioms canonicalThetaHatDepthResidual_eq_zero_iff_graph

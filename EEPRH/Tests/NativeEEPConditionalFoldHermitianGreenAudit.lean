@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeEEPConditionalFoldHermitianGreen
+
+open EEPRH.HatHull.AnalyticEEP.NativeEEPConditionalFoldHermitianGreen
+
+#print axioms hermitianSlotExpectation_eq_slotExpectation
+#print axioms hermitianSlotDetail_eq_slotDetail
+#print axioms hermitianSlotEnergy_eq_mean_add_green
+#print axioms hermitianConditionalGreenEnergy_nonneg
+#print axioms normSq_hermitianSlotExpectation_le_energy
+#print axioms nativeHermitianConditionalGreenFace
+

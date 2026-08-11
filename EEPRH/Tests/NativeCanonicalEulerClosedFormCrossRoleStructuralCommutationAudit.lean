@@ -1,0 +1,29 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerClosedFormCrossRoleStructuralCommutation
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerClosedFormCrossRoleStructuralCommutationAudit
+
+open NativeCanonicalEulerClosedFormCrossRoleStructuralCommutation
+
+#check APFaceSourceProfileState
+#check APFaceRoleProfileState
+#check apFaceRoleCharacter
+#check apFaceRoleTransitionPhase
+#check norm_apFaceRoleTransitionPhase
+#check apFaceTopologicalInflationLinear
+#check apFaceRoleTransportLinear
+#check apFaceCrossRoleIncidenceLinear
+#check apFaceCrossRoleIncidence_substitution_naturality
+#check apFaceCrossRoleIncidence_substitution_naturality_operator
+#check closedFormCrossRoleStructuralK2Certificate
+
+#print axioms apFaceCrossRoleIncidence_substitution_naturality
+#print axioms apFaceCrossRoleIncidence_substitution_naturality_operator
+#print axioms closedFormCrossRoleStructuralK2Certificate
+
+end NativeCanonicalEulerClosedFormCrossRoleStructuralCommutationAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

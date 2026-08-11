@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaXiZeroCanonicalCarrier
+
+/-! Axiom audit for the canonical closed Xi-zero positive carrier. -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaXiZeroCanonicalCarrierAudit
+
+open NativeContinuousThetaXiZeroCanonicalCarrier
+
+#check canonicalClosedThetaPositiveState
+#check canonicalClosedThetaPositiveState_ne_zero
+#check CanonicalClosedThetaGraphAdmission
+#check HasCanonicalPositiveAdmissionsForAllNativeXiZeros
+#check riemannHypothesis_of_canonicalPositiveAdmissions
+
+#print axioms closedThetaEnergyCoefficientHilbert_leftInverse
+#print axioms canonicalClosedThetaPositiveState_ne_zero
+#print axioms riemannHypothesis_of_canonicalPositiveAdmissions
+
+end NativeContinuousThetaXiZeroCanonicalCarrierAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

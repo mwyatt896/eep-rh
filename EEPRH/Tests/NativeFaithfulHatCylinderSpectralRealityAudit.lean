@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderSpectralReality
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeFaithfulHatCylinderSpectralReality
+
+#check inner_spectralHatQuarterTurn_skew
+#check inner_faithfulCAPCarrierQuarterTurn_skew
+#check faithfulCAPPositiveEmbedding_quarterTurn
+#check faithfulCAPGlobalGenerator_quarterTurn
+#check phaseIm_eq_zero_of_faithfulCAPCenteredMode
+
+#print axioms phaseIm_eq_zero_of_faithfulCAPCenteredMode

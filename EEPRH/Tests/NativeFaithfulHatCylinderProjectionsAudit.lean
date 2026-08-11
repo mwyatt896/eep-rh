@@ -1,0 +1,20 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderProjections
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeFaithfulHatCylinderProjections
+
+#check hatCylinderSynthesis_coarsen
+#check hatCylinderSynthesis_visible
+#check hatCylinderSynthesis_detail
+#check hatCylinder_visible_add_detail
+#check hatCylinderScaleMemoryColligation_involutive
+#check synthesizeHatCylinderScaleMemory_colligation
+#check hatCylinderScaleMemoryColligation_energy
+
+#print axioms hatCylinder_visible_add_detail
+#print axioms hatCylinderScaleMemoryColligation_involutive
+#print axioms synthesizeHatCylinderScaleMemory_colligation
+#print axioms hatCylinderScaleMemoryColligation_energy
+

@@ -1,0 +1,35 @@
+import EEPRH.AnalyticEEP.NativeEulerAPReversibleRoleScaleTransfer
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPReversibleRoleScaleTransferAudit
+
+open NativeEulerAPReversibleRoleScaleTransfer
+
+#check reversibleEulerUnfold_fold
+#check reversibleEulerFold_unfold
+#check reversibleEulerFoldEquiv
+#check reversibleEulerFold_primitiveSeed
+#check reversibleEulerUnfoldJacobian_foldJacobian
+#check reversibleEulerFoldJacobian_unfoldJacobian
+#check reversibleEulerFoldJacobianEquiv
+#check apInflationHolonomyInverseMatrix_mul
+#check apInflationHolonomyMatrix_mul_inverse
+#check deflateAPHolonomy_inflateAPHolonomy
+#check inflateAPHolonomy_deflateAPHolonomy
+
+#print axioms reversibleEulerUnfold_fold
+#print axioms reversibleEulerFold_unfold
+#print axioms reversibleEulerFold_primitiveSeed
+#print axioms reversibleEulerUnfoldJacobian_foldJacobian
+#print axioms reversibleEulerFoldJacobian_unfoldJacobian
+#print axioms apInflationHolonomyInverseMatrix_mul
+#print axioms apInflationHolonomyMatrix_mul_inverse
+#print axioms deflateAPHolonomy_inflateAPHolonomy
+#print axioms inflateAPHolonomy_deflateAPHolonomy
+
+end NativeEulerAPReversibleRoleScaleTransferAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

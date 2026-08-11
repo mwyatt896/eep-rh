@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeExistingEulerCouplingCrosswalk
+
+open EEPRH.Hat.AnalyticEEP.NativeExistingEulerCouplingCrosswalk
+
+#check existingEulerCAPSourceCoupling
+#check hatEulerCoupledOperator_offPrime_eq_zero
+#check chiralHatEulerOperator_offPrime_eq_zero
+
+#print axioms existingEulerCAPSourceCoupling
+#print axioms hatEulerCoupledOperator_offPrime_eq_zero
+#print axioms chiralHatEulerOperator_offPrime_eq_zero

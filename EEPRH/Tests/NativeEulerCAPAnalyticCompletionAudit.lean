@@ -1,0 +1,34 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAnalyticCompletion
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPAnalyticCompletionAudit
+
+open NativeEulerCAPAnalyticCompletion
+open NativeCenteredThetaXiNormalization
+
+#print axioms thetaCAPLogScale_eq_affine
+#print axioms thetaCAPLogScale_tendsto_atTop
+#print axioms thetaCAPLogScale_tendsto_atBot
+#print axioms lowerPrimitive_succ_sub_eq_cellIntegral
+#print axioms upperPrimitive_sub_succ_eq_cellIntegral
+#print axioms lowerCAPCollarPrimitive_succ_sub
+#print axioms upperCAPCollarPrimitive_sub_succ
+#print axioms lowerCAPCollarPrimitive_tendsto_zero
+#print axioms upperCAPCollarPrimitive_tendsto_zero
+#print axioms analyticCAPExteriorMismatch_eq_mellinTransform
+#print axioms analyticCAPExteriorMismatch_cut_independent
+#print axioms centeredXiCAPBoundary_eq_intrinsicCAPOuterBoundary
+#print axioms analyticCAPExteriorMismatch_eq_intrinsicCAPOuterBoundary
+#print axioms normalizedCenteredThetaMellinTransform_eq_centeredXiEEP
+#print axioms normalizedCenteredThetaMellinTransform_eq_centeredXiEEP_apply
+#print axioms analyticCAPExteriorMismatch_eq_intrinsicCAPOuterBoundary_unconditional
+#print axioms centeredThetaXiCAPComparison_proved
+#print axioms centeredThetaXiCAPComparison_of_analyticLaws
+#print axioms weightedHatCompletion_is_unconditional
+
+end NativeEulerCAPAnalyticCompletionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

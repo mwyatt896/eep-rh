@@ -1,0 +1,30 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPRoleScaleProgramBoundary
+
+/-!
+# Axiom audit for the authenticated role--scale program boundary
+
+These commands ensure that the integration theorem is checked by Lean and
+does not hide the universal endpoint-admission statement in an axiom.
+-/
+
+namespace EEPRH
+namespace Tests
+namespace NativeEulerCAPRoleScaleProgramBoundaryAudit
+
+open HatHull.AnalyticEEP.NativeEulerCAPRoleScaleProgramBoundary
+
+#check naturalAuthenticatedRoleScalePlaquette_isFlat
+#check naturalAuthenticatedRoleScalePlaquette_not_nonzeroExterior
+#check canonicalXiRoleScaleEndpointAt_iff_centered
+#check authenticatedRoleScaleClosure_iff_sourceAwareEndpointAdmission
+#check everyNativeXiZero_authenticatedRoleScaleClosure_iff_criticalLine
+#check riemannHypothesis_of_authenticatedRoleScaleClosure
+
+#print axioms naturalAuthenticatedRoleScalePlaquette_isFlat
+#print axioms canonicalXiRoleScaleEndpointAt_iff_centered
+#print axioms everyNativeXiZero_authenticatedRoleScaleClosure_iff_criticalLine
+#print axioms riemannHypothesis_of_authenticatedRoleScaleClosure
+
+end NativeEulerCAPRoleScaleProgramBoundaryAudit
+end Tests
+end EEPRH

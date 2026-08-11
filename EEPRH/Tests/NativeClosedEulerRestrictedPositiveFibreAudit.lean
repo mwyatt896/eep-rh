@@ -1,0 +1,20 @@
+import EEPRH.AnalyticEEP.NativeClosedEulerRestrictedPositiveFibre
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeClosedEulerRestrictedPositiveFibre
+
+#print axioms primitiveIncidencePositiveFibre_nonempty
+#print axioms primitiveIncidence_visible_eq_weighted_iff_centered
+#print axioms nonempty_closedEulerRestrictedPositiveFibre_iff
+#print axioms ClosedEulerRestrictedPositiveFibre.norm_carrierAtDepth
+#print axioms ClosedEulerRestrictedPositiveFibre.dist_completedCarrier_basepoint
+#print axioms nonempty_pairedClosedEulerRestrictedPositiveFibre_iff
+#print axioms everyClosedEulerHasPairedPositiveFibre_iff_criticalLine
+#print axioms riemannHypothesis_of_everyClosedEulerHasPairedPositiveFibre
+
+end AnalyticEEP
+end HatHull
+end EEPRH

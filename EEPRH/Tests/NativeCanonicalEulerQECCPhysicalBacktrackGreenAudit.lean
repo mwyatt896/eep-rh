@@ -1,0 +1,17 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerQECCPhysicalBacktrackGreen
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open NativeCanonicalEulerQECCPhysicalBacktrackGreen
+
+#check physicalRoleScaleWord_eq_hMiddleRoleScaleWord
+#check physicalRoleScaleWord_forget_eq_physicalWord
+#check physicalRoleScaleBacktrack_same_segment
+#check physicalRoleScaleBacktrack_opposite_endpoints
+#check physicalRoleScaleRefinementWord_forget
+#check physicalRoleScaleRefinementWord_forget_eq_reverse_append
+#check correctedCarrier_physicalQECCGreenBoundary_eq_mismatch
+#check qecCPhysicalRoleScaleGreenCertificate
+
+#print axioms qecCPhysicalRoleScaleGreenCertificate

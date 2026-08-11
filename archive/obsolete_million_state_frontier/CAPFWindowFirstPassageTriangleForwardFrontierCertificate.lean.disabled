@@ -1,0 +1,38 @@
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardFrontierAudit
+
+/-!
+# Concrete native certificate for the frontier-only triangle audit
+
+This module contains exactly one expensive theorem and nothing after it.
+The imported symbolic module proves that the frontier-only Boolean supplies
+the same all-depth forward certificate as the full streaming traversal:
+
+* child closure for states already present after five rounds is symbolic;
+* child closure is checked natively only on the newly discovered sixth-round
+  frontier;
+* terminal triangle separation is checked on the whole sixth-round carrier;
+* the exact carrier cardinality `1,068,046` is checked in the same replay.
+
+Keeping the native theorem alone in this file ensures that a later symbolic
+scope or packaging error cannot discard the checked `.olean` artifact.
+-/
+
+namespace EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardFrontierCertificate
+
+open CAPFWindowFirstPassageTriangleForwardFrontierAudit
+
+noncomputable section
+
+set_option maxRecDepth 100000
+
+/--
+The sole frontier-native certificate.  Every all-depth consequence is
+extracted symbolically in a separate downstream module.
+-/
+theorem exactForwardFrontierCertifiedAudit_eq_true :
+    exactForwardFrontierCertifiedAudit = true := by
+  native_decide
+
+end
+
+end EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardFrontierCertificate

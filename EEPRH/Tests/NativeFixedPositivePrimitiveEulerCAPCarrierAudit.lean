@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier
+
+/-!
+Dependency audit for the one fixed positive primitive Euler/CAP carrier,
+its unitary scale step, finite-cell telescope, completed current, and exact
+Euler--Mellin comparison boundary.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedCAPTrivialization_substitution
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.norm_fixedCAPScaleStep
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedCAPTrivialization_intertwines
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.primitiveEulerCAPSpectralCellAt_succ
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedPrimitiveEulerCAPCellAt_succ
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedPrimitiveEulerCAPCurrentAt_intertwines
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedPrimitiveEulerCAPFiniteWindow_telescopes
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedPrimitiveEulerCAPCompletion_global
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.fixedPositiveEulerMellinPassivity_iff_criticalLine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeFixedPositivePrimitiveEulerCAPCarrier.riemannHypothesis_of_fixedPositiveEulerMellinPassivity

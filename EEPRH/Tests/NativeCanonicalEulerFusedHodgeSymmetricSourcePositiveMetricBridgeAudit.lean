@@ -1,0 +1,15 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeSymmetricSourcePositiveMetricBridge
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeCanonicalEulerFusedHodgeSymmetricSourcePositiveMetricBridge
+
+#print axioms inner_positive_crossRole_thetaSource_self
+#print axioms inner_positive_fusedCrossRoleThetaSourceProfile_self
+#print axioms normSq_positive_fusedCrossRoleThetaSourceProfile
+#print axioms positiveThetaProfileOccurrence_sourceSeed_eq_single
+#print axioms fusedSymmetricSourceChannelEnergy_eq_five_profile
+#print axioms five_mul_fusedSymmetricSourceStorageBefore_eq_positiveEnergy
+#print axioms fusedHodgeSymmetricSourcePositiveMetricCertificate
+
+end EEPRH.HatHull.AnalyticEEP

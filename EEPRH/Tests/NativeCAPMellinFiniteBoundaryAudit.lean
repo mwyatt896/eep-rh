@@ -1,0 +1,15 @@
+import EEPRH.AnalyticEEP.NativeCAPMellinFiniteBoundaryAudit
+
+/-!
+# Trust audit for the exact CAP face substitution and finite energy boundary
+-/
+
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.faceSubstitution_eq_displayed
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.boundary2_faceSubstitution
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.faceBoundary_closedCycleOne
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.faceBoundary_closedCycleTwo
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.closedCycleSubstitution_quadratic
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.closedCycleSubstitution_det
+#print axioms EEPRH.HatHull.CAPAPFaceSubstitution.closedCycleSubstitution_preserves_alternatingForm
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCAPMellinFiniteBoundaryAudit.weightedNormalizedRefine_energy
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCAPMellinFiniteBoundaryAudit.no_finite_capMellin_lossless_detail_right_half

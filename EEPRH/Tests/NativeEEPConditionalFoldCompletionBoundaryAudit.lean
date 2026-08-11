@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeEEPConditionalFoldTwoCarrierResolution
+
+open EEPRH.HatHull.AnalyticEEP.NativeEEPConditionalFoldCompletionBoundary
+open EEPRH.HatHull.AnalyticEEP.NativeEEPConditionalFoldTwoCarrierResolution
+
+#print axioms stationarySpikeEnergy_eq_one
+#print axioms stationarySelfFoldEnergy_eq_inverse_mass
+#print axioms stationarySelfFoldEnergy_unbounded
+#print axioms no_uniformStationarySelfFoldEnergyBound
+#print axioms evaluationCarrier_finiteScale_exact
+#print axioms evaluationCarrier_finiteFold_exact
+#print axioms nativeConditionalFoldTwoCarrierResolution

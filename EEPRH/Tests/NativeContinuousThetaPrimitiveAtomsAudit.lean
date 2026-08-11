@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaPrimitiveAtoms
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaPrimitiveAtomsAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaPrimitiveAtoms
+
+#print axioms contDiff_centeredThetaLogKernelAtom
+#print axioms iteratedDeriv_finiteCenteredThetaLogKernel
+#print axioms hasDerivAt_iteratedDeriv_finiteCenteredThetaLogKernel
+#print axioms hasDerivAt_finiteCenteredThetaPotential
+#print axioms finitePrimitivePairPotential_eq_cutoffPotential
+#print axioms finitePrimitivePairPotentialDerivative_eq_cutoffPotentialDerivative
+
+end NativeContinuousThetaPrimitiveAtomsAudit
+end Tests
+end EEPRH

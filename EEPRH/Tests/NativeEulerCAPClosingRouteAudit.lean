@@ -1,0 +1,38 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPClosingRoute
+
+/-!
+# Trust audit for the explicit Euler-to-CAP route
+
+The first declarations below are unconditional source constructions.  The
+paper-facing declarations then expose equation (3.22), its equivalence to
+forward EEP admission, and its RH implication.  The final legacy declarations
+retain the former CAP cell-energy certificate as an argument, so the audit
+cannot confuse either closing implication with an independently installed
+proof of admission.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.reciprocalCAP_characteristic_relations
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.reciprocalCAP_scale_product
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.reciprocalCAPSubstitution_quadratic
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.occurrenceCAP_and_reciprocalCAP_share_scale_polynomial
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.capOccurrenceStructuralCertificate
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.companionToReciprocal_intertwines
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.reciprocalToCompanion_companionToReciprocal
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.companionToReciprocal_reciprocalToCompanion
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.eulerCAPCompanionCurrent_substitution_intertwining
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.xiZero_annihilates_expandingCAP
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.xiZero_preserves_nonzero_contractingCAP
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.xiZero_eulerCAP_split
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.xiZero_eulerCAPCurrent_eq_contractingProjector
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.reciprocalCAPSubstitution_eulerCAPCurrent_at_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.capMellinObservation_eulerCAPCurrent
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.capMellinObservation_reciprocalCAPSubstitution
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.capMellinObservation_strictly_contracts_at_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.forwardWeightedTransfer_ne_CAPSubstitution_at_rightZero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.paperDirectCAPToAdmission_iff_eepForwardAdmission
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.paperDirectCAPToAdmission_iff_criticalLine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.riemannHypothesis_of_paperDirectCAPToAdmission
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.canonicalCAPDetailExtractor_ledger
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.nativeXiCriticalLine_of_eulerCAPCellEnergyDecomposition
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeEulerCAPClosingRoute.riemannHypothesis_of_eulerCAPCellEnergyDecomposition
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.exists_paperIntrinsicCAPDetailLedger_iff_criticalLine

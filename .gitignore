@@ -1,0 +1,27 @@
+# Lean/Lake build products and downloaded package caches
+.lake/
+build/
+result/
+*.olean
+*.ilean
+*.anote
+*.o
+*.so
+*.dylib
+*.trace
+
+# Local operating-system metadata
+.DS_Store
+._*
+
+# Local credentials and machine-specific environment files
+.env
+.env.*
+!.env.example
+
+# Editor and scratch state
+*~
+*.swp
+*.swo
+.vscode/
+.idea/

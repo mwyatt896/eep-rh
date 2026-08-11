@@ -1,0 +1,17 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeFiniteDifferential
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeCanonicalEulerFusedHodgeFiniteDifferential
+
+#check fusedHodgeFiniteDifferential_source_eq_zero
+#check fusedHodgeFiniteDifferential_topology_ne_zero
+#check fusedHodgeFiniteDifferential_theta_ne_zero
+#check fusedHodgeFiniteEnergy_nonnegative
+#check fusedHodgeFiniteEnergy_eq_cutoffFullHodgeEnergy
+#check fusedHodgeFiniteDifferentialCertificate
+
+#print axioms fusedHodgeFiniteEnergy_eq_cutoffFullHodgeEnergy
+#print axioms fusedHodgeFiniteDifferentialCertificate
+
+end EEPRH.HatHull.AnalyticEEP

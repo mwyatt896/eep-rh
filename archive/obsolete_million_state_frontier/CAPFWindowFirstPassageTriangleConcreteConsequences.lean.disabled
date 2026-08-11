@@ -1,0 +1,107 @@
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardFrontierCertificate
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardConsequences
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleStreamingConsequences
+
+/-!
+# Concrete consequences of the exact frontier triangle certificate
+
+The expensive native theorem lives alone in
+`CAPFWindowFirstPassageTriangleForwardFrontierCertificate`.  This module is
+purely symbolic: it extracts the sixth-round audit equality and cardinality,
+packages the exact all-depth forward certificate, and propagates it through
+the already checked terminal, model-set, geometric-regularity, and strict
+boundary-dimension consequence chain.
+
+Separating these declarations ensures that a packaging error here can never
+force the native million-state replay to run again.
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace CAPFWindowFirstPassageTriangleConcreteConsequences
+
+open CAPReturnFourierModule
+open CAPInternalWindowIFS
+open CAPWindowContactScaffold
+open CAPFWindowFirstReturn
+open CAPFWindowFirstPassageTerminalPacking
+open CAPFWindowFirstPassageCarryCertificate
+open CAPFWindowFirstPassageTriangleBadStateTable
+open CAPFWindowFirstPassageTriangleBadStateIntegration
+open CAPFWindowFirstPassageTriangleForwardTable
+open CAPFWindowFirstPassageTriangleForwardFrontierAudit
+open CAPFWindowFirstPassageTriangleForwardFrontierCertificate
+open CAPFWindowFirstPassageTriangleForwardConsequences
+open CAPFWindowFirstPassageTriangleStreamingConsequences
+open CAPFWindowTerminalCertificateConsequences
+open CAPFWindowPostTriangleGeometricConsequences
+open CAPFWindowPostTriangleBoundaryConsequences
+
+noncomputable section
+
+/-! ## Exact finite facts -/
+
+/-- The checked frontier Boolean without its cardinality conjunct. -/
+theorem exactForwardFrontierAudit_eq_true :
+    exactForwardFrontierAudit = true :=
+  exactForwardFrontierAudit_of_certified
+    exactForwardFrontierCertifiedAudit_eq_true
+
+/-- Exact cardinality of the six-round forward carrier. -/
+theorem exactForwardReachable_cardinality :
+    exactForwardReachable.size = 1068046 :=
+  exactForwardReachable_cardinality_of_frontierCertified
+    exactForwardFrontierCertifiedAudit_eq_true
+
+/-! ## All-depth extraction -/
+
+/-- The concrete all-depth stopped first-passage certificate. -/
+def exactForwardCertificate : FirstPassageTriangleForwardCertificate :=
+  exactForwardCertificateOfFrontierAudit
+    exactForwardFrontierAudit_eq_true
+
+/-- Exact terminal triangle separation at arbitrary first-passage depth. -/
+theorem triangleGapExactBool_of_firstPassage_terminal_exactForward
+    {shift : CAPCoeff}
+    {left right : CAPWindowClass}
+    (reachable : FirstPassageDivergentReachable shift left right)
+    (terminal : left = f0WindowClass ∨ right = f0WindowClass) :
+    triangleGapExactBool (carryState shift left right) = true :=
+  triangleGapExactBool_of_firstPassage_terminal
+    exactForwardCertificate reachable terminal
+
+/-- Terminal-only interface consumed by the real-geometric integration. -/
+def exactForwardTerminalCoverage : ExactTerminalTriangleGapCoverage :=
+  exactTerminalCoverageOfForwardCertificate exactForwardCertificate
+
+/-- Final all-depth barycentric packing theorem. -/
+theorem firstReturnBarycentricPacking_exactForward :
+    CAPFWindowFirstReturnTriangleFixedPoint.FirstReturnBarycentricPacking :=
+  firstReturnBarycentricPackingOfForwardCertificate
+    exactForwardCertificate
+
+/-! ## Complete downstream package -/
+
+/-- Source-triangle, exact-window, and model-set consequences. -/
+def exactForwardTerminalConsequences : TerminalCertificateConsequences :=
+  consequencesOfForwardCertificate exactForwardCertificate
+
+/--
+The complete concrete consequence bundle: source/model-set geometry,
+all-component regularity, and component/total-window strict boundary
+dimension and nullity.
+-/
+def exactForwardConsequences : StreamingAuditConsequences :=
+  { terminal := exactForwardTerminalConsequences
+    geometry :=
+      consequences_of_terminalCertificateConsequences
+        exactForwardTerminalConsequences
+    boundary :=
+      boundaryConsequences_of_terminalCertificateConsequences
+        exactForwardTerminalConsequences }
+
+end
+
+end CAPFWindowFirstPassageTriangleConcreteConsequences
+end HatHull
+end EEPRH

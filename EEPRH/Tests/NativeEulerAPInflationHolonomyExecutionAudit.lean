@@ -1,0 +1,32 @@
+import EEPRH.AnalyticEEP.NativeEulerAPInflationHolonomyExecution
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPInflationHolonomyExecutionAudit
+
+open NativeEulerAPInflationHolonomyExecution
+
+#check apEdgePairing_substitution
+#check fullAPHolonomy_refine
+#check apInflationHolonomyMatrix_det
+#check apInflationHolonomyMatrix_trace
+#check apInflationHolonomyMatrix_quadratic
+#check chiralAPHolonomy_refine
+#check chiralAPHolonomy_refine_iterate
+#check finiteEulerConnectionHolonomy_refine
+#check hasAuthenticatedEulerAPInflationHolonomy
+
+#print axioms apEdgePairing_substitution
+#print axioms fullAPHolonomy_refine
+#print axioms apInflationHolonomyMatrix_det
+#print axioms apInflationHolonomyMatrix_trace
+#print axioms apInflationHolonomyMatrix_quadratic
+#print axioms chiralAPHolonomy_refine_iterate
+#print axioms finiteEulerConnectionHolonomy_refine
+#print axioms hasAuthenticatedEulerAPInflationHolonomy
+
+end NativeEulerAPInflationHolonomyExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

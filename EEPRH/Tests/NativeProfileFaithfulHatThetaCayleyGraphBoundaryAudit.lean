@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaCayleyGraphBoundary
+
+/-! # Axiom audit for the Cayley/finite-theta graph boundary -/
+
+namespace EEPRH
+namespace Tests
+namespace NativeProfileFaithfulHatThetaCayleyGraphBoundaryAudit
+
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaCayleyGraphBoundary
+
+#check CanonicalClosedThetaCayleyAdmission
+#check canonicalClosedThetaCayleyAdmission_iff_graphAdmission
+#check existingCAPCoefficientGeneratorJet
+#check coefficientPencilResidualJet_eq_existingGenerator_add
+#check sourceSeparatedGenerator_ne_existingCAPGenerator_at_zero
+#check finite_source_equation_and_fixed_graph_separate
+
+#print axioms canonicalClosedThetaCayleyAdmission_iff_graphAdmission
+#print axioms sourceSeparatedGenerator_ne_existingCAPGenerator_at_zero
+#print axioms finite_source_equation_and_fixed_graph_separate
+
+end NativeProfileFaithfulHatThetaCayleyGraphBoundaryAudit
+end Tests
+end EEPRH

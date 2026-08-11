@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeRoleTransportIncidenceGreen
+
+open EEPRH HatHull AnalyticEEP
+open NativeCanonicalEulerFusedHodgeRoleTransportIncidenceGreen
+
+#check fusedRoleTransportBoundary_initial
+#check fusedRoleTransportBoundary_terminal
+#check physicalIncidenceEnergy_fusedRoleTransport_eq_parent
+#check physicalIncidenceEnergy_fusedRoleTransport_nonnegative
+#check fusedHodgeRoleTransportIncidenceGreenCertificate
+
+#print axioms fusedHodgeRoleTransportIncidenceGreenCertificate

@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPCrossRoleScaleIncidence
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPCrossRoleScaleIncidenceAudit
+
+open NativeEulerCAPCrossRoleScaleIncidence
+
+#print axioms crossRoleScaleBoundaryLinear_variation
+#print axioms authenticatedCanonicalFoldTangent_boundary_zero
+#print axioms uniformFoldScaleVariation_legal_iff
+#print axioms gradedFoldScaleVariation_collar
+#print axioms gradedFoldScaleVariation_boundary
+#print axioms gradedFoldScaleVariation_legal
+#print axioms hierarchyScaleCoefficient_eq_zero_iff_centered
+#print axioms uniformHierarchyFoldVariation_legal_iff_collar_zero
+#print axioms centered_of_uniformHierarchyFoldAdmission
+#print axioms uniformHierarchyFoldAdmission_iff_centered
+#print axioms authenticatedUniformHierarchy_boundary_zero_iff_centered
+
+end NativeEulerCAPCrossRoleScaleIncidenceAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

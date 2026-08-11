@@ -1,0 +1,17 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaResidualFactorizationBoundary
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeProfileFaithfulHatThetaResidualFactorizationBoundaryAudit
+
+open NativeProfileFaithfulHatThetaResidualFactorizationBoundary
+
+#print axioms diagonalThetaResidualSourceWitness_residual
+#print axioms lowerThetaResidualSourceWitness
+#print axioms lowerThetaDiagonalCoefficientResidual_zero_ne
+
+end NativeProfileFaithfulHatThetaResidualFactorizationBoundaryAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

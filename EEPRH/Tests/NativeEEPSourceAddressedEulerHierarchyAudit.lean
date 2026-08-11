@@ -1,0 +1,9 @@
+import EEPRH.AnalyticEEP.NativeEEPSourceAddressedEulerHierarchy
+
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeEEPSourceAddressedEulerHierarchy
+
+#check canonicalHierarchyNativeSourceAddressedEulerCurrent
+#check norm_finiteSourceAddressedEulerCurrent
+
+#print axioms norm_finiteSourceAddressedEulerCurrent

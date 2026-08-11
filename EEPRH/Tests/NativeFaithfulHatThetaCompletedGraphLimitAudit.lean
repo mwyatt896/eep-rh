@@ -1,0 +1,32 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatThetaCompletedGraphLimit
+
+/-!
+# Audit: faithful Hat--theta completed graph limit
+
+This audit fixes the public verification boundary of the completed-graph
+module.  In particular, it checks both the closed-graph promotion theorem and
+the regression theorem preventing silent erasure of the affine theta source.
+-/
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeFaithfulHatThetaCompletedGraphLimit
+
+#check ClosedPencilApproximation
+#check ClosedPencilApproximation.operator_tendsto
+#check ClosedPencilApproximation.mem_graph
+#check CanonicalEulerCompletedApproximation
+#check canonicalClosedThetaGraphAdmission_of_completedApproximation
+#check canonicalCompletedApproximation_limit_ne_zero
+#check HasCanonicalEulerCompletedApproximations
+#check canonicalPositiveAdmissions_of_completedApproximations
+#check riemannHypothesis_of_canonicalEulerCompletedApproximations
+#check rawThreeRoleThetaResidual_cannot_close
+
+#print axioms ClosedPencilApproximation.operator_tendsto
+#print axioms ClosedPencilApproximation.mem_graph
+#print axioms canonicalClosedThetaGraphAdmission_of_completedApproximation
+#print axioms canonicalPositiveAdmissions_of_completedApproximations
+#print axioms riemannHypothesis_of_canonicalEulerCompletedApproximations
+#print axioms rawThreeRoleThetaResidual_cannot_close

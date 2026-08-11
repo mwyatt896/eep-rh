@@ -1,0 +1,28 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPGeometricCrossRoleConnectionExecution
+
+/-!
+# Audit: geometric cross-role AP-connection execution
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPGeometricCrossRoleConnectionExecutionAudit
+
+open NativeEulerCAPGeometricCrossRoleConnectionExecution
+
+#print axioms exists_third_crossRoleScalePort
+#print axioms geometryOnlySeamConnection_transport_apply
+#print axioms geometryOnlySeamConnection_transport_eq_refl
+#print axioms geometryOnlySeamConnection_not_genuinelyMixing
+#print axioms enrichedCandidate_requires_roleData
+#print axioms roleIndexedAPFaceBoundary_relabel
+#print axioms roleIndexedAPFaceSubstitution_relabel
+#print axioms satisfiesAbstractFiveRoleFold_swapPrimeArchimedean_iff
+#print axioms currentProductData_retains_primeArchimedean_symmetry
+#print axioms geometricCrossRoleConnection_firstGate
+
+end NativeEulerCAPGeometricCrossRoleConnectionExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

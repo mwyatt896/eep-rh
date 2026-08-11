@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPScaleSeamGluing
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPScaleSeamGluingAudit
+
+open NativeEulerCAPScaleSeamGluing
+
+#print axioms orientedScaleSeamBoundary_total
+#print axioms finiteEulerAuthenticatedExteriorBoundaryState_otherRole
+#print axioms authenticatedOccurrenceP_coordinate_sameRole
+#print axioms hasFiniteEulerScaleSeam_iff_gluing
+#print axioms finiteEulerAuthenticatedExteriorBoundaryState_eq_zero
+#print axioms finiteEulerScaleSeamGluing_iff_scaleCollarClosed
+#print axioms finiteEulerScaleSeamGluing_iff_centered_of_boundary_zero
+#print axioms hasFiniteEulerScaleSeam_iff_centered_of_boundary_zero
+#print axioms centered_of_finiteEulerScaleSeamGluing
+#print axioms centered_of_primitiveEulerCAPScaleSeamClosureLaw
+#print axioms primitiveEulerCAPScaleSeamClosureLaw_iff_criticalLine
+
+end NativeEulerCAPScaleSeamGluingAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

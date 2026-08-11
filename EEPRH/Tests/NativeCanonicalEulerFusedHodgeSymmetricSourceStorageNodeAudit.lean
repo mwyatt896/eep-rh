@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeSymmetricSourceStorageNode
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeCanonicalEulerFusedHodgeSymmetricSourceStorageNode
+
+#print axioms fusedSymmetricSourceStorageNode_eq
+#print axioms fusedSymmetricSourceStorageNode_energy
+#print axioms fusedSymmetricSourceStorageOutput_coarsening
+#print axioms fusedSymmetricSourceStorageBefore_eq_incidence
+#print axioms fusedSymmetricSourceVisibleEnergyGain_eq_storageDifference
+#print axioms fusedSymmetricSourceVisibleEnergyGain_eq_incidence
+#print axioms fusedSymmetricSourceVisibleEnergyGain_nonnegative
+#print axioms fusedHodgeSymmetricSourceStorageCertificate
+
+end EEPRH.HatHull.AnalyticEEP

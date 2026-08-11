@@ -1,0 +1,27 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPFaceDrivenK4
+
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPFaceDrivenK4
+
+#check collaredAPFaceDrivenEdgeRefinement
+#check faceDriven_cellularGraph_eq_boundary_refinementRow
+#check faceDrivenCollaredAPK4_canonical_eq_zero
+#check faceDrivenParentProjection_canonical
+#check exactDependentGhostRefinementRow_ne_zero
+#check exactDependentGhostCellularRow_ne_zero
+#check faceDrivenCollaredAPK4Verdict
+
+example : faceDrivenGhostRefinementExcluded = true :=
+  faceDrivenGhostRefinementExcluded_eq_true
+
+example : faceDrivenGhostCellularExcluded = true :=
+  faceDrivenGhostCellularExcluded_eq_true
+
+#print axioms faceDriven_cellularGraph_eq_boundary_refinementRow
+#print axioms faceDrivenCollaredAPK4_canonical_eq_zero
+#print axioms faceDrivenParentProjection_canonical
+#print axioms exactDependentGhostRefinementRow_ne_zero
+#print axioms exactDependentGhostCellularRow_ne_zero
+#print axioms faceDrivenGhostRefinementExcluded_eq_true
+#print axioms faceDrivenGhostCellularExcluded_eq_true
+#print axioms faceDrivenCollaredAPK4Verdict

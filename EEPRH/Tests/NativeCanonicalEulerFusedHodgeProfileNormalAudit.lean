@@ -1,0 +1,26 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeProfileNormal
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerFusedHodgeProfileNormalAudit
+
+open NativeCanonicalEulerFusedHodgeProfileNormal
+
+#check fusedThetaProfileHatGeneratorState_eq
+#check fusedThetaProfileHierarchyInwardDifferential_zero
+#check signedGreenFlux_fusedThetaProfileScalePort
+#check fusedThetaProfilePositiveBulk_nonnegative
+#check fusedThetaProfileGreenStokes
+#check fusedThetaProfileNormalCertificate
+
+#print axioms fusedThetaProfileHatGeneratorState_eq
+#print axioms fusedThetaProfileHierarchyInwardDifferential_zero
+#print axioms signedGreenFlux_fusedThetaProfileScalePort
+#print axioms fusedThetaProfileGreenStokes
+#print axioms fusedThetaProfileNormalCertificate
+
+end NativeCanonicalEulerFusedHodgeProfileNormalAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

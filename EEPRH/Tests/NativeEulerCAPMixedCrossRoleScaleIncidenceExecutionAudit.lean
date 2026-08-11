@@ -1,0 +1,27 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPMixedCrossRoleScaleIncidenceExecution
+
+/-!
+# Audit: mixed cross-role/scale incidence execution
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPMixedCrossRoleScaleIncidenceExecutionAudit
+
+open NativeEulerCAPMixedCrossRoleScaleIncidenceExecution
+
+#print axioms mixedMemory_boundary_eq_horizontalDifference
+#print axioms mixedTotalBoundaryDefect_zero
+#print axioms canonicalMixedScaleInterval_memory
+#print axioms canonicalMixedScaleInterval_boundaryAt
+#print axioms canonicalMixedScaleCellClosesAt_iff_centered
+#print axioms roleIndexedAPSubstitution_chainMap
+#print axioms roleIndexedAPFaceBoundary_roleLocal
+#print axioms roleIndexedAPFaceSubstitution_roleLocal
+#print axioms mixedCrossRoleScaleIncidenceExecution_boundary
+
+end NativeEulerCAPMixedCrossRoleScaleIncidenceExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

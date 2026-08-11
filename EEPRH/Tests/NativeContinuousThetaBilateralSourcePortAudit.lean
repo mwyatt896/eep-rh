@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaBilateralSourcePort
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeContinuousThetaBilateralSourcePort
+
+#print axioms lowerCoupledThetaSourceState_reservoir_pencil
+#print axioms upperCoupledThetaSourceState_reservoir_pencil
+#print axioms bilateralThetaSourceReturnSeam_eq
+#print axioms bilateralThetaSourceReturnSeam_eq_zero_iff
+#print axioms bilateralThetaSourceReturnSeam_eq_zero_iff_mellin
+#print axioms bilateralThetaSourceReturnSeam_eq_zero_of_centeredXi
+#print axioms closedBilateralThetaSourcePort_of_centeredXi

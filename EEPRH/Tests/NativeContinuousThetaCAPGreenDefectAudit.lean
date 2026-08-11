@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCAPGreenDefect
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeContinuousThetaCAPGreenDefect
+
+#print axioms weightedThetaGreenDefectJet_eq_boundary_add_bulk
+#print axioms weightedThetaGreenDefectJet_eq_boundary_of_potential_stationary
+#print axioms unitJet_pureBoundary_iff_potential_stationary
+#print axioms capPositiveLiftedGreenDefect_eq_boundary_add_bulk
+#print axioms capUnitJet_pureBoundary_iff_potential_stationary
+

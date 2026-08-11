@@ -1,0 +1,15 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCAPHilbertCarrier
+import Mathlib.MeasureTheory.Group.Prod
+
+open MeasureTheory
+
+#check measurePreserving_add_right
+#check measurePreserving_add_left
+#check MeasureTheory.Lp.compMeasurePreservingₗᵢ
+#check MeasureTheory.Lp.compMeasurePreserving_comp_apply
+#check MeasureTheory.Lp.coeFn_compMeasurePreserving
+#check LinearIsometryEquiv.ofBounds
+#check LinearIsometryEquiv.ofBijective
+#check intervalIntegral.integral_add_adjacent_intervals
+#check intervalIntegral.integral_comp_sub_right
+#check Continuous.intervalIntegrable

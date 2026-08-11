@@ -1,0 +1,22 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPCoupledKCross
+
+namespace EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPCoupledKCross
+
+#eval silentAntiDiagonalExcluded
+#eval coupledHierarchyAntiDiagonalExcluded
+
+#check coupledCollaredAPFusedKCross_canonical_eq_zero
+#check silentAntiDiagonal_not_mem_exactCoupledKernel
+#check exactCoupledAntiDiagonalLift_mem_kernel
+#check silentAntiDiagonalExcluded_eq_true
+#check coupledHierarchyAntiDiagonalExcluded_eq_false
+#check coupledCollaredAPKCrossGate4Verdict
+
+#print axioms coupledCollaredAPFusedKCross_canonical_eq_zero
+#print axioms silentAntiDiagonal_not_mem_exactCoupledKernel
+#print axioms exactCoupledAntiDiagonalLift_mem_kernel
+#print axioms silentAntiDiagonalExcluded_eq_true
+#print axioms coupledHierarchyAntiDiagonalExcluded_eq_false
+#print axioms coupledCollaredAPKCrossGate4Verdict
+
+end EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPCoupledKCross

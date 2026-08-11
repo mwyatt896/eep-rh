@@ -1,0 +1,27 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPThetaTailGluing
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPThetaTailGluingAudit
+
+open NativeEulerCAPThetaTailGluing
+
+#print axioms thetaHierarchyScale_neg
+#print axioms thetaHierarchyScale_succ
+#print axioms thetaCAPAnnulus_netBoundary_zero
+#print axioms thetaCAPAnnulus_scaled_netBoundary_zero
+#print axioms mellinHierarchyMagnitude_succ
+#print axioms hierarchyForwardDifference_mul
+#print axioms hierarchyForwardDifference_mellin_eq_neg_scaleDefect
+#print axioms finiteThetaAnnulusBoundary_telescopes
+#print axioms finiteThetaAnnulusBoundary_symmetric_telescopes
+#print axioms centeredThetaLowerSeamPrimitive_tendsto_zero
+#print axioms centeredThetaUpperPrimitive_tendsto_zero
+#print axioms centered_of_closed_thetaCAP_router_intertwines
+#print axioms thetaCAPTailGluing_oneAnnulusGreen_available
+
+end NativeEulerCAPThetaTailGluingAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

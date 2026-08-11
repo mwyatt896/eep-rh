@@ -1,0 +1,22 @@
+import EEPRH.AnalyticEEP.NativePaperCAPMellinLedger
+
+/-!
+# Trust audit for the manuscript-aligned CAP--Mellin interface
+
+These declarations expose the proof dependencies of both completed
+manuscript propositions and of the exact Proposition 3.3 verification gate.
+In particular, this audit would reveal a project-specific axiom if the
+lossless ledger were ever inserted rather than derived.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.proposition_3_1_capMellin_commutation
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.proposition_3_2_boundary_identification
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.mellin_mode_nonzero_at_closed_outer_boundary
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.paperIntrinsicCAPDetailLedger_implies_losslessLedger
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.riemannHypothesis_of_paperIntrinsicCAPDetailLedger
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.paperIntrinsicLosslessLedger_iff_selection
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.paperIntrinsicLosslessLedger_iff_criticalLine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.riemannHypothesis_of_paperIntrinsicLosslessLedger
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.paperCAPMellinAdmission_iff_losslessLedger
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.canonicalFiniteEnergyBoundary_eq
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePaperCAPMellinLedger.canonicalPFRefinement_detail_eq_zero

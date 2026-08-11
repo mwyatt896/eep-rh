@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAuthenticatedOccurrenceEnergy
+
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPAuthenticatedOccurrenceEnergy
+
+#print axioms xiPhaseEnergy_nonnegative
+#print axioms xiPhaseEnergy_xi_mul
+#print axioms xiPhaseEnergy_xi_pow_mul
+#print axioms sum_authenticatedChildSlotEnergy
+#print axioms authenticatedOccurrenceEnergy_orientedOccurrenceLift
+#print axioms authenticatedEulerRoleOccurrenceEnergy_lift
+#print axioms finiteEulerCAPJunctionOccurrenceEnergy
+#print axioms finiteEulerCAPJunctionOccurrenceEnergy_nonnegative

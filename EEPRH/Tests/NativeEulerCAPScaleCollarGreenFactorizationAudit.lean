@@ -1,0 +1,29 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPScaleCollarGreenFactorization
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPScaleCollarGreenFactorizationAudit
+
+open NativeEulerCAPScaleCollarGreenFactorization
+
+#print axioms signedGreenFlux_scalarScaleCollarPort
+#print axioms scalarScaleCollarGreenIdentity
+#print axioms scalarScaleCollarDetail_eq_zero_iff
+#print axioms finiteEulerAuthenticatedScaleCollarGreenIdentity
+#print axioms primitiveBalancedGreenMismatch_eq_scaleCollarLedger
+#print axioms centered_of_closedEuler_and_closedScaleCollar
+#print axioms finiteEulerAuthenticatedScaleCollarDetail_eq_zero_of_centered
+#print axioms finiteEulerAuthenticatedScaleCollarDetail_eq_zero_iff_centered
+#print axioms fixedPrimitiveScaleCollarGreenIdentity
+#print axioms fixedPrimitiveScaleCollarDetail_succ
+#print axioms fixedPrimitiveScaleCollarPort_succ
+#print axioms fixedPrimitiveScaleCollarCellNetFlux_eq_zero
+#print axioms fixedPrimitiveScaleCollarFiniteWindow_telescopes
+#print axioms fixedPrimitiveScaleCollarCompletion_global
+#print axioms fixedPrimitiveScaleCollarDetail_eq_zero_iff_centered
+
+end NativeEulerCAPScaleCollarGreenFactorizationAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

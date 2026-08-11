@@ -1,0 +1,19 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderSynthesis
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeFaithfulHatCylinderSynthesis
+
+#check hatCylinderAnalysis_synthesis
+#check hatCylinderSynthesis_analysis
+#check hatCylinderSynthesis_injective
+#check hatCylinderEnergy_synthesis
+#check hatCylinderSynthesis_refine
+#check hatCylinderEnergy_densityRefine
+
+#print axioms hatCylinderSynthesis_injective
+#print axioms hatCylinderEnergy_synthesis
+#print axioms hatCylinderSynthesis_refine
+#print axioms hatCylinderEnergy_densityRefine
+

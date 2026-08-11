@@ -1,0 +1,29 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAuthenticatedThetaRouter
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPAuthenticatedThetaRouterAudit
+
+open NativeEulerCAPAuthenticatedThetaRouter
+
+#print axioms card_authenticatedThetaCAPSeamEdge
+#print axioms thetaCAPSourceValue_sum
+#print axioms thetaCAPFoldFaceState_primitive
+#print axioms thetaCAPFoldFaceState_coboundary_zero
+#print axioms thetaCAPMultiplicativeFoldVariation_collar
+#print axioms thetaCAPMultiplicativeFoldVariation_boundary
+#print axioms weightedPrimitiveReservoirSide_boundaryAt
+#print axioms authenticatedThetaCAPRouter_boundaryAt
+#print axioms weightedTrace_collar_eq_potential_sub_succ
+#print axioms weightedTrace_boundary_eq_exterior
+#print axioms finiteThetaCAPInternalCollarSeam_telescopes
+#print axioms thetaCAPCollarGreenGain_mul_primitiveCollar
+#print axioms thetaCAPBoundaryGreenGain_mul_primitiveBoundary
+#print axioms thetaCAPCollarCoefficient_eq_gradedGreenFlux
+#print axioms authenticatedThetaCAPRouter_oneCellGreen
+
+end NativeEulerCAPAuthenticatedThetaRouterAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

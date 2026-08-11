@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPPrimitivePositiveFactorizationBoundary
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeEulerCAPPrimitivePositiveFactorizationBoundary
+
+#print axioms scaleFlux_nonnegative_of_positiveSquare
+#print axioms no_positiveSquare_of_half_lt
+#print axioms multiplier_eq_one_of_boundarySeed_match_of_boundary_zero
+#print axioms centered_of_boundarySeed_match_of_boundary_zero
+#print axioms no_boundarySeed_match_of_boundary_zero_of_half_lt
+#print axioms everyPositiveSquare_iff_everyNonnegativeScaleFlux
+#print axioms everyPositiveSquare_iff_nativeXiMellinModeSelection
+#print axioms positiveSquare_weightedState_iff_left_of_nativeXiEEP_eq_zero
+#print axioms everyPositiveSquare_iff_nativeXiCriticalLine
+#print axioms riemannHypothesis_of_everyPositiveSquare
+
+end EEPRH.HatHull.AnalyticEEP

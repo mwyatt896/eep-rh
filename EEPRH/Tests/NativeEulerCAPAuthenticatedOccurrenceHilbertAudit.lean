@@ -1,0 +1,14 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAuthenticatedOccurrenceHilbert
+
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPAuthenticatedOccurrenceHilbert
+
+#print axioms norm_xiPhasePositiveEmbedding_sq
+#print axioms norm_authenticatedOccurrenceWLinear
+#print axioms authenticatedOccurrenceP_W
+#print axioms authenticatedOccurrence_energy
+#print axioms norm_authenticatedEulerParentHilbertState_sq
+#print axioms norm_authenticatedEulerOccurrenceHilbertState_sq
+#print axioms authenticatedEulerOccurrenceHilbertState_orientedLift
+#print axioms authenticatedOccurrenceP_native_orientedLift
+#print axioms authenticatedOccurrenceDetail_native_orientedLift
+#print axioms finiteEulerCAPJunction_authenticatedHilbertRoute

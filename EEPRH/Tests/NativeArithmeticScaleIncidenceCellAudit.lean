@@ -1,0 +1,21 @@
+import EEPRH.AnalyticEEP.NativeArithmeticScaleIncidenceCell
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeArithmeticScaleIncidenceCell
+
+#check nativeArithmeticScaleIncidenceCell
+#check arithmeticScalePABoundaryDefect_zero
+#check arithmeticScaleOCBoundaryDefect_zero
+#check norm_arithmeticScaleOccurrenceHilbertState
+#check arithmeticScaleIncidence_energyLedger
+#check arithmeticScaleReservoir_energy_nonnegative
+
+#print axioms nativeArithmeticScaleIncidenceCell
+#print axioms arithmeticScaleIncidence_energyLedger
+
+end AnalyticEEP
+end HatHull
+end EEPRH

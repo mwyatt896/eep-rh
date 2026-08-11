@@ -1,0 +1,17 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaSymplecticSource
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaSymplecticSourceAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaSymplecticSource
+
+#print axioms thetaSourceSymplecticFlux_eq_pairDerivative
+#print axioms finitePrimitiveThetaSourceFlux_eq_pairDerivative
+#print axioms finitePrimitiveThetaSourceTotal_eq_pairPotentialDerivative
+#print axioms finitePrimitiveThetaSourceTotal_eq_cutoffPotentialDerivative
+#print axioms finitePrimitiveThetaSourceTotal_eq_realPairDerivative
+
+end NativeContinuousThetaSymplecticSourceAudit
+end Tests
+end EEPRH

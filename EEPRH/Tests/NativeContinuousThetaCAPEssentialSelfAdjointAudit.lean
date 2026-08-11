@@ -1,0 +1,38 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCAPEssentialSelfAdjoint
+
+/-! # Axiom audit for native theta/CAP essential self-adjointness -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaCAPEssentialSelfAdjointAudit
+
+open NativeContinuousThetaCAPUnboundedPencil
+open NativeContinuousThetaCAPSelfAdjointBoundary
+open NativeContinuousThetaCAPResolventCore
+open NativeContinuousThetaCAPEssentialSelfAdjoint
+
+example : IsSelfAdjoint continuousThetaCAPMinimalClosedOperator :=
+  continuousThetaCAPMinimalClosedOperator_isSelfAdjoint_unconditional
+
+example : ContinuousThetaCAPHasMaximalDomain :=
+  continuousThetaCAPHasMaximalDomain_unconditional
+
+example : ContinuousThetaCAPSchwartzIsMaximalCore :=
+  continuousThetaCAPSchwartzIsMaximalCore_unconditional
+
+#print axioms continuousThetaCAPShiftDenominator_ne_zero
+#print axioms continuousThetaCAPCompanionResolvent_identity
+#print axioms continuousThetaCAPShiftedSymbol_resolventPreimage
+#print axioms denseRange_continuousThetaCAPCoefficientShiftedCore
+#print axioms closure_isSelfAdjoint_of_dense_imaginary_shifts
+#print axioms denseRange_continuousThetaCAP_domainImaginaryShift
+#print axioms continuousThetaCAPMinimalClosedOperator_isSelfAdjoint_unconditional
+#print axioms continuousThetaCAPMinimalClosedOperator_eq_maximal_unconditional
+#print axioms continuousThetaCAPHasMaximalDomain_unconditional
+#print axioms continuousThetaCAPSchwartzIsMaximalCore_unconditional
+
+end NativeContinuousThetaCAPEssentialSelfAdjointAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

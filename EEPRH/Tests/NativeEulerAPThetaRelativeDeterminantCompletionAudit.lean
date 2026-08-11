@@ -1,0 +1,21 @@
+import EEPRH.AnalyticEEP.NativeEulerAPThetaRelativeDeterminantCompletion
+
+/-! # Axiom audit: theta-completed relative determinant -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPThetaRelativeDeterminantCompletionAudit
+
+open NativeEulerAPThetaRelativeDeterminantCompletion
+
+#print axioms centeredS_centeredAlphaOfEulerParameter
+#print axioms uncenteredNativeThetaReadout_eq_eepXi
+#print axioms nativeThetaCAPRelativeResponse_eq_theta
+#print axioms nativeThetaCAPRelativeResponse_eq_eepXi
+#print axioms counterterm_eq_eepXi_mul_nativePrimeDet₂
+
+end NativeEulerAPThetaRelativeDeterminantCompletionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

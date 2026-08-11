@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPSameCurrentPositiveGreen
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPSameCurrentPositiveGreenAudit
+
+open NativeEulerCAPSameCurrentPositiveGreen
+
+#print axioms authenticatedThetaCAPRouter_visible_add_detail
+#print axioms authenticatedThetaCAPRouter_visible_orthogonal_detail
+#print axioms authenticatedThetaCAPRouter_positiveLedger
+#print axioms authenticatedThetaCAPRouterBoundaryPort_value_eq_zero
+#print axioms signedGreenFlux_authenticatedThetaCAPRouterBoundaryPort_eq_zero
+#print axioms zeroModePassivity_of_completedSameCurrentPositiveGreenIdentity
+
+/- The two final reduction theorems are omitted from `#print axioms` here:
+expanding Mathlib's complete RH dependency closure is needlessly expensive.
+Their project-specific premise is syntactically explicit in the source as
+`EveryNativeXiZeroHasCompletedSameCurrentPositiveGreenIdentity`. -/
+
+end NativeEulerCAPSameCurrentPositiveGreenAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

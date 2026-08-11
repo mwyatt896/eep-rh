@@ -1,0 +1,14 @@
+import EEPRH.HatHull.CAPQECCPhysicalHBacktrackHierarchy
+
+open EEPRH
+open EEPRH.HatHull
+open CAPQECCPhysicalHBacktrackHierarchy
+
+#check stationaryHAddress_mem_physicalHBacktrackHierarchyCylinder
+#check physicalHBacktrackHierarchyCylinder_nonempty
+#check physicalHBacktrackHierarchyCylinder_isClopen
+#check stationaryHAddress_first_parent_is_H
+#check physicalHMiddle_rootFace_is_H
+#check qecCPhysicalHBacktrackHierarchySeedCertificate
+
+#print axioms qecCPhysicalHBacktrackHierarchySeedCertificate

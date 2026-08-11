@@ -1,0 +1,19 @@
+import EEPRH.HatHull.CAPQECCPhysicalHBacktrackRefinement
+
+namespace EEPRH
+namespace Tests
+
+open HatHull.CAPQECCPhysicalHBacktrackRefinement
+
+#check reverseDirectedWord_involutive
+#check substituteDirectedLetter_reverse
+#check substituteDirectedWord_reverse
+#check negativeXRefinementPath_eq_reverse
+#check physicalHMiddleBacktrackRefinementWord_eq_paths
+#check physicalHMiddleBacktrackRefinementWord_eq_reverse_append
+#check negative_positive_refinement_length_eq
+
+#print axioms physicalHMiddleBacktrackRefinementWord_eq_reverse_append
+
+end Tests
+end EEPRH

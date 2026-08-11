@@ -1,0 +1,39 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaFiniteIntertwining
+
+namespace EEPRH
+namespace Tests
+namespace NativeProfileFaithfulHatThetaFiniteIntertwiningAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaCAPHilbertCarrier
+open HatHull.AnalyticEEP.NativeHedenmalmThetaGaugeCandidate
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaCanonicalSourceCutoff
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaFiniteIntertwining
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceSystemNode
+
+#check bilateralThetaSource_sub_erasure_eq_thetaKernelSource
+#check memLp_two_thetaKernelSourceCutoffFunction
+#check canonicalThetaSourceSystemNode_eq
+#check canonicalThetaSourceSystemNode_energy
+#check sourceSeparatedEnergyGenerator_bilateralTheta_affineFirst
+#check finiteThetaGeneratorFunction_eq
+#check finiteThetaGeneratorProfile_eq
+#check thetaProfileHatJ_finiteThetaGenerator
+#check finiteThetaEnergyFunction_eq_closed_of_centeredXi
+#check thetaProfileHatJ_finiteClosedThetaGenerator
+#check thetaSourceSystemNodeOutput_visible_eq_scaled_refinement_implies
+#check thetaSourceSystemNodeOutput_visible_ne_scaled_refinement
+
+example
+    (pairDerivative radius : ℝ) (alpha : ℂ) :
+    finiteThetaGeneratorProfile pairDerivative radius alpha =
+      (-alpha) • finiteThetaEnergyProfile radius alpha := by
+  exact finiteThetaGeneratorProfile_eq pairDerivative radius alpha
+
+#print axioms
+  HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaFiniteIntertwining.finiteThetaGeneratorProfile_eq
+#print axioms
+  HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceSystemNode.thetaSourceSystemNodeOutput_visible_ne_scaled_refinement
+
+end NativeProfileFaithfulHatThetaFiniteIntertwiningAudit
+end Tests
+end EEPRH

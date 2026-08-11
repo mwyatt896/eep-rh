@@ -1,0 +1,19 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgePhysicalRoleScaleMellinConnection
+
+/-!
+# Axiom audit: fused physical role--scale Mellin connection
+-/
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeCanonicalEulerFusedHodgePhysicalRoleScaleMellinConnection
+
+#print axioms physicalHMiddleArithmeticScaleCharacter_collar
+#print axioms physicalHMiddleArithmeticScaleCharacter_boundary
+#print axioms finitePhysicalRoleScaleMellinPort_eq_character_smul
+#print axioms finitePhysicalRoleScaleTranslatedMellinPort_eq
+#print axioms physicalRoleScaleMellinConnection_eq_interior_add_tail
+#print axioms physicalRoleScaleMellinConnectionEnergy_nonnegative
+#print axioms physicalHierarchyLogStep_pos
+#print axioms norm_centeredThetaLogMellinMultiplier_physicalHierarchyLogStep
+#print axioms fusedPhysicalRoleScaleMellinConnection_eq
+#print axioms fusedPhysicalRoleScaleMellinConnectionCertificate

@@ -1,0 +1,39 @@
+import EEPRH.AnalyticEEP.NativeEulerAPRelativeDeterminantSourceBlock
+
+/-!
+# Axiom audit: relative-determinant source block
+
+The declarations printed here are the non-circular finite determinant and
+infinite square-summability gates of the source-aware construction.
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPRelativeDeterminantSourceBlockAudit
+
+open NativeEulerAPRelativeDeterminantSourceBlock
+
+#print axioms det_primeSourceSchurBlock
+#print axioms finiteRelativeSourceBlockResponse_eq_reversibleFoldBoundary
+#print axioms finiteRelativeSourceBlockResponse_tendsto_eepXi
+#print axioms primeSourceGramEnergy_isHermitian
+#print axioms det_primeSourceGramEnergy
+#print axioms summable_sq_primeHatEigenvalue_norm
+#print axioms primeRelativeSourceSequence_memℓp
+#print axioms norm_primeTransferWeight_lt_one
+#print axioms regularizedPrimeLocalFactor_ne_zero
+#print axioms nativePrimeDet₂_ne_zero
+#print axioms norm_regularizedPrimeLocalFactor_sub_one_le
+#print axioms summable_regularizedPrimeLocalFactor_sub_one
+#print axioms multipliable_regularizedPrimeLocalFactor
+#print axioms finitePrimeDet₂_eq_denominator_mul_exp_trace
+#print axioms finiteDet₂SourceBlockResponse_eq_reversibleFoldBoundary
+#print axioms not_tendsto_finiteDet₂SourceBlockResponse_eepXi_at_zero
+#print axioms finitePrimeDet₂_tendsto
+#print axioms not_summable_primeHatEigenvalue_norm_at_one
+
+end NativeEulerAPRelativeDeterminantSourceBlockAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

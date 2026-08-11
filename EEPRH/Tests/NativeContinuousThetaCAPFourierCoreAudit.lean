@@ -1,0 +1,28 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCAPFourierCore
+
+/-! # Axiom audit for the Fourier normal form -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaCAPFourierCoreAudit
+
+open NativeContinuousThetaCAPHilbertCarrier
+open NativeContinuousThetaCAPFourierCore
+
+#print axioms continuousThetaCAPMomentumSymbol_hasTemperateGrowth
+#print axioms fourier_postcompCLM
+#print axioms fourier_continuousThetaCAPSchwartzMomentum
+#print axioms fourier_continuousThetaCAPSchwartzCompanion
+#print axioms fourier_continuousThetaCAPEmbeddedSchwartz
+#print axioms continuousThetaCAPCompanion_coreInclusion_eq_toLp
+#print axioms fourier_continuousThetaCAPCoefficientCoreGenerator
+#print axioms fourier_continuousThetaCAPPositiveEmbedding
+#print axioms fourierInv_continuousThetaCAPPositiveEmbedding
+#print axioms continuousThetaCAPEmbeddedFourier_coreInclusion
+#print axioms continuousThetaCAPEmbeddedFourier_coreGenerator
+
+end NativeContinuousThetaCAPFourierCoreAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

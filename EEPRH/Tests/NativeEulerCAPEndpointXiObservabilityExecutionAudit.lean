@@ -1,0 +1,26 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPEndpointXiObservabilityExecution
+
+/-! # Axiom audit for the finite endpoint observability execution -/
+
+namespace EEPRH
+namespace Tests
+namespace NativeEulerCAPEndpointXiObservabilityExecutionAudit
+
+open HatHull.AnalyticEEP.NativeEulerCAPEndpointXiObservabilityExecution
+
+#check endpointAdmission_of_finitePrimitiveXiObservability
+#check finitePrimitiveXiObservability_of_endpointAdmission
+#check finitePrimitiveXiObservability_iff_endpointAdmission
+#check finitePrimitiveXiObservability_iff_centered
+#check everyNativeXiZero_finiteObservability_iff_roleScaleClosure
+#check everyNativeXiZero_finiteObservability_iff_criticalLine
+#check riemannHypothesis_of_finitePrimitiveEndpointXiObservability
+
+#print axioms finitePrimitiveXiObservability_iff_endpointAdmission
+#print axioms finitePrimitiveXiObservability_iff_centered
+#print axioms everyNativeXiZero_finiteObservability_iff_criticalLine
+#print axioms riemannHypothesis_of_finitePrimitiveEndpointXiObservability
+
+end NativeEulerCAPEndpointXiObservabilityExecutionAudit
+end Tests
+end EEPRH

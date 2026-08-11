@@ -1,0 +1,31 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerAPTotalTransgressionExecution
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerAPFoldBicomplexExecutionAudit
+
+open NativeCanonicalEulerAPTotalTransgressionExecution
+open NativeEulerAPFoldBicomplexExecution
+
+#check foldBoundaryCoefficient
+#check foldRoleBoundary
+#check totalBoundaryTwo
+#check totalBoundaryOne
+#check totalBoundaryOne_totalBoundaryTwo
+#check totalRoleCocyclePairing_totalBoundaryTwo
+#check canonicalMultiplicativeEulerTotalPath
+#check canonicalMultiplicativeEulerTotalPath_pole_mu1_re
+#check canonicalMultiplicativeEulerTotalPath_not_boundary
+#check oldPath_totalTransgressionGate_fails_at_nonremovedEulerZero
+
+#print axioms totalBoundaryOne_totalBoundaryTwo
+#print axioms totalRoleCocyclePairing_totalBoundaryTwo
+#print axioms canonicalMultiplicativeEulerTotalPath_pole_mu1_re
+#print axioms canonicalMultiplicativeEulerTotalPath_not_boundary
+#print axioms oldPath_totalTransgressionGate_fails_at_nonremovedEulerZero
+
+end NativeEulerAPFoldBicomplexExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

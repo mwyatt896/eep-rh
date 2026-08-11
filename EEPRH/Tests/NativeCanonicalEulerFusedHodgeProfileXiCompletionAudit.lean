@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeProfileXiCompletion
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerFusedHodgeProfileXiCompletionAudit
+
+open NativeCanonicalEulerFusedHodgeProfileXiCompletion
+
+#check fusedThetaEnergyProfile_nat_eq_canonicalCutoff
+#check fusedThetaProfileHatState_nat_eq_canonicalCutoff
+#check fusedThetaProfileHatState_nat_tendsto
+#check fusedThetaSourceReturnSeam_eq_zero_of_nativeXi_zero
+#check fusedThetaProfileXiCompletionCertificate
+
+#print axioms fusedThetaEnergyProfile_nat_eq_canonicalCutoff
+#print axioms fusedThetaProfileHatState_nat_tendsto
+#print axioms fusedThetaSourceReturnSeam_eq_zero_of_nativeXi_zero
+#print axioms fusedThetaProfileXiCompletionCertificate
+
+end NativeCanonicalEulerFusedHodgeProfileXiCompletionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

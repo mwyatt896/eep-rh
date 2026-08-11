@@ -1,0 +1,32 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaXiZeroPositiveLift
+
+/-! Compile-time audit of the fixed positive continuous theta/CAP domain. -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaPositiveDomainAudit
+
+open NativePositivePortLinearRelation.PositivePortBoundarySystem
+open NativeContinuousThetaPositivePortBoundaryMaps
+open NativeContinuousThetaPositiveSpectralRelation
+open NativeContinuousThetaXiZeroPositiveLift
+
+#check closedRelation_isSymmetric
+#check bilateralThetaSourceState_mem_closedTraceDomain_of_centeredXi
+#check continuousThetaCAPPositiveSpectralRelation_isSelfAdjoint
+#check alpha_im_eq_zero_of_mem_positiveSpectralRelation
+#check nativeXiCriticalLine_of_positiveThetaSpectralLifts
+#check riemannHypothesis_of_positiveThetaSpectralLifts
+
+#print axioms closedRelation_isSymmetric
+#print axioms bilateralThetaSourceState_mem_closedTraceDomain_of_centeredXi
+#print axioms continuousThetaCAPPositiveSpectralRelation_isSelfAdjoint
+#print axioms alpha_im_eq_zero_of_mem_positiveSpectralRelation
+#print axioms nativeXiCriticalLine_of_positiveThetaSpectralLifts
+#print axioms riemannHypothesis_of_positiveThetaSpectralLifts
+
+end NativeContinuousThetaPositiveDomainAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

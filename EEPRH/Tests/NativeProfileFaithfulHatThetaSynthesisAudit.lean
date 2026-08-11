@@ -1,0 +1,46 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaSynthesis
+
+/-!
+# Audit: profile-faithful Hat--theta synthesis
+
+This audit checks that the replacement finite carrier retains the complete
+continuous theta profile, refines isometrically, coarsens exactly, and keeps
+the bilateral affine-source witness attached to the same canonical current.
+-/
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSynthesis
+
+#check ThetaProfileHatHilbert
+#check thetaProfileHatRefine
+#check norm_thetaProfileHatRefine
+#check thetaProfileHatRefineIsometry
+#check thetaProfileHatRootEmbedding
+#check thetaProfileHatJ
+#check norm_thetaProfileHatJ
+#check thetaProfileHatRefine_J
+#check thetaProfileHatJProjection
+#check thetaProfileHatJProjection_J
+#check norm_thetaProfileHatJProjection_le
+#check thetaProfileHatToPositive
+#check thetaProfileHatToPositive_J
+#check ThetaProfileHatTower
+#check thetaProfileHatTowerOf
+#check canonicalThetaCoefficientProfile
+#check canonicalThetaProfileHatTower
+#check canonicalThetaProfileHatTower_toPositive
+#check canonicalThetaProfileHatTower_state_ne_zero
+#check CanonicalSourceAwareThetaHatTower
+#check canonicalSourceAwareThetaHatTower
+#check canonicalSourceAwareThetaHatTower_closedBilateralPort
+#check canonicalSourceAwareThetaHatTower_profileCompatibility
+
+#print axioms norm_thetaProfileHatRefine
+#print axioms thetaProfileHatJProjection_J
+#print axioms thetaProfileHatToPositive_J
+#print axioms canonicalThetaProfileHatTower_toPositive
+#print axioms canonicalThetaProfileHatTower_state_ne_zero
+#print axioms canonicalSourceAwareThetaHatTower_closedBilateralPort
+#print axioms canonicalSourceAwareThetaHatTower_profileCompatibility

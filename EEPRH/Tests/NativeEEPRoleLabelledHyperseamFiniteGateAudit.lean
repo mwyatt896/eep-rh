@@ -1,0 +1,26 @@
+import EEPRH.AnalyticEEP.NativeEEPRoleLabelledHyperseamFiniteGate
+
+/-! Focused audit for the typed-hyperseam finite acceptance gate. -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEEPRoleLabelledHyperseamFiniteGateAudit
+
+open NativeEEPRoleLabelledHyperseamFiniteGate
+
+#check typedHyperseamTangentDefect_foldPA
+#check typedHyperseamTangentDefect_foldOC
+#check canonicalFoldTangent_typed_defect_zero
+#check canonicalTypedFoldPair_refine
+#check typedCanonicalMixedScaleCellClosesAt_iff_old
+#check typedCanonicalMixedScaleCellClosesAt_iff_centered
+
+#print axioms canonicalFoldTangent_typed_defect_zero
+#print axioms typedCanonicalMixedScaleCellClosesAt_iff_old
+#print axioms typedCanonicalMixedScaleCellClosesAt_iff_centered
+
+end NativeEEPRoleLabelledHyperseamFiniteGateAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

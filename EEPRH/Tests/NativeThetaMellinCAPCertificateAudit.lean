@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeThetaMellinCAPCertificate
+
+open EEPRH.HatHull.AnalyticEEP.NativeThetaMellinCAPCertificate
+
+#print axioms forwardAdmission_of_certificate
+#print axioms completeEEPStateOfCertificate
+#print axioms diagnosticResidualCertificate
+#print axioms nonempty_thetaMellinCAPCertificate_iff
+#print axioms no_thetaMellinCAPCertificate_at_right_zero
+#print axioms universal_thetaMellinCAPCertificate_iff_criticalLine
+#print axioms riemannHypothesis_of_universal_thetaMellinCAPCertificate

@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeGeneratedCompleteEEP
+
+open EEPRH.HatHull.AnalyticEEP.NativeGeneratedCompleteEEP
+
+#print axioms intrinsicEulerCAPProgram_outerBoundary
+#print axioms intrinsicEulerCAPProgram_mellinMode
+#print axioms zeroCompleteEEPAnalyticState
+#print axioms forwardAdmission_of_intrinsicCompleteEEP
+#print axioms nonempty_intrinsicEulerCompleteEEPState_iff
+#print axioms everyClosedEulerInCompleteEEP_iff_criticalLine
+#print axioms riemannHypothesis_of_everyClosedEulerInCompleteEEP

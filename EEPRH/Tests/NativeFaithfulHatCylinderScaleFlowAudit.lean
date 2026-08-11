@@ -1,0 +1,19 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderScaleFlow
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeFaithfulHatCylinderScaleFlow
+
+#check mellinCAPScaleShift_refine
+#check hatCylinderScaleUnshift_shift
+#check hatCylinderScaleShift_unshift
+#check hatCylinderScaleShift_energy
+#check hatCylinderAnalysis_densityRefine
+#check hatCylinderScaleShift_refine
+
+#print axioms mellinCAPScaleShift_refine
+#print axioms hatCylinderScaleUnshift_shift
+#print axioms hatCylinderScaleShift_energy
+#print axioms hatCylinderScaleShift_refine
+

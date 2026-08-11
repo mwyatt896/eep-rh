@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeFiniteGreenCensus
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerFusedHodgeFiniteGreenCensusAudit
+
+open NativeCanonicalEulerFusedHodgeFiniteGreenCensus
+
+#check fusedHodgeFiniteGreenCensus
+#check fusedHodgeBoundary_add_bulk_eq_root_of_nativeXi_zero
+#check fusedHodgeBoundary_add_positiveEnergy_eq_root_add_theta_of_nativeXi_zero
+#check fusedHodgeNormalTraceRemainder_of_nativeXi_zero
+#check fusedHodgeFiniteGreenCensusCertificate
+
+#print axioms fusedHodgeFiniteGreenCensus
+#print axioms fusedHodgeBoundary_add_positiveEnergy_eq_root_add_theta_of_nativeXi_zero
+#print axioms fusedHodgeNormalTraceRemainder_of_nativeXi_zero
+#print axioms fusedHodgeFiniteGreenCensusCertificate
+
+end NativeCanonicalEulerFusedHodgeFiniteGreenCensusAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

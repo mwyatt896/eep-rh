@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeChiralCAPRefinementEnergyBoundary
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeChiralCAPRefinementEnergyBoundary
+
+#print axioms rawCompanion_refinedPositiveGram
+#print axioms rawCompanion_not_positiveEnergyIsometry
+#print axioms rawCompanion_has_expanding_and_contracting_directions
+#print axioms no_positiveDetail_refinementLedger_secondCAPBasisState
+#print axioms no_universal_rawCAPPositiveRefinementLedger
+

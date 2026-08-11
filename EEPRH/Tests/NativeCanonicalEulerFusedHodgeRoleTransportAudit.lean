@@ -1,0 +1,13 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeRoleTransport
+
+open EEPRH HatHull AnalyticEEP
+open NativeCanonicalEulerFusedHodgeRoleTransport
+
+#check arithmeticScaleRoleTransportCoefficient_mul_source
+#check norm_thetaProfileArithmeticScaleRoleTransportLinear
+#check thetaProfileArithmeticScaleRoleTransport_occurrenceLift
+#check thetaProfileArithmeticScaleRoleTransport_logShift
+#check fusedBoundaryOccurrence_eq_roleTransport_collar
+#check fusedHodgeRoleTransportCertificate
+
+#print axioms fusedHodgeRoleTransportCertificate

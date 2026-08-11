@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaSourceExtendedGreenAudit
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeContinuousThetaSourceExtendedGreenAudit
+
+#print axioms authenticated_reservoir_row_on_diagonal
+#print axioms diagonalReservoirGeneratorJet_eq_neg_alpha
+#print axioms erasedSourceReservoirGreenDefectJet_eq
+#print axioms erasedSourceReservoir_not_universally_pureBoundary
+#print axioms retainedReservoirSourceGreenDefect_eq_boundaries
+#print axioms retained_pair_is_eigen_iff_source_companion_closes
+
+end AnalyticEEP
+end HatHull
+end EEPRH

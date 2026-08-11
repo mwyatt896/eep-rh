@@ -1,0 +1,10 @@
+import EEPRH.AnalyticEEP.NativeEEPGradedConditionalFold2Cell
+
+open EEPRH.HatHull.AnalyticEEP.NativeEEPGradedConditionalFold2Cell
+
+#print axioms xiSlotExpectation_fold_eq_parentFold_add_covariance
+#print axioms gradedEulerRoleField_foldPA
+#print axioms gradedEulerRoleField_foldOC
+#print axioms coarseFoldPA_with_covariance
+#print axioms coarseFoldOC_with_covariance
+#print axioms nativeGradedConditionalFold2Cell_flat

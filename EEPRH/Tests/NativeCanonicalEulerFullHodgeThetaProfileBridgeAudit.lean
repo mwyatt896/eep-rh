@@ -1,0 +1,21 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFullHodgeThetaProfileBridge
+
+open EEPRH HatHull AnalyticEEP
+open NativeCanonicalEulerFullHodgeThetaProfileBridge
+
+#check finiteTheta_energy_add_source_eq_full
+#check cutoffThetaHatIntertwining
+#check cutoffThetaTransverseEnergy_nonnegative
+#check cutoffThetaTransverseEnergy_eq
+#check cutoffThetaSourceNode_energy
+#check cutoffThetaSourceBoundary_green_zero
+#check cutoffFullHodgeEnergy_nonnegative
+#check cutoffThetaEnergyFunction_eq_closed_of_nativeXi_zero
+#check cutoff_boundary_sub_fullHodgeEnergy_of_nativeXi_zero
+
+#print axioms finiteTheta_energy_add_source_eq_full
+#print axioms cutoffThetaHatIntertwining
+#print axioms cutoffThetaTransverseEnergy_nonnegative
+#print axioms cutoffThetaSourceNode_energy
+#print axioms cutoffFullHodgeEnergy_nonnegative
+#print axioms cutoff_boundary_sub_fullHodgeEnergy_of_nativeXi_zero

@@ -1,0 +1,108 @@
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardStreamingAudit
+
+/-!
+# Concrete streaming certificate for the exact forward triangle carrier
+
+This module contains the sole expensive native replay.  The imported audit
+module is entirely symbolic: it proves that one successful Boolean traversal
+packages the explicit six-round carrier as an all-depth forward certificate.
+
+The combined Boolean below also records the carrier cardinality in the same
+native run.  Consequently the checked artifact certifies both the mathematical
+result and the exact finite computation reported with it:
+
+* expansion depth: `6` proper forward-closure rounds;
+* reached carrier: `1,068,046` contact states;
+* local checks: every legal energy-bounded stopped child remains in the
+  carrier, and every terminal state satisfies the exact triangle predicate.
+-/
+
+namespace EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardStreamingCertificate
+
+open CAPInternalWindowIFS
+open CAPReturnFourierModule
+open CAPWindowContactScaffold
+open CAPFWindowFirstReturn
+open CAPFWindowFirstPassageTerminalPacking
+open CAPFWindowFirstPassageCarryCertificate
+open CAPFWindowFirstPassageTriangleBadStateTable
+open CAPFWindowFirstPassageTriangleBadStateIntegration
+open CAPFWindowFirstPassageTriangleForwardTable
+open CAPFWindowFirstPassageTriangleForwardStreamingAudit
+
+noncomputable section
+
+set_option maxRecDepth 100000
+
+/-! ## One native fact -/
+
+/-- The one-pass streaming audit paired with the exact carrier count. -/
+def exactForwardStreamingCertifiedAudit : Bool :=
+  let reached := exactForwardReachable
+  reached.toList.all (forwardStreamingGoodAt reached) &&
+    decide (reached.size = 1068046)
+
+/--
+The sole native certificate.  `native_decide` compiles and evaluates the
+explicit finite carrier; every theorem below is symbolic extraction from this
+equality.
+-/
+theorem exactForwardStreamingCertifiedAudit_eq_true :
+    exactForwardStreamingCertifiedAudit = true := by
+  native_decide
+
+theorem exactForwardStreamingAudit_eq_true :
+    exactForwardStreamingAudit = true := by
+  have certified := exactForwardStreamingCertifiedAudit_eq_true
+  have parts :
+      exactForwardStreamingAudit = true ∧
+        exactForwardReachable.size = 1068046 := by
+    simpa only [exactForwardStreamingCertifiedAudit,
+      exactForwardStreamingAudit, Bool.and_eq_true,
+      decide_eq_true_eq] using certified
+  exact parts.1
+
+theorem exactForwardReachable_cardinality :
+    exactForwardReachable.size = 1068046 := by
+  have certified := exactForwardStreamingCertifiedAudit_eq_true
+  have parts :
+      exactForwardStreamingAudit = true ∧
+        exactForwardReachable.size = 1068046 := by
+    simpa only [exactForwardStreamingCertifiedAudit,
+      exactForwardStreamingAudit, Bool.and_eq_true,
+      decide_eq_true_eq] using certified
+  exact parts.2
+
+/-! ## Concrete all-depth consequences -/
+
+/-- The concrete six-round forward certificate extracted from the checked
+streaming audit. -/
+def exactForwardCertificate : FirstPassageTriangleForwardCertificate :=
+  exactForwardCertificateOfStreamingAudit
+    exactForwardStreamingAudit_eq_true
+
+/-- Unconditional all-depth exact three-normal terminal separation. -/
+theorem triangleGapExactBool_of_firstPassage_terminal_exactForward
+    {shift : CAPCoeff}
+    {left right : CAPWindowClass}
+    (reachable : FirstPassageDivergentReachable shift left right)
+    (terminal : left = f0WindowClass ∨ right = f0WindowClass) :
+    triangleGapExactBool (carryState shift left right) = true :=
+  triangleGapExactBool_of_firstPassage_terminal
+    exactForwardCertificate reachable terminal
+
+/-- The concrete streaming table supplies the terminal-only interface needed
+by the geometry integration theorem. -/
+def exactForwardTerminalCoverage : ExactTerminalTriangleGapCoverage :=
+  exactTerminalCoverageOfForwardCertificate exactForwardCertificate
+
+/-- Final all-depth barycentric packing theorem from the exact streaming
+carrier. -/
+theorem firstReturnBarycentricPacking_exactForward :
+    CAPFWindowFirstReturnTriangleFixedPoint.FirstReturnBarycentricPacking :=
+  firstReturnBarycentricPackingOfForwardCertificate
+    exactForwardCertificate
+
+end
+
+end EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardStreamingCertificate

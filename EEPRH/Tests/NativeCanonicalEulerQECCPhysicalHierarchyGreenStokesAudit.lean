@@ -1,0 +1,20 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerQECCPhysicalHierarchyGreenStokes
+
+namespace EEPRH.Tests.NativeCanonicalEulerQECCPhysicalHierarchyGreenStokesAudit
+
+open HatHull.AnalyticEEP
+open HatHull.AnalyticEEP.NativeCanonicalEulerQECCPhysicalHierarchyGreenStokes
+
+#check physicalHierarchy_greenStokes
+#check physicalHierarchyDirichletEnergy_nonnegative
+#check carrierFoldScalePort_eq_physicalHierarchyTrace
+#check carrierPhysicalHierarchy_oneCellGreen
+#check qecCPhysicalHierarchyGreenStokesCertificate
+
+#print axioms physicalHierarchy_greenStokes
+#print axioms physicalHierarchyDirichletEnergy_nonnegative
+#print axioms carrierFoldScalePort_eq_physicalHierarchyTrace
+#print axioms carrierPhysicalHierarchy_oneCellGreen
+#print axioms qecCPhysicalHierarchyGreenStokesCertificate
+
+end EEPRH.Tests.NativeCanonicalEulerQECCPhysicalHierarchyGreenStokesAudit

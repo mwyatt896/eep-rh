@@ -1,0 +1,42 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCAPSelfAdjointBoundary
+
+/-! # Axiom audit for the continuous theta/CAP closed-operator boundary -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaCAPSelfAdjointBoundaryAudit
+
+open NativeContinuousThetaCAPHilbertCarrier
+open NativeContinuousThetaCAPUnboundedPencil
+open NativeContinuousThetaCAPSelfAdjointBoundary
+
+example :
+    continuousThetaCAPMinimalClosedOperator ≤
+      continuousThetaCAPMaximalOperator :=
+  continuousThetaCAPMinimalClosedOperator_le_maximal
+
+example : continuousThetaCAPMaximalOperator.IsClosed :=
+  continuousThetaCAPMaximalOperator_isClosed
+
+example
+    (hmaximal : ContinuousThetaCAPHasMaximalDomain) :
+    IsSelfAdjoint continuousThetaCAPMinimalClosedOperator :=
+  continuousThetaCAPMinimalClosedOperator_isSelfAdjoint hmaximal
+
+#print axioms continuousThetaCAPCoreGenerator_symmetric
+#print axioms continuousThetaCAPEmbeddedCoreOperator_formalSymmetric
+#print axioms continuousThetaCAPMinimalClosedOperator_isClosed
+#print axioms adjoint_closure_eq_adjoint
+#print axioms continuousThetaCAPMinimalClosedOperator_le_maximal
+#print axioms continuousThetaCAPMaximalOperator_isClosed
+#print axioms continuousThetaCAPMinimalClosedOperator_adjoint
+#print axioms continuousThetaCAPMinimalClosedOperator_isSelfAdjoint
+#print axioms continuousThetaCAPMaximalOperator_domRestrict_core
+#print axioms continuousThetaCAPSchwartzIsMaximalCore_iff
+#print axioms continuousThetaCAPMinimalClosedOperator_isSelfAdjoint_of_schwartzCore
+
+end NativeContinuousThetaCAPSelfAdjointBoundaryAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

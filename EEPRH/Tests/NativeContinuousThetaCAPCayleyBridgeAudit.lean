@@ -1,0 +1,28 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCAPCayleyBridge
+
+/-! # Axiom audit for the full-carrier continuous CAP Cayley bridge -/
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaCAPCayleyBridgeAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaCAPCayleyBridge
+
+#check nativeClosedOperator_formalSymmetric
+#check norm_cayleyIncomingPort_eq_outgoingPort
+#check cayleyIncomingPort_injective
+#check cayleyIncomingPort_surjective
+#check cayleyOutgoingPort_injective
+#check cayleyOutgoingPort_surjective
+#check continuousThetaCAPCayleyUnitary
+#check continuousThetaCAPCayleyUnitary_on_incoming
+#check graph_equation_iff_cayley_equation
+
+#print axioms nativeClosedOperator_formalSymmetric
+#print axioms norm_cayleyIncomingPort_eq_outgoingPort
+#print axioms continuousThetaCAPCayleyUnitary_on_incoming
+#print axioms graph_equation_iff_cayley_equation
+
+end NativeContinuousThetaCAPCayleyBridgeAudit
+end Tests
+end EEPRH

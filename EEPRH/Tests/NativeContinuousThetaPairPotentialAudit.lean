@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaPairPotential
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaPairPotentialAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaPairPotential
+
+#print axioms thetaPairPotential_derivative_algebra
+#print axioms finiteThetaPairPotential_eq_normalizedThetaPotentialJet
+#print axioms finiteThetaPairPotentialDerivative_eq_normalizedThetaPotentialDerivativeJet
+#print axioms weightedThetaGreenDefectJet_eq_boundary_add_pairCells
+
+end NativeContinuousThetaPairPotentialAudit
+end Tests
+end EEPRH

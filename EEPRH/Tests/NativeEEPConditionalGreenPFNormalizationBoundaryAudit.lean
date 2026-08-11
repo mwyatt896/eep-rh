@@ -1,0 +1,10 @@
+import EEPRH.AnalyticEEP.NativeEEPConditionalGreenPFNormalizationBoundary
+
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeEEPConditionalGreenPFNormalizationBoundary
+
+#check nativeConditionalGreenPFNormalizationBoundary
+#check stationaryImpulse_coarsening_ne
+
+#print axioms nativeConditionalGreenPFNormalizationBoundary
+#print axioms stationaryImpulse_coarsening_ne

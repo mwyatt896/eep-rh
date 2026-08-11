@@ -1,0 +1,23 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPKCrossAntiDiagonal
+
+namespace EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPKCrossAntiDiagonal
+
+#eval antiDiagonalExcluded
+
+#check exactAntiDiagonalInKernel_forall
+#check antiDiagonalExcluded_eq_false
+#check not_antiDiagonalExcluded
+#check antiDiagonalExcluded_eq_true_iff_not_mem_exactKernel
+#check exactCollaredInflationIterate_zero
+#check antiDiagonalInKernel_atEveryDepth
+#check collaredAPKCrossK4Verdict
+
+#print axioms exactAntiDiagonalInKernel_forall
+#print axioms antiDiagonalExcluded_eq_false
+#print axioms not_antiDiagonalExcluded
+#print axioms antiDiagonalExcluded_eq_true_iff_not_mem_exactKernel
+#print axioms exactCollaredInflationIterate_zero
+#print axioms antiDiagonalInKernel_atEveryDepth
+#print axioms collaredAPKCrossK4Verdict
+
+end EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPKCrossAntiDiagonal

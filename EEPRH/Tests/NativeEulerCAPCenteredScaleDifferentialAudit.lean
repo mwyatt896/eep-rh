@@ -1,0 +1,20 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPCenteredScaleDifferential
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeEulerCAPCenteredScaleDifferential
+
+#print axioms card_authenticatedCenteredScaleCoordinate
+#print axioms centeredScaleDifferential_coboundary
+#print axioms centeredScaleDifferential_collar
+#print axioms centeredScaleDifferential_boundary
+#print axioms centeredScaleDifferentialEnergy_nonnegative
+#print axioms centeredScaleDifferentialEnergy_eq_zero_iff_centered
+#print axioms centeredScaleDifferentialEnergy_pos_iff_not_centered
+#print axioms centeredScaleDifferential_greenPair_collar
+#print axioms centeredScaleDifferential_greenPair_boundary
+#print axioms rawSeamEnergy_lt_centeredScaleDifferentialEnergy_of_not_centered
+#print axioms centeredScaleDifferentialEnergy_ne_scaleFlux_of_half_lt
+#print axioms centeredScaleDifferentialEnergy_eq_scaleFlux_of_centered
+
+end EEPRH.HatHull.AnalyticEEP

@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeCanonicalCoupledEulerAPTransgressionExecution
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalCoupledEulerAPTransgressionExecutionAudit
+
+open NativeCanonicalCoupledEulerAPTransgressionExecution
+
+#check exteriorBoundaryAPCycle
+#check canonicalEulerExteriorTotalCarrier
+#check canonicalCoupledMultiplicativeEulerTotalPath
+#check canonicalCoupledMultiplicativeEulerTotalPath_decomposition
+#check no_canonicalCoupledMultiplicativeEuler_finiteTransgression
+#check coupledFiniteGate_fails_at_nonremovedEulerZero
+
+#print axioms canonicalCoupledMultiplicativeEulerTotalPath_decomposition
+#print axioms no_canonicalCoupledMultiplicativeEuler_finiteTransgression
+#print axioms coupledFiniteGate_fails_at_nonremovedEulerZero
+
+end NativeCanonicalCoupledEulerAPTransgressionExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

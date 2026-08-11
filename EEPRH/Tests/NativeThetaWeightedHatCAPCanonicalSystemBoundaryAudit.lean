@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary
+
+/-!
+# Axiom audit: theta-weighted Hat/CAP canonical-system boundary
+
+The declarations below ensure that the positive theta energy, its exact
+finite cancellation law, and the universal logical boundary compile without
+project-local axioms or hidden admissions.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary.thetaWeightedLocalEnergy_pos
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary.thetaWeightedLocalEnergy_scale_balance
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary.thetaWeightedRelativeEndpointEnergy_eq_unweighted
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary.thetaWeightedEndpointAdmission_iff_endpointAdmission
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary.canonical_thetaWeightedEndpointAdmission_iff_im_eq_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeThetaWeightedHatCAPCanonicalSystemBoundary.everyNativeXiZero_thetaWeightedAdmission_iff_criticalLine

@@ -1,0 +1,44 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareEndpointAdmission
+
+/-!
+# Dependency audit for source-aware marked endpoint admission
+
+This audit records the exact finite endpoint-energy law, its if-and-only-if
+unit-circle characterization, and the conditional endpoint into Mathlib's
+Riemann hypothesis.  In particular, it makes visible that no inhabitant of
+the universal native-Xi admission predicate is introduced by the cutoff
+calculation itself.
+-/
+
+namespace EEPRH
+namespace Tests
+namespace NativeProfileFaithfulHatThetaSourceAwareEndpointAdmissionAudit
+
+open HatHull AnalyticEEP
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareEndpointEnergy
+open HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaSourceAwareEndpointAdmission
+
+#check norm_sq_sourceAwareMarkedCayleyPacket
+#check norm_sq_sourceAwareMarkedEndpointResidual
+#check sourceAwareMarkedRelativeEndpointEnergy_eq
+#check sourceAwareMarkedRelativeEndpointEnergy_tendsto_zero
+#check sourceAwareMarkedRelativeEndpointNorm_eq_sqrt_energy
+#check endpointAdmission_of_norm_phase_eq_one
+#check norm_phase_eq_one_of_endpointAdmission
+#check endpointAdmission_iff_norm_phase_eq_one
+#check canonical_endpointAdmission_iff_im_eq_zero
+#check everyNativeXiZero_endpointAdmission_iff_criticalLine
+#check nativeXiCriticalLine_of_sourceAwareMarkedEndpointAdmission
+#check riemannHypothesis_of_sourceAwareMarkedEndpointAdmission
+
+#print axioms norm_sq_sourceAwareMarkedCayleyPacket
+#print axioms norm_sq_sourceAwareMarkedEndpointResidual
+#print axioms sourceAwareMarkedRelativeEndpointEnergy_tendsto_zero
+#print axioms endpointAdmission_iff_norm_phase_eq_one
+#print axioms canonical_endpointAdmission_iff_im_eq_zero
+#print axioms everyNativeXiZero_endpointAdmission_iff_criticalLine
+#print axioms riemannHypothesis_of_sourceAwareMarkedEndpointAdmission
+
+end NativeProfileFaithfulHatThetaSourceAwareEndpointAdmissionAudit
+end Tests
+end EEPRH

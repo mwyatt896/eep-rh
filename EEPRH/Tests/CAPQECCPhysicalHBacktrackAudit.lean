@@ -1,0 +1,23 @@
+import EEPRH.HatHull.CAPQECCPhysicalHBacktrack
+
+namespace EEPRH
+namespace Tests
+
+open HatHull
+open HatHull.CAPQECCPhysicalHBacktrack
+
+#check physicalHMiddleBacktrackWord_eq
+#check physicalHMiddleBacktrackWord_eq_substitutedH_middle
+#check physicalHMiddle_same_source_object
+#check physicalHMiddle_same_segment
+#check physicalHMiddle_opposite_endpoints
+#check physicalHMiddle_endpoints_ne
+#check physicalHMiddle_same_F_carrier
+#check physicalHMiddle_matches_phase5_positive_owner
+#check physicalHMiddleBacktrack_abelianizes_zero
+#check qecCPhysicalHMiddleBacktrackCertificate
+
+#print axioms qecCPhysicalHMiddleBacktrackCertificate
+
+end Tests
+end EEPRH

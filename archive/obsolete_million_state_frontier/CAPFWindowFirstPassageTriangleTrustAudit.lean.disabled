@@ -1,0 +1,95 @@
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleBadStateIntegration
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleSupportInverse
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardConsequences
+import EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences
+import EEPRH.HatHull.CAPComponentGeometricContactClassification
+
+/-!
+# Trust audit for native triangle separation
+
+This audit keeps the symbolic geometry separate from the eventual finite
+fixed-point computation.  The exact quadratic comparison, support inversion,
+and real-geometric conversion should depend only on the ordinary logical
+foundations used throughout Mathlib.  The joint energy theorem also imports
+the existing compiler-checked 132-edge digit table; its axiom report is
+therefore intentionally listed separately.  Once the concrete coverage
+theorem is complete, its report is added here too, so that every
+`native_decide` compiler certificate remains visible rather than being
+conflated with the all-depth proof.
+-/
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleBadStateTable.etaPairLEExact_iff
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleBadStateTable.terminalBadExact_left_shiftSupport_abs_lt_three
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleBadStateTable.triangleBad_joint_energy_le_833
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleSupportInverse.contractingCoordinates_lt_seven_of_shiftSupports
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleBadStateIntegration.terminalTriangleGapAt_of_exactGap
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleBadStateIntegration.firstReturnBarycentricPackingOfExactCoverage
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardTable.mem_forwardCertificate_of_reachable_badCoreachable
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardTable.firstReturnBarycentricPackingOfForwardCertificate
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardConsequences.consequencesOfForwardCertificate
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardStreamingAudit.exactForwardCertificateOfStreamingAudit
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardStreamingAudit.firstReturnBarycentricPacking_of_streamingAudit
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardConsequences.consequencesOfStreamingAudit
+
+/-! ## Concrete frontier-native promotion -/
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleForwardFrontierCertificate.exactForwardFrontierCertifiedAudit_eq_true
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences.exactForwardFrontierAudit_eq_true
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences.exactForwardReachable_cardinality
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences.triangleGapExactBool_of_firstPassage_terminal_exactForward
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences.exactForwardTerminalCoverage
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences.firstReturnBarycentricPacking_exactForward
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowFirstPassageTriangleConcreteConsequences.exactForwardConsequences
+
+/-! ## Downstream symbolic and conservative-envelope boundaries -/
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowPostTriangleGeometricConsequences.consequences_of_terminalCertificateConsequences
+
+#print axioms
+  EEPRH.HatHull.CAPFWindowPostTriangleBoundaryConsequences.boundaryConsequences_of_terminalCertificateConsequences
+
+#print axioms
+  EEPRH.HatHull.CAPSiblingGeometricContactClassification.exactNonemptyDistinctSiblingClassification
+
+#print axioms
+  EEPRH.HatHull.CAPFrontierProductiveBranchClosureExact.exactProductiveBranchClosure
+
+#print axioms
+  EEPRH.HatHull.CAPComponentGeometricContactClassification.exactNonemptyDistinctComponentClassification

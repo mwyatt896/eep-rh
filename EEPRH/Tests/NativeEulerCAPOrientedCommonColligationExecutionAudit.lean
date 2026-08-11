@@ -1,0 +1,28 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPOrientedCommonColligationExecution
+
+/-!
+# Audit: oriented common-colligation execution
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPOrientedCommonColligationExecutionAudit
+
+open NativeEulerCAPOrientedDegreePair
+open NativeEulerCAPOrientedCommonColligationExecution
+
+#print axioms orientedDegreeJEnergy_orientedDegreePair
+#print axioms orientedDegreeJEnergy_eq_signedGreenFlux
+#print axioms orientedDegreeJEnergy_neg_of_one_lt
+#print axioms orientedArithmeticCAPFluxMatch_iff_graded
+#print axioms orientedArithmeticCAPFluxMatch_iff_centered_of_boundary_zero
+#print axioms orientedMatch_iff_primitivePrismTraceClosed
+#print axioms orientedCommonColligation_finiteGate_fails_of_strictRight
+#print axioms canonicalTypedJunctionLegal_but_prismClosure_iff_centered
+#print axioms centered_of_universalPrimitivePrismClosure
+
+end NativeEulerCAPOrientedCommonColligationExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

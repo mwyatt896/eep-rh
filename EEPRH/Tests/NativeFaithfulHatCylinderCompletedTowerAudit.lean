@@ -1,0 +1,14 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderCompletedTower
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeFaithfulHatCylinderCompletedTower
+
+#check faithfulCAPPositiveEmbeddingTower
+#check faithfulCAPPositiveEmbeddingTower_injective
+#check faithfulCAPGlobalGeneratorTower
+#check faithfulCAPGlobalGeneratorTower_symmetric_at
+#check faithfulCompletedTower_package
+
+#print axioms faithfulCAPPositiveEmbeddingTower_injective
+#print axioms faithfulCAPGlobalGeneratorTower_symmetric_at
+#print axioms faithfulCompletedTower_package

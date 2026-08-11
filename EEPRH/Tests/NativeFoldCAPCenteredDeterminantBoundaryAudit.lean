@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeFoldCAPCenteredDeterminantBoundary
+
+/-! # Assumption audit for the centered-determinant boundary -/
+
+#print axioms
+  EEPRH.Hat.AnalyticEEP.NativeFoldCAPCenteredDeterminantBoundary.multiplicativelyNormalizedFoldCAPResponse_zero
+
+#print axioms
+  EEPRH.Hat.AnalyticEEP.NativeFoldCAPCenteredDeterminantBoundary.not_tendstoLocallyUniformly_multiplicativelyNormalizedFoldCAPResponse
+
+#print axioms
+  EEPRH.Hat.AnalyticEEP.NativeFoldCAPCenteredDeterminantBoundary.not_nonempty_directFoldCAPCenteredSpectralApproximation

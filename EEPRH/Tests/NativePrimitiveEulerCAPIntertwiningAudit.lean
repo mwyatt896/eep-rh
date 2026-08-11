@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativePrimitiveEulerCAPIntertwining
+
+/-!
+Dependency audit for the primitive source-coupled Euler/CAP current, its
+finite commuting identity, induction, completion, and global cutoff theorem.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPCurrent
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPDecodedAt_eq
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.normalizedPrimitiveEulerCAPCellAt_succ
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.normalizedPrimitiveEulerCAPCellAt_eq_source
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPFoldAt_succ
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPFoldAt_eq_response
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPCurrent_global_scale_theorem
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPCurrent_global_cutoff_limit
+#print axioms EEPRH.HatHull.AnalyticEEP.NativePrimitiveEulerCAPIntertwining.primitiveEulerCAPIntertwining_global

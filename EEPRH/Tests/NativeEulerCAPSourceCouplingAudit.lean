@@ -1,0 +1,9 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPSourceCouplingAudit
+
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPSourceCouplingAudit
+
+#print axioms intrinsicEulerCAPProgram_containsPrimeSource_false
+#print axioms intrinsicEulerCAPProgram_primeCell_containsThetaMellin
+#print axioms intrinsicEulerCAPProgram_poleCell_containsThetaMellin
+#print axioms intrinsicEulerCAPProgram_collarCell_zero
+#print axioms intrinsicEulerCAPProgram_boundaryCell_zero

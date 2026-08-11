@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPPhysicalDomainK4
+
+open EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPPhysicalDomainK4
+
+#eval strictRecurrentGhostExcluded
+#eval strictRecurrentCanonicalTailAdmitted
+#eval completedTailGhostExcluded
+#eval phaseWeightedTailGhostExcluded
+
+#check exactFourRootTailWitness_certificate
+#check complexifiedExactFourRootTailWitness_certificate
+#check phaseWeightedPhysicalCollarInflation_gauge
+#check phaseWeightedRootTailWitness_certificate
+#check recurrentTailPhysicalDomainK4Verdict
+
+#print axioms exactFourRootTailWitness_certificate
+#print axioms complexifiedExactFourRootTailWitness_certificate
+#print axioms exactFourRootTailWitnessVerified_eq_true
+#print axioms phaseWeightedPhysicalCollarInflation_gauge
+#print axioms phaseWeightedRootTailWitness_certificate
+#print axioms phaseWeightedTailGhostExcluded_eq_false
+#print axioms strictRecurrentGhostExcluded_eq_true
+#print axioms strictRecurrentCanonicalTailAdmitted_eq_false
+#print axioms completedTailGhostExcluded_eq_false
+#print axioms recurrentTailPhysicalDomainK4Verdict

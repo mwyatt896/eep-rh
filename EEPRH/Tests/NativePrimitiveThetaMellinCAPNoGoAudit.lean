@@ -1,0 +1,9 @@
+import EEPRH.AnalyticEEP.NativePrimitiveThetaMellinCAPNoGo
+
+open EEPRH.HatHull.AnalyticEEP.NativePrimitiveThetaMellinCAPNoGo
+
+#print axioms normalizedContractingCAPTransport_eq
+#print axioms normalizedIntrinsicCAPTransport_eq_mellinMode
+#print axioms primitiveWeightedCAPVisible_eq
+#print axioms primitiveWeightedCAPVisible_contractive_iff
+#print axioms no_primitivePositiveResidualLedger_at_right_zero

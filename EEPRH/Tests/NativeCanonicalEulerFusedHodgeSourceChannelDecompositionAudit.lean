@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeSourceChannelDecomposition
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeCanonicalEulerFusedHodgeSourceChannelDecomposition
+
+#print axioms lower_add_upperHodgeSourceInjection
+#print axioms lower_sub_upperHodgeSourceInjection
+#print axioms symmetric_chiral_thetaSourceTrace_orthogonal
+#print axioms fusedBoundaryRoleLower_add_upperHodgeThetaSourceOccurrence
+#print axioms fusedBoundaryRoleLower_sub_upperHodgeThetaSourceOccurrence
+#print axioms fusedPositiveBoundaryRoleLower_add_upperHodgeThetaSourceOccurrence
+#print axioms fusedPositiveBoundaryRoleLower_sub_upperHodgeThetaSourceOccurrence
+#print axioms fusedHodgeSourceChannelDecompositionCertificate
+
+end EEPRH.HatHull.AnalyticEEP

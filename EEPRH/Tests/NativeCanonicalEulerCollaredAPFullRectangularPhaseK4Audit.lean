@@ -1,0 +1,22 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPFullRectangularPhaseK4
+
+open EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPFullRectangularPhaseK4
+
+#eval fullRectangularPhaseGhostLiftCertified
+#eval fullRectangularPhaseGhostExcluded
+
+#check fullPhaseWeightedCollaredAPBoundaryMatrix
+#check fullPhaseWeightedCollaredAPBoundary_eq_gauge
+#check fullPhaseWeightedCollaredAPBoundary_range_iff
+#check fullPhaseWeightedCollaredAPS2_gauge
+#check fullRectangularPhaseGhostLift_mem_kernel
+#check fullRectangularPhaseK4Verdict
+
+#print axioms fullPhaseWeightedCollaredAPBoundary_eq_gauge
+#print axioms fullRectangularPhase_faceCount
+#print axioms fullRectangularPhase_edgeCount
+#print axioms fullPhaseWeightedCollaredAPBoundary_range_iff
+#print axioms fullPhaseWeightedCollaredAPS2_gauge
+#print axioms fullRectangularPhaseGhostLift_mem_kernel
+#print axioms fullRectangularPhaseGhostExcluded_eq_false
+#print axioms fullRectangularPhaseK4Verdict

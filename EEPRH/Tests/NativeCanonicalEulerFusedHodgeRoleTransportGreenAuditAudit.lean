@@ -1,0 +1,12 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeRoleTransportGreenAudit
+
+open EEPRH HatHull AnalyticEEP
+open NativeCanonicalEulerFusedHodgeRoleTransportGreenAudit
+
+#check fusedRoleTransportScaleDefect_eq_boundaryOccurrenceDefect
+#check norm_fusedRoleTransportScaleDefect
+#check fusedRoleTransportScaleDefectEnergy_nonnegative
+#check fusedRoleTransportScaleDefectEnergy_eq_parent
+#check fusedHodgeRoleTransportGreenAuditCertificate
+
+#print axioms fusedHodgeRoleTransportGreenAuditCertificate

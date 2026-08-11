@@ -1,0 +1,17 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPSourceOccurrenceBlock
+
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPSourceFacingColligation
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPSourceOccurrenceBlock
+
+#print axioms canonicalEulerSourcePort_waves
+#print axioms signedGreenFlux_canonicalEulerSourcePort
+#print axioms sourceFacingDetailRadicand_eq
+#print axioms mellinOccurrenceP_W
+#print axioms mellinOccurrence_energy
+#print axioms realization_oneCell_signedGreen
+#print axioms realization_oneCell_wave_ledger
+#print axioms leftHalfPlane_of_sourceOccurrenceRealization
+#print axioms primitiveUnweightedOccurrence_coarsening
+#print axioms primitiveUnweightedOccurrence_detail
+#print axioms centered_of_primitiveUnweightedOccurrence_realization
+#print axioms no_primitiveUnweightedOccurrence_realization_of_strictRight

@@ -1,0 +1,27 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerAPStokesExecution
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerAPStokesExecutionAudit
+
+open NativeCanonicalEulerAPStokesExecution
+
+#check apEdgePairing_faceBoundary_eq_zero
+#check apEdgePairing_relativeExposedPort_eq_zero
+#check publishedAPCocycles_vanish_on_relativeExposedPort
+#check firstPublishedCocycleBoundaryReadout_zero
+#check completedRoleCellularBoundaryAt_zero
+#check canonicalEulerAnalyticRoleBoundaryAt_zero
+#check finiteEulerCAPJunctionRoleBoundaryAt_zero
+#check weightedCompletedRoleBoundaryAt_zero
+#check unitPrimeEndpoint_mem
+#check unitPrimeEndpoint_APObservation_first
+#check no_faceBoundary_realizes_first_endpointCohomologyCoordinate
+#check existingRoleCellularBoundary_does_not_realize_endpointObservation
+#check canonicalEulerAPStokes_firstGate_boundary
+
+end NativeCanonicalEulerAPStokesExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

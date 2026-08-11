@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderEulerAdmissionBoundary
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeFaithfulHatCylinderEulerAdmissionBoundary
+
+#check finiteCanonicalEulerFaithfulTower
+#check finiteCanonicalEulerFaithfulMode_refine
+#check sigma_eq_half_of_canonicalEulerFaithfulAdmission
+#check CanonicalEulerFaithfulAdmissionAt.refine
+#check nativeXiCriticalLine_of_canonicalEulerFaithfulAdmission
+#check riemannHypothesis_of_canonicalEulerFaithfulAdmission
+
+#print axioms finiteCanonicalEulerFaithfulMode_refine
+#print axioms sigma_eq_half_of_canonicalEulerFaithfulAdmission
+#print axioms CanonicalEulerFaithfulAdmissionAt.refine
+#print axioms riemannHypothesis_of_canonicalEulerFaithfulAdmission

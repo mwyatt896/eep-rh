@@ -1,0 +1,15 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderGlobalPencil
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeFaithfulHatCylinderGlobalPencil
+
+#check coupledHatScaleAdjacency_symmetric
+#check mellinCAPScaleAdjacency_symmetric
+#check inner_faithfulCAPPositiveEmbedding
+#check faithfulCAPPositiveScaleGenerator_symmetric
+#check faithfulCAPGlobalGenerator_symmetric
+#check mellinCAPScaleAdjacency_refine
+#check faithfulCAPGlobalGenerator_refine
+
+#print axioms faithfulCAPGlobalGenerator_symmetric
+#print axioms faithfulCAPGlobalGenerator_refine

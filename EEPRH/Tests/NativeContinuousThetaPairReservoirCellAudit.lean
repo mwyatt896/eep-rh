@@ -1,0 +1,16 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaPairReservoirCell
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaPairReservoirCellAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaPairReservoirCell
+
+#print axioms thetaPairReservoirEnergy_nonneg
+#print axioms thetaPairReservoirGreenDefectJet_eq
+#print axioms visible_add_pairReservoir_eq_boundary
+#print axioms staticThetaPairReservoirPencilResidual_eq_zero_iff
+
+end NativeContinuousThetaPairReservoirCellAudit
+end Tests
+end EEPRH

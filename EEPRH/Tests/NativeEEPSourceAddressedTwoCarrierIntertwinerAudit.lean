@@ -1,0 +1,11 @@
+import EEPRH.AnalyticEEP.NativeEEPSourceAddressedTwoCarrierIntertwiner
+
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeEEPSourceAddressedTwoCarrierIntertwiner
+
+#check canonicalSourceAddressedEulerTwoCarrierSeed
+#check phaseSynthesis_hilbertSlotCoarsening_valueEulerSeed
+#check roleSeparatedSeed_energy_eq_twenty_mul_uniformEnergy
+
+#print axioms phaseSynthesis_hilbertSlotCoarsening_valueEulerSeed
+#print axioms roleSeparatedSeed_energy_eq_twenty_mul_uniformEnergy

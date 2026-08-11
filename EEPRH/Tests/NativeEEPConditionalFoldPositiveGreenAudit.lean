@@ -1,0 +1,10 @@
+import EEPRH.AnalyticEEP.NativeEEPConditionalFoldPositiveGreen
+
+open EEPRH.HatHull.AnalyticEEP.NativeEEPConditionalFoldPositiveGreen
+
+#print axioms realSlotExpectation_constant
+#print axioms realSlotExpectation_detail
+#print axioms realSlotEnergy_eq_mean_add_green
+#print axioms conditionalGreenEnergy_nonneg
+#print axioms mean_sq_le_realSlotEnergy
+#print axioms nativePositiveConditionalGreenFace

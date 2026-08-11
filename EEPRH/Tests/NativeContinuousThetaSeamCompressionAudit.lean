@@ -1,0 +1,31 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaSeamCompression
+
+/-!
+# Axiom audit for closed bilateral CAP seam compression
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaSeamCompressionAudit
+
+open NativeContinuousThetaSeamCompression
+
+#print axioms closedCAPSeamProjection_embedding
+#print axioms closedCAPSeamProjection_idempotent
+#print axioms closedCAPSeamProjection_symmetric
+#print axioms closedCAPSeamProjection_residual_orthogonal
+#print axioms closedCAPSeamCompanion_on_embedding
+#print axioms thetaSourceConnection_preserves_closedCAPSeam
+#print axioms closedCAPSeamSourceGenerator_on_embedding
+#print axioms closedCAPSeamSourceGenerator_symmetric_on_embedding
+#print axioms bilateralThetaSourceCoefficientState_isClosed_of_glue
+#print axioms bilateralThetaSourceCoefficientState_isClosed_of_centeredXi
+#print axioms closedCAPSeamGaugedGenerator_symmetric
+#print axioms closedCAPSeam_mode_of_role_mode
+#print axioms roleParameter_im_eq_zero_of_closedCAPSeam_mode
+
+end NativeContinuousThetaSeamCompressionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

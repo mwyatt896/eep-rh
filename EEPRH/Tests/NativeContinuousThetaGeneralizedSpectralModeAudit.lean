@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaGeneralizedSpectralMode
+
+/-!
+# Axiom audit for the generalized theta-mode boundary
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaGeneralizedSpectralModeAudit
+
+open NativeContinuousThetaGeneralizedSpectralMode
+
+#print axioms lower_isGeneralizedDivisionFreeThetaMode
+#print axioms upper_isGeneralizedDivisionFreeThetaMode
+#print axioms closedBilateralGeneralizedThetaMode_of_centeredXi
+#print axioms nonreal_generalizedMode_exists
+#print axioms not_every_generalizedDivisionFreeThetaMode_has_real_parameter
+#print axioms centeredXi_im_eq_zero_of_positiveAdmission
+#print axioms no_positiveDomain_admits_every_generalizedMode
+
+end NativeContinuousThetaGeneralizedSpectralModeAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

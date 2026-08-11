@@ -1,0 +1,22 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerPolarizedCAPProjection
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerPolarizedCAPProjectionAudit
+
+open NativeCanonicalEulerPolarizedCAPProjection
+
+#check thetaProfileOccurrence_inner_decomposition
+#check thetaProfileArithmeticScale_innerLedger
+#check canonicalFiniteEulerPolarizedCAPBoundary_eq_parent
+#check canonicalFiniteEulerPolarizedCAPBoundary_role_independent
+#check canonicalFiniteEulerPolarizedCAPBoundary_sourceRole
+#check canonicalFiniteEulerMellinCorrelationIdentified_iff_boundary_zero
+#check signedMellinDefect_of_polarizedCAPBoundary_zero
+#check canonicalFiniteEulerPolarizedCAP_signedGreen
+
+end NativeCanonicalEulerPolarizedCAPProjectionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

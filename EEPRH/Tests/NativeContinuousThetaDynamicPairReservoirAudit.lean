@@ -1,0 +1,19 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaDynamicPairReservoir
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaDynamicPairReservoirAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaDynamicPairReservoir
+
+#print axioms dynamicThetaPairReservoirGreenDefectJet_eq
+#print axioms dynamicThetaPairReservoirPencilResidualJet_eq_zero
+#print axioms hasDerivAt_dynamicThetaPairReservoirMode
+#print axioms dynamicThetaPairReservoirMode_pencil
+#print axioms hasDerivAt_finiteCutoffDynamicPairReservoirMode
+#print axioms finiteCutoffDynamicPairReservoirMode_pencil
+#print axioms visible_add_dynamicReservoir_eq_boundaries_iff
+
+end NativeContinuousThetaDynamicPairReservoirAudit
+end Tests
+end EEPRH

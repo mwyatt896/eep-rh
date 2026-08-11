@@ -1,0 +1,19 @@
+import EEPRH.AnalyticEEP.NativeFaithfulHatCylinderPositiveCAP
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeFaithfulHatCylinderPositiveCAP
+
+#check faithfulCAPPositiveProjection_leftInverse
+#check faithfulCAPPositiveEmbedding_injective
+#check faithfulCAPPositiveEnergy_embedding_eq_zero_iff
+#check faithfulCAPSubstitution_symmetric
+#check hatCylinderPositiveCAPEmbedding_injective
+#check faithfulCAPPositiveEmbedding_scaleShift
+#check faithfulCAPPositiveEmbedding_refine
+
+#print axioms faithfulCAPPositiveEmbedding_injective
+#print axioms faithfulCAPPositiveEnergy_embedding_eq_zero_iff
+#print axioms faithfulCAPSubstitution_symmetric
+#print axioms hatCylinderPositiveCAPEmbedding_injective
+#print axioms faithfulCAPPositiveEmbedding_scaleShift
+#print axioms faithfulCAPPositiveEmbedding_refine

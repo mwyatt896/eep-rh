@@ -1,0 +1,14 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPSameCurrentIntertwining
+
+open EEPRH.HatHull.AnalyticEEP
+open NativeEulerCAPMellinIncidenceReadout
+open NativeEulerCAPSameCurrentIntertwining
+
+#print axioms xiPhasePositiveReadout_embedding
+#print axioms authenticatedThetaCAPRouterVisibleState_eq_serializedParent
+#print axioms canonicalParentRoleReadout_embedding
+#print axioms constantOccurrenceParentEmbedding_injective
+#print axioms authenticatedThetaCAPRouterVisibleState_eq_parentEmbedding
+#print axioms finiteSameCurrentIntertwining
+#print axioms finiteSameCurrentIntertwining_collar
+#print axioms finiteSameCurrentIntertwining_exterior

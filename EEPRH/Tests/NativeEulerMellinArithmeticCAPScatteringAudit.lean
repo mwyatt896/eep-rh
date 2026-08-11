@@ -1,0 +1,20 @@
+import EEPRH.AnalyticEEP.NativeEulerMellinArithmeticCAPScattering
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeEulerMellinArithmeticCAPScattering
+
+#print axioms arithmeticCAP_positive_cell_ledger
+#print axioms arithmeticCAPLegalCellScattering
+#print axioms norm_arithmeticCAPScatteringAtDepth
+#print axioms completedArithmeticCAPScattering_isometry
+#print axioms no_real_arithmeticCAP_detail_of_strictRight
+#print axioms arithmeticCAPScattering_exists_iff_leftHalfPlane
+#print axioms nativeXiArithmeticCAPScatteringAdmission_iff_criticalLine
+#print axioms riemannHypothesis_of_nativeXiArithmeticCAPScatteringAdmission
+
+end AnalyticEEP
+end HatHull
+end EEPRH

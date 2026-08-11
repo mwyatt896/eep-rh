@@ -1,0 +1,28 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPArithmeticScaleIncidence
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPArithmeticScaleIncidenceAudit
+
+open NativeEulerCAPArithmeticScaleIncidence
+
+#print axioms card_arithmeticScaleFace
+#print axioms card_arithmeticScaleFoldCell
+#print axioms arithmeticScaleFoldCoboundary_faceState
+#print axioms intrinsicGradedHierarchy_coboundary_zero
+#print axioms canonicalEulerSourceFlux_nonpositive
+#print axioms gradedScaleFlux_pos_of_strictLowerHalf
+#print axioms not_gradedArithmeticCAPFluxMatch_of_strictLowerHalf
+#print axioms no_universalTwoTraceFluxMatch
+#print axioms threeBoundaryBalance_iff_reservoirFlux
+#print axioms arithmeticScaleFluxMismatch_pos_of_strictLowerHalf
+#print axioms reservoir_strictly_increases_of_strictLowerHalf
+#print axioms finiteThreeBoundaryFlux_telescopes
+#print axioms finiteThreeBoundaryFlux_zero_of_closedReservoir
+#print axioms finiteThreeBoundaryFlux_zero_iff_closedReservoir
+
+end NativeEulerCAPArithmeticScaleIncidenceAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

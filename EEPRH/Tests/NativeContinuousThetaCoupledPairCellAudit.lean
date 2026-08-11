@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaCoupledPairCell
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaCoupledPairCellAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaCoupledPairCell
+
+#print axioms dynamicResidual_eq_negI_mul_diagonalMismatch
+#print axioms dynamicResidual_eq_zero_iff_diagonalTransport
+#print axioms dynamicResidual_of_affineThetaTransport
+#print axioms centeredThetaMode_diagonalReservoirResidual
+#print axioms centeredThetaMode_diagonalReservoirResidual_eq_zero_iff
+#print axioms diagonalLift_greenCancellation
+
+end NativeContinuousThetaCoupledPairCellAudit
+end Tests
+end EEPRH

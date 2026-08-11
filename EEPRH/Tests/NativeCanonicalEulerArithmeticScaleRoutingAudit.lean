@@ -1,0 +1,35 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerArithmeticScaleRouting
+
+/-! # Audit: canonical Euler arithmetic--scale routing -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerArithmeticScaleRoutingAudit
+
+open NativeCanonicalEulerArithmeticScaleRouting
+
+#check canonicalFiniteEulerArithmeticScaleParentDefect
+#check canonicalFiniteEulerArithmeticScaleOccurrenceDefect
+#check canonicalFiniteEulerArithmeticScaleOccurrenceDefect_eq
+#check canonicalFiniteEulerArithmeticScale_energyLedger
+#check canonicalFiniteEulerThetaScaleCorrelation
+#check canonicalFiniteEulerArithmeticScale_parentDefect_expansion
+#check canonicalFiniteEulerArithmeticScale_sourceReservoir_zero
+#check arithmeticScale_zeroTranslation_ledger
+#check CanonicalFiniteEulerMellinCorrelationIdentified
+#check signedMellinDefect_of_correlationIdentified
+#check correlationIdentified_of_signedMellinDefect
+#check norm_centeredThetaLogMellinMultiplier_le_one_of_correlationIdentified
+#check canonicalFiniteEulerArithmeticScale_signedGreen
+
+#print axioms canonicalFiniteEulerArithmeticScale_energyLedger
+#print axioms canonicalFiniteEulerArithmeticScale_parentDefect_expansion
+#print axioms signedMellinDefect_of_correlationIdentified
+#print axioms correlationIdentified_of_signedMellinDefect
+#print axioms canonicalFiniteEulerArithmeticScale_signedGreen
+
+end NativeCanonicalEulerArithmeticScaleRoutingAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

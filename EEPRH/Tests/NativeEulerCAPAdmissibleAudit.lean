@@ -1,0 +1,10 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAdmissible
+
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPAdmissible
+
+#print axioms intrinsicEulerCAPProgram_eval
+#print axioms intrinsicAdmissibleEulerCAPCurrent_seed
+#print axioms intrinsicAdmissibleEulerCAPCurrent_layer
+#print axioms generatedForwardCompletion_iff
+#print axioms universalGeneratedForwardCompletion_iff_criticalLine
+

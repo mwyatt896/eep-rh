@@ -1,0 +1,32 @@
+import EEPRH.AnalyticEEP.NativeHatCAPEndpointCohomologyObservabilityBoundary
+
+/-!
+# Axiom audit: finite endpoint-cohomology observability boundary
+
+This audit keeps the endpoint dimension obstruction visible at the package
+boundary and checks that its proof does not introduce a new research axiom.
+-/
+
+namespace EEPRH
+namespace Tests
+namespace NativeHatCAPEndpointCohomologyObservabilityBoundaryAudit
+
+open HatHull.AnalyticEEP.NativeHatCAPEndpointCohomologyObservabilityBoundary
+
+#check endpointCohomologyObservation_ker_ne_bot
+#check no_positiveWholeCarrierFrameBound
+#check finrank_endpointSector_le_five_of_separated
+#check top_endpointSector_not_separated
+#check currentEndpointCohomologyObservation_not_injective
+#check endpointCohomologyObservability_boundary
+
+#print axioms endpointCohomologyObservation_ker_ne_bot
+#print axioms no_positiveWholeCarrierFrameBound
+#print axioms finrank_endpointSector_le_five_of_separated
+#print axioms top_endpointSector_not_separated
+#print axioms currentEndpointCohomologyObservation_not_injective
+#print axioms endpointCohomologyObservability_boundary
+
+end NativeHatCAPEndpointCohomologyObservabilityBoundaryAudit
+end Tests
+end EEPRH

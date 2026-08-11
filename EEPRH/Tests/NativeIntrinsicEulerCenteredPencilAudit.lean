@@ -1,0 +1,19 @@
+import EEPRH.AnalyticEEP.NativeIntrinsicEulerCenteredPencil
+
+/-!
+# Axiom audit for the intrinsic Euler centered pencil
+
+The audit distinguishes the constructed carrier, mode, noncollapse, and
+root-mode collinearity theorem from the two explicit global-generator
+obligations.
+-/
+
+#check EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.intrinsicEulerPencilMode
+#check EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.HasIntrinsicEulerPencilEquation
+#check EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.HasIntrinsicEulerPencilSymmetry
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.intrinsicEulerPencilMode_ne_zero_of_nativeXiEEP_eq_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.intrinsicEulerPencilGauge_mode_ne_zero_of_nativeXiEEP_eq_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.centeredParameter_eq_of_two_nonzero_root_modes
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.nativeXiCriticalLine_of_intrinsicEulerCenteredPencil
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeIntrinsicEulerCenteredPencil.riemannHypothesis_of_intrinsicEulerCenteredPencil

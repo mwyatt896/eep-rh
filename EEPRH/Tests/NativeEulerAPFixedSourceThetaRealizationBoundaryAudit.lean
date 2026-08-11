@@ -1,0 +1,30 @@
+import EEPRH.AnalyticEEP.NativeEulerAPFixedSourceThetaRealizationBoundary
+
+/-! # Axiom audit: fixed-source theta realization boundary -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+
+open NativeEulerAPFixedSourceSelfAdjointColligation
+open NativeEulerAPFixedSourceWeylResponse
+open NativeEulerAPInfiniteFixedSourceWeylResponse
+
+#print axioms closedPrimeSourceDiagonalOperator_isSelfAdjoint
+#print axioms fixedSourceSelfAdjointColligation_isSelfAdjoint
+#print axioms finiteFixedSourceWeylDenominator_ne_zero_of_im_ne_zero
+#print axioms summable_infiniteFixedSourceResolventTerm
+#print axioms tendsto_finitePacketFixedSourceWeylDenominator
+#print axioms infiniteFixedSourceWeylDenominator_ne_zero_of_im_ne_zero
+
+namespace NativeEulerAPFixedSourceThetaRealizationBoundary
+
+#print axioms strictRightThetaCountertermZeroFree_of_fixedSourceRealization
+#print axioms strictRightEEPXiZeroFree_of_fixedSourceRealization
+#print axioms eepXi_critical_of_strictRightZeroFree
+#print axioms riemannHypothesis_of_fixedSourceThetaCountertermRealization
+
+end NativeEulerAPFixedSourceThetaRealizationBoundary
+end AnalyticEEP
+end HatHull
+end EEPRH

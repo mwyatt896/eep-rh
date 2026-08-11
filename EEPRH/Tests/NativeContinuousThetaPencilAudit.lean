@@ -1,0 +1,31 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaVisibility
+
+/-! # Axiom audit for the explicit continuous theta pencil -/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaPencilAudit
+
+open NativeCenteredThetaKernelRegularity
+open NativeCenteredThetaModeDifferential
+open NativeDivisionFreeThetaCAPPencil
+open NativeContinuousThetaGraphDomain
+open NativeContinuousThetaVisibility
+
+#print axioms centeredThetaLogKernel_pos
+#print axioms hasDerivAt_centeredThetaMode
+#print axioms hasDerivAt_centeredThetaUpperMode
+#print axioms lowerMode_centeredThetaGaugePencil
+#print axioms upperMode_centeredThetaGaugePencil
+#print axioms bilateralThetaScaleState_pencil
+#print axioms closed_bilateralThetaScaleState_pencil
+#print axioms lowerMode_inContinuousThetaGraphDomain
+#print axioms upperMode_inContinuousThetaGraphDomain
+#print axioms lowerMode_divisionFreeThetaGauge_ne_zero
+#print axioms upperMode_divisionFreeThetaGauge_ne_zero
+
+end NativeContinuousThetaPencilAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

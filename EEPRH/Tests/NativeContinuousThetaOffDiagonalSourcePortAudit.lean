@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaOffDiagonalSourcePort
+
+namespace EEPRH
+namespace Tests
+namespace NativeContinuousThetaOffDiagonalSourcePortAudit
+
+open HatHull.AnalyticEEP.NativeContinuousThetaOffDiagonalSourcePort
+
+#print axioms CoupledThetaSourceState.energy_nonnegative
+#print axioms thetaSourceConnectionGreenDefect_eq_zero
+#print axioms coupledThetaReservoirPencilResidual_diagonal_eq
+#print axioms coupledThetaReservoirPencilResidual_diagonal_eq_zero
+#print axioms diagonalCoupledPort_oneCellGreenIdentity
+#print axioms diagonalThetaSourceReturn_eq
+
+end NativeContinuousThetaOffDiagonalSourcePortAudit
+end Tests
+end EEPRH

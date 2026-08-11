@@ -1,0 +1,32 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPPrimitiveReservoirIncidence
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeEulerCAPPrimitiveReservoirIncidenceAudit
+
+open NativeEulerCAPPrimitiveReservoirIncidence
+
+#print axioms card_reservoirSideFaceAtDepth
+#print axioms arithmeticScaleFoldCoboundary_sub
+#print axioms foldScalePrism_boundary_decomposition
+#print axioms primitiveReservoirSide_boundaryAt
+#print axioms primitiveReservoir_coboundary_eq_trace
+#print axioms primitiveReservoirSideCurrent_collar
+#print axioms primitiveReservoirSideCurrent_boundary
+#print axioms primitiveReservoirBoundaryTrace_eq_zero_iff_centered
+#print axioms internalReservoirFaces_pair
+#print axioms finiteReservoirEndpoints_telescope
+#print axioms primitiveReservoirSideCurrent_eq_roleValue
+#print axioms norm_primitiveReservoirOccurrenceHilbert
+#print axioms coarsen_primitiveReservoirOccurrenceHilbert
+#print axioms primitiveReservoirPositiveEnergy_nonnegative
+#print axioms primitiveReservoirPositiveEnergy_eq_parent
+#print axioms primitiveReservoirPositiveEnergy_eq_zero_iff_centered
+#print axioms primitiveReservoirPositiveEnergy_pos_iff_not_centered
+#print axioms primitiveReservoirIncidence_complete
+
+end NativeEulerCAPPrimitiveReservoirIncidenceAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

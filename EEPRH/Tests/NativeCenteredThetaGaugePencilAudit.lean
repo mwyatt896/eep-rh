@@ -1,0 +1,45 @@
+import EEPRH.AnalyticEEP.NativeBilateralThetaCAPSeam
+
+/-!
+# Axiom audit for the centered theta/CAP operator construction
+
+The printed declarations separate three layers:
+
+1. the exact centered parameter and operator-pencil algebra;
+2. the concrete differentiated-theta candidate formulas;
+3. the exact signature obstruction for the existing CAP conserved form.
+
+No inhabitant of `CenteredThetaCAPPencil` is manufactured here.
+-/
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaGaugePencil.centeredSpectralParameter_im_eq_zero_iff
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaGaugePencil.spectralParameter_im_eq_zero_of_symmetric_mode
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaGaugePencil.CenteredThetaCAPPencil.nativeXiCriticalLine
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaGaugePencil.CenteredThetaCAPPencil.riemannHypothesis
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaGaugePencil.kernel_invariant_of_gaugeDescendedScaleOperator
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaGaugePencil.no_gaugeDescendedScaleOperator_of_kernel_escape
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeHedenmalmThetaGaugeCandidate.centeredXiEEP_centeredSpectralParameter
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaCAPMetricBoundary.capLorentzEnergy_positiveDirection
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaCAPMetricBoundary.capLorentzEnergy_negativeDirection
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaCAPMetricBoundary.capLorentzForm_not_positiveSemidefinite
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeCenteredThetaCAPMetricBoundary.no_norm_realizes_capLorentzEnergy
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.capChiralityInvolution_sq
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.chirality_mul_lorentz_eq_positiveMetric
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.chiralCAPPositiveEnergy_pos
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.capCompanionSubstitution_selfAdjoint_positiveMetric
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.capPositiveEmbedding_injective
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.embeddedCAPSubstitutionComplex_symmetric
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPPositiveMetric.chiralCAPPositivePencil_symmetric
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPFiberHilbertLift.capFiberSubstitution_symmetric
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPFiberHilbertLift.capFiberPencil_symmetric
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeChiralCAPFiberHilbertLift.capFiberPositiveEmbedding_injective
+
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeBilateralThetaCAPSeam.centeredThetaMellinTransform_eq_lower_add_upper
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeBilateralThetaCAPSeam.lowerMode_eq_upperMode_iff_mellin_eq_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeBilateralThetaCAPSeam.bilateralThetaCAPState_eq_diagonal_of_centeredXi_eq_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeBilateralThetaCAPSeam.bilateralThetaPositiveState_of_centeredXi_eq_zero
+#print axioms EEPRH.HatHull.AnalyticEEP.NativeBilateralThetaCAPSeam.no_localCAPCompanionPencil_on_nonzero_diagonal

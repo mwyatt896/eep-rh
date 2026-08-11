@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeContinuousThetaThreeRoleAssembly
+
+/-!
+# Axiom audit for the exact three-role theta assembly boundary
+-/
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeContinuousThetaThreeRoleAssemblyAudit
+
+open NativeContinuousThetaThreeRoleAssembly
+
+#print axioms primitiveThreeRolePencilResidualJet_diagonal_of_transport
+#print axioms lowerPrimitiveThreeRolePencilResidual
+#print axioms upperPrimitiveThreeRolePencilResidual
+#print axioms lower_eq_upper_primitiveResidual_of_centeredXi
+#print axioms centeredThetaKernelComplex_zero_ne
+#print axioms lowerPrimitiveThreeRolePencilResidual_zero_ne
+#print axioms generalizedClosedThetaPort_of_centeredXi
+
+end NativeContinuousThetaThreeRoleAssemblyAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

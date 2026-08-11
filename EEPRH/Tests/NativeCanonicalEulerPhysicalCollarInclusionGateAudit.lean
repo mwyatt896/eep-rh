@@ -1,0 +1,24 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerPhysicalCollarInclusionGate
+
+namespace EEPRH.HatHull.AnalyticEEP
+namespace NativeCanonicalEulerPhysicalCollarInclusionGate
+
+#check collarCollision_pair_ne
+#check collarCollision_signature_eq
+#check not_injective_physicalCollarAPSignature
+#check not_injective_of_factorsThroughRawAPSignature
+#check no_rawAPPhysicalCollarInclusion
+#check selectedPhysicalSeam_refinesByReversal
+#check includeCollarMemory_injective
+#check includeCollarMemory_forget
+
+#print axioms collarCollision_pair_ne
+#print axioms collarCollision_signature_eq
+#print axioms not_injective_physicalCollarAPSignature
+#print axioms no_rawAPPhysicalCollarInclusion
+#print axioms selectedPhysicalSeam_refinesByReversal
+#print axioms includeCollarMemory_injective
+#print axioms includeCollarMemory_forget
+
+end NativeCanonicalEulerPhysicalCollarInclusionGate
+end EEPRH.HatHull.AnalyticEEP

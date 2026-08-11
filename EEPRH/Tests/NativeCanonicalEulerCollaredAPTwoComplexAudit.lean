@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerCollaredAPTwoComplex
+
+namespace EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPTwoComplex
+
+#check card_collaredAP2FaceGenerator
+#check card_collaredAP2EdgeGenerator
+#check forgetCollaredAP_boundary_chainMap
+#check physicalCollarTransition_iff_exists_refinementFrame
+#check collaredAP2FaceRefines_forget
+#check transportCollaredRefinementFrame_comp
+#check collaredAPTwoComplexCertificate
+
+#print axioms forgetCollaredAP_boundary_chainMap
+#print axioms physicalCollarTransition_iff_exists_refinementFrame
+#print axioms collaredAP2FaceRefines_forget
+#print axioms collaredAPTwoComplexCertificate
+
+end EEPRH.HatHull.AnalyticEEP.NativeCanonicalEulerCollaredAPTwoComplex

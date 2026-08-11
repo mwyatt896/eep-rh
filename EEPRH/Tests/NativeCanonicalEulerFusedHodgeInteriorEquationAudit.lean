@@ -1,0 +1,21 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeInteriorEquation
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerFusedHodgeInteriorEquationAudit
+
+open NativeCanonicalEulerFusedHodgeInteriorEquation
+
+#check fusedTheta_energy_add_source_eq_full
+#check fusedThetaHatIntertwining
+#check fusedHodgeInteriorEquationCertificate
+
+#print axioms fusedTheta_energy_add_source_eq_full
+#print axioms fusedThetaHatIntertwining
+#print axioms fusedHodgeInteriorEquationCertificate
+
+end NativeCanonicalEulerFusedHodgeInteriorEquationAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

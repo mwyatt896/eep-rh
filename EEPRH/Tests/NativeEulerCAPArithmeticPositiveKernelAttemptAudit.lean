@@ -1,0 +1,14 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPArithmeticPositiveKernelAttempt
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeEulerCAPArithmeticPositiveKernelAttempt
+
+#print axioms authenticatedThetaCAPSeamMismatch_eq_zero
+#print axioms authenticatedThetaCAPSeamMismatchEnergy_eq_zero
+#print axioms authenticatedThetaCAPSeamMismatchEnergy_nonnegative
+#print axioms parameterWeightedVisibleScaleFlux_eq_zero_iff_centered
+#print axioms seamMismatchEnergy_eq_scaleFlux_iff_centered
+#print axioms seamMismatchEnergy_ne_scaleFlux_of_half_lt
+
+end EEPRH.HatHull.AnalyticEEP

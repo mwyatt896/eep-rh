@@ -1,0 +1,18 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerFusedHodgeCarrier
+
+namespace EEPRH.HatHull.AnalyticEEP
+
+open NativeCanonicalEulerFusedHodgeCarrier
+
+#check canonicalFusedHodgeCarrier
+#check fusedPhysicalAPBoundary_eq_coloured
+#check fusedPhysicalGreen_eq_correctedMismatch
+#check fusedNormalizedBoundary_eq_nativeXi
+#check fusedNormalizedMellin_eq_paired
+#check fusedHodgeProvenance
+
+#print axioms canonicalFusedHodgeCarrier
+#print axioms fusedPhysicalGreen_eq_correctedMismatch
+#print axioms fusedHodgeProvenance
+
+end EEPRH.HatHull.AnalyticEEP

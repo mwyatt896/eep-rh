@@ -1,0 +1,33 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerRoleLabelledAPPathExecution
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerRoleLabelledAPPathExecutionAudit
+
+open NativeCanonicalEulerRoleLabelledAPPathExecution
+
+#check dualAPCycleOne_isCycle
+#check dualAPCycleTwo_isCycle
+#check mu1_dualAPCycleOne
+#check mu2_dualAPCycleOne
+#check mu1_dualAPCycleTwo
+#check mu2_dualAPCycleTwo
+#check apPathOfH1_isCycle
+#check normalizedAPPathReadout_apPathOfH1
+#check canonicalEulerAPPath_eq_role_sum
+#check canonicalEulerAPPath_isCycle
+#check canonicalEulerAPPath_readout
+#check dualAPCycleOne_not_faceBoundary
+#check normalizedAPPathReadout_faceBoundary
+#check normalizedAPFaceBoundary_refine
+#check canonicalEulerAPPath_exact_iff_H1_zero
+#check canonicalEulerAPPath_exact_refines
+#check endpoint_eq_zero_of_scalarSeam_and_APExact
+#check exists_closedScalarSeam_with_nonzero_APPath
+#check canonicalEulerRoleLabelledAPPathExecution
+
+end NativeCanonicalEulerRoleLabelledAPPathExecutionAudit
+end AnalyticEEP
+end HatHull
+end EEPRH

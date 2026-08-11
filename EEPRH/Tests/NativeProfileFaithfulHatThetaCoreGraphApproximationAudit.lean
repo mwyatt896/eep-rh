@@ -1,0 +1,27 @@
+import EEPRH.AnalyticEEP.NativeProfileFaithfulHatThetaCoreGraphApproximation
+
+/-!
+# Audit: concrete profile-faithful core graph approximation
+-/
+
+open EEPRH
+open EEPRH.HatHull
+open EEPRH.HatHull.AnalyticEEP
+open EEPRH.HatHull.AnalyticEEP.NativeProfileFaithfulHatThetaCoreGraphApproximation
+
+#check coreMinimalClosedDomainState
+#check coreMinimalClosedDomainState_coe
+#check continuousThetaCAPMinimalClosedOperator_core
+#check CanonicalThetaCoreGraphApproximation
+#check CanonicalThetaCoreGraphApproximation.toNormApproximation
+#check CanonicalThetaCoreGraphApproximation.toCompletedApproximation
+#check nonempty_coreGraphApproximation_of_graphAdmission
+#check nonempty_coreGraphApproximation_iff_graphAdmission
+#check HasCanonicalThetaCoreGraphApproximations
+#check hasCanonicalEulerCompletedApproximations_of_coreGraphApproximations
+#check riemannHypothesis_of_canonicalThetaCoreGraphApproximations
+
+#print axioms continuousThetaCAPMinimalClosedOperator_core
+#print axioms CanonicalThetaCoreGraphApproximation.toCompletedApproximation
+#print axioms nonempty_coreGraphApproximation_iff_graphAdmission
+#print axioms riemannHypothesis_of_canonicalThetaCoreGraphApproximations

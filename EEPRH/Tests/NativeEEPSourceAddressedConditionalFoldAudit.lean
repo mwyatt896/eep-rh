@@ -1,0 +1,10 @@
+import EEPRH.AnalyticEEP.NativeEEPSourceAddressedConditionalFold
+
+open EEPRH.HatHull.AnalyticEEP.NativeEEPSourceAddressedConditionalFold
+
+#print axioms slotExpectation_constant
+#print axioms slotExpectation_fold_eq_parentFold_add_covariance
+#print axioms grandchildExpectation_fold_eq_totalCovariance
+#print axioms hChildRoleAddress_hSourceSlot
+#print axioms hSourceSlot_hChildRoleAddress
+#print axioms sourceAddressedEulerField_read

@@ -1,0 +1,25 @@
+import EEPRH.AnalyticEEP.NativeCanonicalEulerClosedFormCrossRoleIncidence
+
+namespace EEPRH
+namespace HatHull
+namespace AnalyticEEP
+namespace NativeCanonicalEulerClosedFormCrossRoleIncidenceAudit
+
+open NativeCanonicalEulerClosedFormCrossRoleIncidence
+
+#check authenticatedCrossRoleIncidenceLinear
+#check authenticatedCrossRoleIncidenceLinear_apply_occurrence
+#check authenticatedCrossRoleIncidence_roleTransport_naturality
+#check authenticatedCrossRoleIncidence_roleTransport_naturality_operator
+#check integralAPCellularNaturality
+#check closedFormCrossRoleIncidenceK1Certificate
+
+#print axioms authenticatedCrossRoleIncidence_roleTransport_naturality
+#print axioms authenticatedCrossRoleIncidence_roleTransport_naturality_operator
+#print axioms closedFormCrossRoleIncidenceK1Certificate
+
+end NativeCanonicalEulerClosedFormCrossRoleIncidenceAudit
+end AnalyticEEP
+end HatHull
+end EEPRH
+

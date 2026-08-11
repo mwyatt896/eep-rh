@@ -1,0 +1,13 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPInterRoleGreenAudit
+
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPInterRoleJunction
+open EEPRH.HatHull.AnalyticEEP.NativeEulerCAPInterRoleGreenAudit
+
+#print axioms junctionBoundarySource_eq_finiteResponse
+#print axioms junctionBoundarySource_tendsto_eepXi
+#print axioms finiteEulerCAPJunctionSource_typed_legal
+#print axioms typedEulerCAPJunction_unique
+#print axioms normalizedJunction_legal_at_every_depth
+#print axioms geometryOnlyClosedSource_not_junction_legal
+#print axioms no_barePositiveCAPCompression_for_junctionPole
+#print axioms typedJunction_legal_but_requires_boundaryFeedthrough

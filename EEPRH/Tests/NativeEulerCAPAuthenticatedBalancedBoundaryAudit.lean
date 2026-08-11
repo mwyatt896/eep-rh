@@ -1,0 +1,31 @@
+import EEPRH.AnalyticEEP.NativeEulerCAPAuthenticatedBalancedBoundary
+
+/-!
+# Axiom audit for the authenticated balanced-boundary current
+
+The declarations below must use only ordinary Lean/Mathlib foundations.  In
+particular, the signed occurrence current is built before any critical-line,
+weighted-admission, or RH proposition is inspected.
+-/
+
+open EEPRH HatHull AnalyticEEP
+open NativeEulerCAPAuthenticatedBalancedBoundary
+
+#print axioms sum_authenticatedBalancedChildSign
+#print axioms sum_weighted_authenticatedBalancedChildSign
+#print axioms authenticatedOccurrenceP_balancedBoundarySeed
+#print axioms authenticatedOccurrenceDetail_balancedBoundarySeed
+#print axioms authenticatedBalancedBoundarySeed_eq_zero
+#print axioms norm_authenticatedBalancedBoundarySeed_sq
+#print axioms authenticatedBalancedBoundaryEnergy_nonnegative
+#print axioms sum_sq_authenticatedBalancedChildSign
+#print axioms authenticatedBalancedBoundaryEnergy_eq_parent_sum
+#print axioms authenticatedBalancedBoundaryCandidate_coarsening
+#print axioms authenticatedBalancedBoundaryCandidate_energy
+#print axioms finiteEulerCAPJunctionReciprocalAt_boundary_eq_zero
+#print axioms finiteEulerCAPJunctionFaceCellAt_boundary_eq_zero
+#print axioms finiteEulerAuthenticatedBalancedBoundarySeed_eq_zero
+#print axioms finiteEulerAuthenticatedBalancedBoundaryCandidate_coarsening
+#print axioms balancedBoundaryGreenMatch_of_centered_boundary_zero
+#print axioms centered_of_balancedBoundaryGreenMatch_of_boundary_zero
+#print axioms balancedBoundaryGreenMatch_iff_centered_of_boundary_zero
