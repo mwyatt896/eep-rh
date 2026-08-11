@@ -6988,3 +6988,35 @@ Verification: the focused production-and-audit build succeeds in **4,170
 jobs**, and the complete `EEPRH` umbrella succeeds in **4,653 jobs**.  Every
 printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.
+
+### Wave K6.19 -- interval-integrated squeeze feasibility
+
+The proposed continuous interference mechanism has been checked against the
+actual native formulas.  The analytic radius enlarges the symmetric source
+and Duhamel support windows while the Mellin phase remains fixed.  Lean proves
+that the explicit finite source--Duhamel residual therefore converges
+pointwise almost everywhere to a fixed residual: the full cross-role theta
+source minus the one-step interval-integrated Duhamel memory.
+
+If the K6.17 coefficient gap were to converge strongly to zero, convergence
+in measure and subsequence uniqueness would force this fixed residual to
+vanish almost everywhere.  Continuity upgrades that conclusion to exact
+pointwise equality of the two full profiles.  The requested squeeze thus
+requires a new theta-source/Duhamel-memory identity; it is not supplied by a
+Riemann--Lebesgue argument because no frequency parameter tends to infinity.
+
+The central fixed-phase theta source is also proved nonzero, and the
+corresponding constant sequence is proved not to tend to zero.  This wave does
+not assume or prove the missing profile identity and does not close the
+asymptotic Stokes certificate or RH.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroIntervalIntegratedSqueeze.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroIntervalIntegratedSqueezeAudit.lean`;
+- `audit/53_XI_ZERO_INTERVAL_INTEGRATED_SQUEEZE_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build succeeds in **4,171
+jobs**, and the complete `EEPRH` umbrella succeeds in **4,655 jobs**.  Every
+printed load-bearing declaration depends only on `propext`,
+`Classical.choice`, and `Quot.sound`.
