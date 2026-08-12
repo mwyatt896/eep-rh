@@ -7020,3 +7020,37 @@ Verification: the focused production-and-audit build succeeds in **4,171
 jobs**, and the complete `EEPRH` umbrella succeeds in **4,655 jobs**.  Every
 printed load-bearing declaration depends only on `propext`,
 `Classical.choice`, and `Quot.sound`.
+
+### Wave K6.20 -- source--memory pointwise identity feasibility
+
+The K6.19 fixed residual has been reduced inside the primitive finite
+coefficient fibre.  The cross-role theta source and Duhamel memory both use
+the same faithful closed-energy embedding.  Their vector equality is
+therefore equivalent to the scalar Volterra equation equating `I` times the
+theta kernel with its phase-transported integral over one scale interval.
+
+Lean also proves that strong vanishing of the K6.17 coefficient gap would
+imply this scalar equation at every logarithmic coordinate.  At the physical
+Hat step it entails a concrete central integral equality over the interval
+from `-physicalHierarchyLogStep` to zero.
+
+The zero-step feasibility test is negative: the interval memory then
+vanishes exactly while the central theta source is nonzero.  Thus the target
+is not a scale-independent structural identity obtainable from K5 incidence
+or K6.1 injectivity.  Those geometric maps faithfully transport the scalar
+equation but do not prove it.
+
+This wave does not assume the missing physical-step Volterra identity and
+does not add a trace-class structure, asymptotic Stokes certificate, or RH
+conclusion.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroSourceMemoryPointwiseIdentity.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroSourceMemoryPointwiseIdentityAudit.lean`;
+- `audit/54_XI_ZERO_SOURCE_MEMORY_POINTWISE_IDENTITY_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build succeeds in **4,172
+jobs**, and the complete `EEPRH` umbrella succeeds in **4,657 jobs**.  Every
+printed theorem depends only on `propext`, `Classical.choice`, and
+`Quot.sound`.
