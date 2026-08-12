@@ -7054,3 +7054,37 @@ Verification: the focused production-and-audit build succeeds in **4,172
 jobs**, and the complete `EEPRH` umbrella succeeds in **4,657 jobs**.  Every
 printed theorem depends only on `propext`, `Classical.choice`, and
 `Quot.sound`.
+
+### Wave K6.21 -- Volterra-kernel universal positive-step obstruction
+
+The K6.20 scalar Volterra equation has been compared with the exact
+finite-translation theorem for the lower theta mode.  It is an additional
+translation identity, not an automatic consequence of the Duhamel formula.
+
+The proposed universal positive-step theorem is false.  At spectral
+parameter zero and the central coordinate, the Duhamel memory is real for
+every scale step, whereas the proposed source is `I` times the strictly
+positive central theta kernel.  Lean proves the resulting phase obstruction
+for every step, for every positive step, and for the positive physical Hat
+step in particular.
+
+The supplied piecewise-cell warning does not describe the actual scalar
+integrand: the weighted source is an explicit continuous theta function, and
+its interval fundamental theorem is already compiled.  K6.1 synthesis can
+transport an equality but cannot eliminate the counterexample or infer a
+trace-class structure from boundedness.
+
+This wave does not decide the narrower equation at a specially constrained
+nonzero native-Xi zero.  It assumes no such identity and introduces no
+trace-class structure, asymptotic closure certificate, or RH conclusion.
+
+Implementation and audit:
+
+- `EEPRH/AnalyticEEP/NativeCanonicalEulerXiZeroVolterraKernelResolution.lean`;
+- `EEPRH/Tests/NativeCanonicalEulerXiZeroVolterraKernelResolutionAudit.lean`;
+- `audit/55_XI_ZERO_VOLTERRA_KERNEL_RESOLUTION_STOP_CONDITION.md`.
+
+Verification: the focused production-and-audit build succeeds in **4,173
+jobs**, and the complete `EEPRH` umbrella succeeds in **4,659 jobs**.  Every
+printed theorem depends only on `propext`, `Classical.choice`, and
+`Quot.sound`.
